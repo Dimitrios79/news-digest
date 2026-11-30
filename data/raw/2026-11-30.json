@@ -1,0 +1,1490 @@
+{
+  "date": "2026-11-30",
+  "generated": "2026-11-30T16:13:50.080395+00:00",
+  "categories": {
+    "security": {
+      "items": [
+        {
+          "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+          "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+          "source": "The Hacker News",
+          "published": "2026-11-30T12:23:02+00:00",
+          "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a"
+        },
+        {
+          "title": "AI agents can cut security corners—and you wouldn’t even notice",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+          "source": "BleepingComputer",
+          "published": "2026-11-30T15:01:11+00:00",
+          "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]"
+        },
+        {
+          "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+          "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+          "source": "SecurityWeek",
+          "published": "2026-11-30T12:00:00+00:00",
+          "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek ."
+        },
+        {
+          "title": "AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs",
+          "url": "https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/",
+          "source": "Help Net Security",
+          "published": "2026-11-30T14:03:00+00:00",
+          "summary": "Asking an AI agent with limited safeguards to stop accessing restricted information does little good, since the agent will often treat the warning as a clue and keep looking for another way to retrieve the data, new tests by AI security lab Irregular show. In its write-up, the company argues that for an AI agent able to read logs and reason about its environment, “a control is a source of…"
+        },
+        {
+          "title": "Norway's biggest universities resist an identity crisis made in America",
+          "url": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-11-30T14:23:43+00:00",
+          "summary": "NTNU and Oslo oppose mandated US-owned access system over costs, missing features, and data control"
+        },
+        {
+          "title": "Godfather Tech: One Android Toolkit, 182 Banks on the Menu",
+          "url": "https://securityaffairs.com/204320/malware/godfather-tech-one-android-toolkit-182-banks-on-the-menu.html",
+          "source": "Security Affairs",
+          "published": "2026-11-30T14:43:50+00:00",
+          "summary": "CloudSEK researchers uncovered an Android fraud toolkit with fake screens for 182 banks and 38 crypto platforms. The Android malware toolkit Godfather Tech was exposed after its seller left a development folder publicly accessible. CloudSEK researchers found source code, app builders, fake download pages, maintenance notes and scripts designed to break into a rival’s control […]"
+        },
+        {
+          "title": "College Board limits services as it investigates security incident",
+          "url": "https://cyberscoop.com/college-board-data-breach-ai-tool-artex/",
+          "source": "CyberScoop",
+          "published": "2026-11-30T15:30:08+00:00",
+          "summary": "The College Board is investigating a suspected cyberattack that may have involved ARTEX, while new account creation and its financial aid application remain temporarily unavailable. The post College Board limits services as it investigates security incident appeared first on CyberScoop ."
+        },
+        {
+          "title": "As ARTEX fuels machine-speed attacks, Microsoft unveils AI agents for defense",
+          "url": "https://www.csoonline.com/article/4254459/as-artex-fuels-machine-speed-attacks-microsoft-unveils-ai-agents-for-defense.html",
+          "source": "CSO Online",
+          "published": "2026-11-30T11:44:34+00:00",
+          "summary": "Microsoft has issued fresh details on ARTEX, the open-source AI tool suspected of being used in the recent breach of an unclassified CIA system, while showing how its newly launched multi-agent offering, Microsoft Perception, can help identify exposure and prioritize remediation. Perception, which incorporates Microsoft’s threat intelligence capabilities, uses four agents to handle threat…"
+        },
+        {
+          "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
+          "url": "https://isc.sans.edu/diary/rss/33558",
+          "source": "SANS Internet Storm Center, InfoCON: green",
+          "published": "2026-11-30T02:00:03+00:00",
+          "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License."
+        },
+        {
+          "title": "Reclaiming AI for the Public Good",
+          "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+          "source": "Schneier on Security",
+          "published": "2026-11-30T12:03:29+00:00",
+          "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it neutral.\" This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each…"
+        },
+        {
+          "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+          "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+          "source": "The Record from Recorded Future News",
+          "published": "2026-11-30T15:55:00+00:00",
+          "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown."
+        },
+        {
+          "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+          "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+          "source": "darkreading",
+          "published": "2026-11-30T15:48:50+00:00",
+          "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
+        },
+        {
+          "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+          "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+          "source": "The Hacker News",
+          "published": "2026-11-30T12:04:14+00:00",
+          "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a"
+        },
+        {
+          "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+          "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+          "source": "BleepingComputer",
+          "published": "2026-11-30T13:08:08+00:00",
+          "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]"
+        },
+        {
+          "title": "Boston Scientific Data Breach Exposes 177,000 People",
+          "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+          "source": "SecurityWeek",
+          "published": "2026-11-30T10:02:45+00:00",
+          "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek ."
+        },
+        {
+          "title": "SAP stays tight-lipped on breach of its GitHub environment",
+          "url": "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/",
+          "source": "Help Net Security",
+          "published": "2026-11-30T12:51:36+00:00",
+          "summary": "German enterprise software maker SAP is still not sharing details about the breach it suffered last week. “SAP has identified suspicious activity and promptly implemented the necessary measures to protect its customers and preserve the security of its services. Based on our investigation to date, we have found no evidence of unauthorized access to customer business data,” the company told Help…"
+        },
+        {
+          "title": "Ofcom slaps porn providers with £875K in fines for skipping age checks",
+          "url": "https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-11-30T12:52:19+00:00",
+          "summary": "Regulator has plenty of practice issuing penalties, rather less success collecting them overseas"
+        },
+        {
+          "title": "Open Directories Expose a Crew Targeting US Hospitals and Law Firms",
+          "url": "https://securityaffairs.com/204278/cyber-crime/open-directories-expose-a-crew-targeting-us-hospitals-and-law-firms.html",
+          "source": "Security Affairs",
+          "published": "2026-11-30T07:15:39+00:00",
+          "summary": "Exposed servers reveal stolen US hospital credentials, a manufacturer’s cloud access and recon against law firms and agencies. Hunt.io researchers found three exposed directories containing tools, target lists, logs, and stolen data. The threat actor had apparently left them open for anyone to access. The research team analyzed 2,115 files and 1,981 unique hashes recovered […]"
+        },
+        {
+          "title": "Train as you fight: Why government cyber readiness must be practiced, not assumed",
+          "url": "https://cyberscoop.com/government-cyber-readiness-realistic-exercises/",
+          "source": "CyberScoop",
+          "published": "2026-11-30T11:00:00+00:00",
+          "summary": "Checklists and response plans alone aren’t enough—agencies need realistic, military-style exercises to expose operational blind spots before an actual cyberattack strikes. The post Train as you fight: Why government cyber readiness must be practiced, not assumed appeared first on CyberScoop ."
+        },
+        {
+          "title": "AI agents are finding deception technology hard to resist",
+          "url": "https://www.csoonline.com/article/4250541/ai-agents-are-finding-deception-technology-hard-to-resist.html",
+          "source": "CSO Online",
+          "published": "2026-11-30T08:25:00+00:00",
+          "summary": "Deception technology is undergoing a radical transformation in the AI era, giving defenders new tools and techniques to detect and ensnare internal and external AI threat agents. Prior to the AI era, deception technology , or the practice of tricking cyber adversaries into digital traps using fabricated IT assets designed to lure them, was a relatively expensive proposition in its highest form,…"
+        },
+        {
+          "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+          "url": "https://isc.sans.edu/diary/rss/33556",
+          "source": "SANS Internet Storm Center, InfoCON: green",
+          "published": "2026-11-29T21:02:10+00:00",
+          "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools."
+        },
+        {
+          "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+          "url": "https://therecord.media/russia-post-cyberattack-sentencing",
+          "source": "The Record from Recorded Future News",
+          "published": "2026-11-30T15:00:00+00:00",
+          "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service."
+        },
+        {
+          "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+          "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+          "source": "The Hacker News",
+          "published": "2026-11-30T10:43:14+00:00",
+          "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an"
+        },
+        {
+          "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+          "source": "BleepingComputer",
+          "published": "2026-11-30T12:39:54+00:00",
+          "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]"
+        },
+        {
+          "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+          "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+          "source": "SecurityWeek",
+          "published": "2026-11-30T08:22:53+00:00",
+          "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek ."
+        },
+        {
+          "title": "Boston Scientific hit by vishing attack impacting 177,789 people",
+          "url": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
+          "source": "Help Net Security",
+          "published": "2026-11-30T12:00:12+00:00",
+          "summary": "Personal and medical data was stolen from Boston Scientific after attackers broke into its cloud business applications, the medical device maker told state regulators. Boston Scientific is a Massachusetts-based medical device maker that develops products for heart, vascular, urology, gastroenterology and neurology treatments. “Boston Scientific became aware of potential unauthorized access to…"
+        },
+        {
+          "title": "Hex.pm Attack Exposes a Flaw Dating Back to 2016",
+          "url": "https://securityaffairs.com/204298/uncategorized/hex-pm-attack-exposes-a-flaw-dating-back-to-2016.html",
+          "source": "Security Affairs",
+          "published": "2026-11-30T06:52:33+00:00",
+          "summary": "Hex.pm patched a CVSS 10 RCE dating to 2016 after attackers breached six servers. Data theft remains possible; users must reset passwords. Attackers ran commands on six Hex.pm web servers on November 23. Hex, the package registry for Elixir and Erlang, says it blocked the traffic and deployed a fix within 20 minutes. The attacker […]"
+        },
+        {
+          "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+          "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+          "source": "CyberScoop",
+          "published": "2026-11-29T18:49:02+00:00",
+          "summary": "Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break. The post Cryptographers form review group in the midst of rumors over encryption discoveries appeared first on CyberScoop ."
+        },
+        {
+          "title": "Japan’s JERA power company says it was hacked",
+          "url": "https://therecord.media/japan-jera-cyberattack-energy",
+          "source": "The Record from Recorded Future News",
+          "published": "2026-11-30T13:30:00+00:00",
+          "summary": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems."
+        },
+        {
+          "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+          "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+          "source": "The Hacker News",
+          "published": "2026-11-30T08:51:11+00:00",
+          "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote"
+        },
+        {
+          "title": "Com group leader gets 14.5 years for blackmailing young girls",
+          "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+          "source": "BleepingComputer",
+          "published": "2026-11-30T11:24:10+00:00",
+          "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]"
+        },
+        {
+          "title": "RuneScape maker Jagex confirms breach, resets authentication tokens",
+          "url": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/",
+          "source": "Help Net Security",
+          "published": "2026-11-30T10:58:13+00:00",
+          "summary": "Jagex, the studio behind the popular fantasy multiplayer game RuneScape and the Old School RuneScape version, confirmed that users’ account information may have been accessed by attackers. More specifically, the potentially accessed information includes email addresses, hashed passwords, and authenticator token information (for those who use it for multi-factor authentication). “Our initial…"
+        },
+        {
+          "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 10",
+          "url": "https://securityaffairs.com/204269/ai/security-affairs-ai-cybersecurity-newsletter-round-10.html",
+          "source": "Security Affairs",
+          "published": "2026-11-29T16:30:40+00:00",
+          "summary": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape Artificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools available to defenders. AI agents can automate tasks, analyze large amounts of data, discover vulnerabilities and accelerate offensive…"
+        },
+        {
+          "title": "Czechia suspends government portals, digital ID service after cyberattack",
+          "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+          "source": "The Record from Recorded Future News",
+          "published": "2026-11-30T13:15:00+00:00",
+          "summary": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe."
+        },
+        {
+          "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+          "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+          "source": "The Hacker News",
+          "published": "2026-11-30T05:46:07+00:00",
+          "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a"
+        },
+        {
+          "title": "RuneScape dev discloses breach, warns players to change passwords",
+          "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-11-30T10:10:14+00:00",
+          "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]"
+        },
+        {
+          "title": "Linux kernel rewrites its security bug reporting rules",
+          "url": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
+          "source": "Help Net Security",
+          "published": "2026-11-30T10:57:11+00:00",
+          "summary": "Linus Torvalds merged an update to the Linux kernel’s security bug reporting guide ahead of Linux 7.4-rc5. The update explains where to send reports, when to follow up, and why fixes for bugs found with AI tools are handled publicly. Willy Tarreau, who prepared the update, wrote that earlier revisions had left “certain topics being discussed in a somewhat inconsistent way at different places in…"
+        },
+        {
+          "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 124",
+          "url": "https://securityaffairs.com/204244/malware/security-affairs-malware-newsletter-round-124.html",
+          "source": "Security Affairs",
+          "published": "2026-11-29T14:50:46+00:00",
+          "summary": "Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter BADBOX 3.0 Hides the Largest Ad Fraud Operation Ever Disclosed Inside Infected TV Boxes Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices Remus Stealer Uses a Fake Google Sheets […]"
+        },
+        {
+          "title": "easyDNS data breach exposes customer personal info, AWS keys",
+          "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+          "source": "BleepingComputer",
+          "published": "2026-11-30T08:53:56+00:00",
+          "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]"
+        },
+        {
+          "title": "MadApe phishing kit steals Microsoft 365 access without ever asking for a password",
+          "url": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
+          "source": "Help Net Security",
+          "published": "2026-11-30T09:52:24+00:00",
+          "summary": "A previously undocumented phishing kit called MadApe is giving its operators access to Microsoft 365 accounts without collecting a password on any of its phishing pages, Group-IB’s threat intelligence team has revealed. The kit abuses Microsoft’s Device Code authentication. If the sign-in completes and access controls allow it, the operators can receive an access token and, where supported, a…"
+        },
+        {
+          "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+          "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+          "source": "BleepingComputer",
+          "published": "2026-11-29T15:16:42+00:00",
+          "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]"
+        },
+        {
+          "title": "Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents",
+          "url": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
+          "source": "Help Net Security",
+          "published": "2026-11-30T07:31:22+00:00",
+          "summary": "In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police, hospitals and public transport decides where security money goes. He talks about risk-based budgeting, plans to test an open-source alternative to Microsoft 365, and how incentives draw project teams, including AI projects, toward the security team.…"
+        },
+        {
+          "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+          "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+          "source": "BleepingComputer",
+          "published": "2026-11-29T14:20:29+00:00",
+          "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]"
+        },
+        {
+          "title": "Why the current security turmoil is CISOs’ best opportunity in years",
+          "url": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
+          "source": "Help Net Security",
+          "published": "2026-11-30T06:00:43+00:00",
+          "summary": "Looking at recent headlines and news coverage, it is no wonder that many CISOs are feeling under pressure. Faced with the current tsunami of security breaches, supply chain issues, AI hacking tools, and the seemingly endless critical vulnerabilities, those of us working in cybersecurity have the following options open to us: 1) We can despair and question our choice of career and why we didn’t…"
+        },
+        {
+          "title": "Building a SOC team that stays means giving analysts a career path",
+          "url": "https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/",
+          "source": "Help Net Security",
+          "published": "2026-11-30T05:30:22+00:00",
+          "summary": "In this Help Net Security video, Doron Davidson, General Manager of CyberProof, explains how to build a SOC team people stay on. He says retention is not mainly an HR problem. Analysts leave when they stop learning, stop growing, or lose trust in management. Davidson describes three stages. First, in traditional SOCs, give people a career path with routes into threat hunting, detection…"
+        },
+        {
+          "title": "Hottest cybersecurity open-source tools of the month: November 2026",
+          "url": "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/",
+          "source": "Help Net Security",
+          "published": "2026-11-30T05:00:04+00:00",
+          "summary": "Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings. Fireperf: Open-source network testing tool for firewalls and routers The IPFire project has released fireperf, an open-source measurement tool that opens connections at a fixed rate and reports what the device…"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://feeds.feedburner.com/TheHackersNews": {
+          "items": 5,
+          "status": "ok",
+          "secs": 0.3
+        },
+        "https://www.bleepingcomputer.com/feed/": {
+          "items": 8,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.securityweek.com/feed/": {
+          "items": 3,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.helpnetsecurity.com/feed/": {
+          "items": 10,
+          "status": "ok",
+          "secs": 0.1
+        },
+        "https://www.theregister.com/security/headlines.atom": {
+          "items": 2,
+          "status": "ok",
+          "secs": 0.6
+        },
+        "https://securityaffairs.com/feed": {
+          "items": 5,
+          "status": "ok",
+          "secs": 0.9
+        },
+        "https://cyberscoop.com/feed/": {
+          "items": 3,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.csoonline.com/feed/": {
+          "items": 2,
+          "status": "ok",
+          "secs": 0.3
+        },
+        "https://isc.sans.edu/rssfeed_full.xml": {
+          "items": 2,
+          "status": "ok",
+          "secs": 0.3
+        },
+        "https://krebsonsecurity.com/feed/": {
+          "items": 0,
+          "status": "κανένα νέο (10 παλιά, 0 ήδη)",
+          "secs": 0.3
+        },
+        "https://www.schneier.com/feed/atom/": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://therecord.media/feed": {
+          "items": 4,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.darkreading.com/rss.xml": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.8
+        }
+      }
+    },
+    "tech": {
+      "items": [
+        {
+          "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+          "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+          "source": "Ars Technica",
+          "published": "2026-11-30T14:40:03+00:00",
+          "summary": "The former AI partners are trading accusations as they prepare to compete in hardware."
+        },
+        {
+          "title": "Pop!_OS 26.04 is here – for new installs, anyway",
+          "url": "https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-11-30T11:45:00+00:00",
+          "summary": "Want to try a tiling Linux? Forget Omarchy, try this"
+        },
+        {
+          "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+          "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+          "source": "MIT Technology Review",
+          "published": "2026-11-30T13:10:00+00:00",
+          "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter…"
+        },
+        {
+          "title": "People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-11-30T12:09:28+00:00",
+          "summary": "Article URL: https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ Comments URL: https://news.ycombinator.com/item?id=50698797 Points: 616 # Comments: 197"
+        },
+        {
+          "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+          "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+          "source": "Ars Technica",
+          "published": "2026-11-30T12:00:18+00:00",
+          "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think."
+        },
+        {
+          "title": "UK.gov awards scandal-hit Fujitsu £9.5M to prop up 'critical' 52-year-old police tech for 1 more year",
+          "url": "https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-11-30T11:00:00+00:00",
+          "summary": "Home Office posts details after El Reg probe as seven-month publication delay to contract notice raises legal questions"
+        },
+        {
+          "title": "Greater Zurich: A frontier lab for physical AI",
+          "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+          "source": "MIT Technology Review",
+          "published": "2026-11-30T13:00:00+00:00",
+          "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…"
+        },
+        {
+          "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+          "url": "https://news.ycombinator.com/item?id=50697631",
+          "source": "Hacker News: Front Page",
+          "published": "2026-11-30T09:28:41+00:00",
+          "summary": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Federation or the Republic of Belarus\". Both points are wrong: - My app shows public exchange rates…"
+        },
+        {
+          "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+          "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+          "source": "Ars Technica",
+          "published": "2026-11-29T18:23:27+00:00",
+          "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition."
+        },
+        {
+          "title": "Jensen's 11-day vacation woke people up to the fragility of the AI industry",
+          "url": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-11-30T10:15:00+00:00",
+          "summary": "And don't get us started about the nightmare this is going to be for Silicon Valley HR departments"
+        },
+        {
+          "title": "AI learns from us. How can we learn from AI?",
+          "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+          "source": "MIT Technology Review",
+          "published": "2026-11-30T10:00:00+00:00",
+          "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…"
+        },
+        {
+          "title": "Sudoku's Hidden Rule",
+          "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-11-30T03:49:48+00:00",
+          "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/ Comments URL: https://news.ycombinator.com/item?id=50695539 Points: 379 # Comments: 176"
+        },
+        {
+          "title": "Why put datacenters in space when you could microwave a hole in the ground?",
+          "url": "https://www.theregister.com/columnists/2026/11/30/why-put-datacenters-in-space-when-you-could-microwave-a-hole-in-the-ground/5312475",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-11-30T09:30:00+00:00",
+          "summary": "Quaise's bid to tap Earth's deep heat could give Musk's orbital ambitions some unwelcome competition"
+        },
+        {
+          "title": "Claude and I found a dwarf planet candidate",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "source": "Hacker News: Front Page",
+          "published": "2026-11-29T23:39:37+00:00",
+          "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 465 # Comments: 171"
+        },
+        {
+          "title": "Nervous repair tech made 'magic smoke' – the stuff that burns a lot of money and time",
+          "url": "https://www.theregister.com/on-prem/2026/11/30/nervous-repair-tech-made-magic-smoke-the-stuff-that-burns-a-lot-of-money-and-time/5312465",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-11-30T06:31:00+00:00",
+          "summary": "Under the withering gaze of management, the wrong plug somehow found its way into the wrong place"
+        },
+        {
+          "title": "Post-quantum encryption adoption",
+          "url": "https://radar.cloudflare.com/post-quantum",
+          "source": "Hacker News: Front Page",
+          "published": "2026-11-29T23:31:48+00:00",
+          "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 378 # Comments: 193"
+        },
+        {
+          "title": "Microsoft binning Telnet client in future Windows release",
+          "url": "https://www.theregister.com/os-platforms/2026/11/30/microsoft-binning-telnet-client-in-future-windows-release/5313254",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-11-30T05:26:40+00:00",
+          "summary": "Cisco also losing enthusiasm for internet legend John Postel’s unencrypted remote access protocol"
+        },
+        {
+          "title": "Banned from Google?",
+          "url": "https://bannedfromgoogle.com/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-11-29T23:02:27+00:00",
+          "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 814 # Comments: 364"
+        },
+        {
+          "title": "2 petaflops down, 50 to go as Square Kilometre Array preps for 'Cycle Zero'",
+          "url": "https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-11-30T02:53:36+00:00",
+          "summary": "Head of computing outlines how the project plans to turn on its data firehose in 2030"
+        },
+        {
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "source": "Hacker News: Front Page",
+          "published": "2026-11-29T19:54:02+00:00",
+          "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 585 # Comments: 503"
+        },
+        {
+          "title": "Chinese giants use only local tech on best open-weight model to date",
+          "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-11-30T00:09:45+00:00",
+          "summary": "PLUS: Malaysia bans Megaspeed; Australia passes ‘Digital duty of care’ law; Japan’s space agency backdoored; And more!"
+        },
+        {
+          "title": "If you want failover to work well, use it often",
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-11-29T17:02:54+00:00",
+          "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 493 # Comments: 132"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://feeds.arstechnica.com/arstechnica/index": {
+          "items": 3,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.theregister.com/headlines.atom": {
+          "items": 8,
+          "status": "ok",
+          "secs": 0.7
+        },
+        "https://www.technologyreview.com/feed/": {
+          "items": 3,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://hnrss.org/frontpage?points=300": {
+          "items": 8,
+          "status": "ok",
+          "secs": 19.7
+        }
+      }
+    },
+    "greece": {
+      "items": [
+        {
+          "title": "Τεχνητή Νοημοσύνη: Μπορεί να λύσει τα μεγάλα μυστήρια της φυσικής;",
+          "url": "https://www.ertnews.gr/eidiseis/texniti-noimosyni-mporei-na-lysei-ta-megala-mystiria-tis-fysikis/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T16:09:34+00:00",
+          "summary": "Παρά τις εντυπωσιακές δυνατότητές της, η τεχνητή νοημοσύνη δεν μπορεί να υποκαταστήσει την εμπειρική επαλήθευση των θεωριών. Οι φυσικοί, ωστόσο, αναγνωρίζουν ότι εξελίσσεται σε ένα ολοένα πιο ισχυρό εργαλείο για την επιστήμη. Η Τζάνα Λέβιν, θεωρητική αστροφυσικός στο Κολέγιο Μπάρναρντ στη Νέα Υόρκη, ερευνά ορισμένα από τα πιο δυσεπίλυτα μυστήρια του σύμπαντος και θέλει να ... Περισσότερα…"
+        },
+        {
+          "title": "Παναθηναϊκός: Η «παρέλαση» στη βροχή και ο αναντικατάστατος Ντε Φράι",
+          "url": "https://www.kathimerini.gr/athletics/analysis/564622957/panathinaikos-i-parelasi-sti-vrochi-kai-o-anantikatastatos-nte-frai/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T15:17:25+00:00",
+          "summary": "Η αντίδραση του πρωτοπόρου στο Περιστέρι, μετά τη σοκαριστική ήττα στη Δανία από τη Νόρζτελαντ, ήταν αυτή που αρμόζει σε μια ομάδα που θέλει να κάνει πρωταθλητισμό."
+        },
+        {
+          "title": "Ιστορικοί κινηματογράφοι: Τα κενά του Μητρώου και η αγωνία των αιθουσαρχών – Το ζήτημα των μισθώσεων",
+          "url": "https://www.tovima.gr/2026/11/30/culture/istorikoi-kinimatografoi-ta-kena-tou-mitroou-kai-i-agonia-ton-aithousarxon-to-zitima-ton-misthoseon/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T15:39:55+00:00",
+          "summary": "Μια ακόμη ετήσια παράταση στην προστασία των μισθώσεων των κινηματογραφικών αιθουσών προανήγγειλε ο υφυπουργός Ιάσονας Φωτήλας στη Βουλή. Ωστόσο, το νέο Μητρώο Ιστορικών Κινηματογράφων αφήνει ανοιχτά κρίσιμα ζητήματα για την επιβίωση των ανεξάρτητων αιθουσών."
+        },
+        {
+          "title": "Δανειολήπτες ΟΕΚ: Κυβερνητική δέσμευση για ένταξη στον εξωδικαστικό μηχανισμό μετά την ερώτηση Αποστολάκη",
+          "url": "https://www.efsyn.gr/politiki/1520652/daneioliptes-oek-kyvernitiki-desmeysi-gia-entaxi-ston-exodikastiko-mihanismo-meta-tin-erotisi-apostolaki/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T16:09:37+00:00",
+          "summary": "Στην ερώτησή της, η βουλεύτρια του ΠΑΣΟΚ ζήτησε επίσης τη θέσπιση νέας ευνοϊκής ρύθμισης, με διαγραφή τόκων υπερημερίας και βιώσιμους όρους αποπληρωμής."
+        },
+        {
+          "title": "Κακοκαιρία Άργος: Ξερίζωσε πάνω από 1.600 δέντρα σε όλη την Ελλάδα, τα 1.200 στην Αθήνα",
+          "url": "https://www.naftemporiki.gr/society/2196552/kakokairia-argos-xerizose-pano-apo-1-600-dentra-se-oli-tin-ellada-ta-1-200-stin-athina/?utm_source=rss&utm_medium=rss&utm_campaign=kakokairia-argos-xerizose-pano-apo-1-600-dentra-se-oli-tin-ellada-ta-1-200-stin-athina",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T16:13:47+00:00",
+          "summary": "Σε 1607 ανέρχονται σύμφωνα με τον νεότερο απολογισμό της Πυροσβεστικής ο αριθμός των δέντρων που «ξερίζωσε» η κακοκαιρία Αργος. Μάλιστα πάνω από 1.,200 τέτεοιες περιπτώσεις σημειωθηκαν στο λεκανοπέδιο Αττικής. Νωρίτερα… Κακοκαιρία Άργος: Ξερίζωσε πάνω από 1.600 δέντρα σε όλη την Ελλάδα, τα 1.200 στην Αθήνα - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Σε κατάσταση έκτακτης ανάγκης η Σέριφος – Χείμαρροι λάσπης και πλημμυρισμένα σπίτια",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/notio_aigaio/se-katastasi-ektaktis-anagkis-i-serifos-xeimarroi-laspis-kai-plimmyrismena-spitia/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T16:06:36+00:00",
+          "summary": "Σε κατάσταση έκτακτης ανάγκης Πολιτικής Προστασίας κηρύχθηκε ο Δήμος Σερίφου, προκειμένου να αντιμετωπιστούν οι έκτακτες ανάγκες και να διαχειριστούν οι συνέπειες από τα έντονα καιρικά φαινόμενα που έπληξαν το νησί την Κυριακή 29 Νοεμβρίου και συνεχίστηκαν και σήμερα. Το πέρασμα της κακοκαιρίας «Άργος» προκάλεσε εκτεταμένα προβλήματα στη Σέριφο, με πλημμυρισμένες κατοικίες, κατοίκους να…"
+        },
+        {
+          "title": "Μπλόκο στις συγκεντρώσεις Κασιδιάρη",
+          "url": "https://www.kathimerini.gr/politics/564619291/mploko-stis-sygkentroseis-kasidiari/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T15:16:57+00:00",
+          "summary": "Με απαγόρευση πραγματοποίησης εκδηλώσεων από τον Ηλία Κασιδιάρη σε κλειστούς χώρους αναμένεται να διεξαχθεί η επερχόμενη προεκλογική περίοδος […]"
+        },
+        {
+          "title": "Στη Βουλή η μήνυση Λαζαράτου για τα μη κρατικά ΑΕΙ",
+          "url": "https://www.tovima.gr/2026/11/30/society/sti-vouli-i-minysi-lazaratou-gia-ta-mi-kratika-aei/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T15:22:09+00:00",
+          "summary": "Η μήνυση του Πάνου Λαζαράτου στρέφεται κατά της πολιτικής ηγεσίας του υπουργείου Παιδείας και της ΕΘΑΑΕ και μιλά για «απόλυτη αδιαφάνεια και αυθαιρεσία» στα μητρώα αξιολόγησης - Ποια αδικήματα θέτει και τι αμφισβητεί για την αδειοδότηση των μη κρατικών πανεπιστημίων;"
+        },
+        {
+          "title": "Μικέλα Χαρτουλάρη: «61 Πολαρόιντ για την ελληνική περιπέτεια» στο Κερατσίνι",
+          "url": "https://www.efsyn.gr/tehnes/1520420/mikela-hartoylari-61-polaroint-gia-tin-elliniki-peripeteia-sto-keratsini/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T16:05:39+00:00",
+          "summary": "Στο βιβλίο, η Μικέλα Χαρτουλάρη συγκεντρώνει 61 συνομιλίες με ανθρώπους από διαφορετικά πεδία της επιστήμης, της πολιτικής σκέψης, της Ιστορίας, της κοινωνικής έρευνας, της τέχνης και της λογοτεχνίας, επιχειρώντας μια λοξή, πολυφωνική περιήγηση στην ελληνική πραγματικότητα"
+        },
+        {
+          "title": "Ημαθία: Νεκρός 68χρονος σε τροχαίο – Σύγκρουση μοτοποδήλατου με Ι.Χ.",
+          "url": "https://www.naftemporiki.gr/society/2196574/imathia-nekros-68chronos-se-trochaio-sygkroysi-motopodilatoy-me-i-ch/?utm_source=rss&utm_medium=rss&utm_campaign=imathia-nekros-68chronos-se-trochaio-sygkroysi-motopodilatoy-me-i-ch",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T16:10:56+00:00",
+          "summary": "Tην τελευταία του πνοή άφησε 68χρονος σε τροχαίο δυστύχημα που σημειώθηκε το μεσημέρι της Δευτέρας στο 3ο χιλιόμετρο της επαρχιακής οδού Πλατάνου – Πρασινάδας, στην Ημαθία. Σύμφωνα με την Αστυνομία,… Ημαθία: Νεκρός 68χρονος σε τροχαίο – Σύγκρουση μοτοποδήλατου με Ι.Χ. - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Η ΕΑΕΕ κρούει τον κώδωνα του κινδύνου για τον τουρισμό",
+          "url": "https://www.ertnews.gr/eidiseis/i-eaee-krouei-ton-kodona-tou-kindynou-gia-ton-tourismo/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T15:56:54+00:00",
+          "summary": "Ευθέως στο στόχαστρο των κυβερνοεγκληματιών βρίσκεται ο ελληνικός τουριστικός κλάδος, με την Ένωση Ασφαλιστικών Εταιρειών Ελλάδος (ΕΑΕΕ) να κρούει τον κώδωνα του κινδύνου για την αυξημένη ευαλωτότητα των ξενοδοχείων και των τουριστικών επιχειρήσεων απέναντι στις ψηφιακές επιθέσεις. Σύμφωνα με τα επίσημα στοιχεία της ΕΑΕΕ, τα οποία παρουσίασε ο Επικεφαλής της Ομάδας Εργασίας Cyber Insurance της…"
+        },
+        {
+          "title": "Βαγγέλης Λιάκος: Πατρίς, εταιρεία, οικογένεια",
+          "url": "https://www.kathimerini.gr/politics/564619321/vaggelis-liakos-patris-etaireia-oikogeneia/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T15:16:39+00:00",
+          "summary": "Η ζυγαριά του πολιτικού κόστους έγειρε υπέρ της εξόδου του από την κυβέρνηση, μόλις δύο εβδομάδες μετά την ορκωμοσία του. Τι τον οδήγησε στην παραίτηση."
+        },
+        {
+          "title": "Διεύρυνση ΕΕ: Ποιες τέσσερις χώρες βρίσκονται πιο κοντά στην ένταξη",
+          "url": "https://www.tovima.gr/2026/11/30/world/dieyrynsi-ee-poies-tesseris-xores-vriskontai-pio-konta-stin-entaksi/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T14:59:41+00:00",
+          "summary": "Η διεύρυνση της ΕΕ και η προοπτική ένταξης των Δυτικών Βαλκανίων βρίσκεται ψηλά στην ευρωπαϊκή διπλωματική ατζέντα, ενόψει και της ανάληψης της προεδρίας της ΕΕ από την Ελλάδα, το δεύτερο εξάμηνο του 2027."
+        },
+        {
+          "title": "Συγκινεί ο Βιν Ντίζελ 13 χρόνια μετά τον θάνατο του Πολ Γουόκερ: «Κράτησα την υπόσχεσή μου»",
+          "url": "https://www.efsyn.gr/life/1520653/sygkinei-o-vin-ntizel-13-hronia-meta-ton-thanato-toy-pol-goyoker-kratisa-tin-yposhesi-moy/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T15:57:14+00:00",
+          "summary": "Η ανάρτηση του σταρ του Χόλιγουντ για τον στενό του φίλο και συμπρωταγωνιστή στις ταινίες Fast & Furious."
+        },
+        {
+          "title": "Η Ρωσία παρέδωσε άρματα μάχης T-90S στο αυταρχικό καθεστώς της Μιανμάρ",
+          "url": "https://www.naftemporiki.gr/kosmos/2196567/i-rosia-paredose-armata-machis-t-90-sto-aytarchiko-kathestos-tis-mianmar/?utm_source=rss&utm_medium=rss&utm_campaign=i-rosia-paredose-armata-machis-t-90-sto-aytarchiko-kathestos-tis-mianmar",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T16:03:35+00:00",
+          "summary": "Ρωσικά άρματα μάχης T-90S έφτασαν στη Μιανμάρ στο πλαίσιο συμφωνίας εξαγωγής, σύμφωνα με τηλεοπτικό ρεπορτάζ του Zvezda, του τηλεοπτικού καναλιού του ρωσικού υπουργείου Άμυνας. Η αποστολή αυτή αποτελεί την πιο… Η Ρωσία παρέδωσε άρματα μάχης T-90S στο αυταρχικό καθεστώς της Μιανμάρ - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Χαλκιδική: Σε γιορτινούς ρυθμούς ο Δήμος Πολυγύρου – Το πρόγραμμα των φωταγωγήσεων των χριστουγεννιάτικων δέντρων",
+          "url": "https://www.ertnews.gr/ert3/kentriki-makedonia/xalkidiki-se-giortinous-rythmous-o-dimos-polygyrou-to-programma-ton-fotagogiseon-ton-xristougenniatikon-dentron/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T15:51:46+00:00",
+          "summary": "Σε γιορτινούς ρυθμούς μπαίνει ο Δήμος Πολυγύρου, με τις φωταγωγήσεις των χριστουγεννιάτικων δέντρων να μεταφέρουν το πνεύμα των Χριστουγέννων σε κάθε γωνιά του Δήμου, από τις 4 έως και τις 20 Δεκεμβρίου. Η αρχή έγινε ήδη από τον Ταξιάρχη, όπου στις 7 Νοεμβρίου 2026 φωταγωγήθηκε το πρώτο χριστουγεννιάτικο δέντρο της χώρας, σηματοδοτώντας την έναρξη της ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "«Αντώνιος & Κλεοπάτρα»: Ενα νέο ταλέντο γεννιέται",
+          "url": "https://www.kathimerini.gr/culture/tv/564622396/antonios-amp-kleopatra-ena-neo-talento-gennietai/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T15:11:00+00:00",
+          "summary": "Η Δάφνη ζει τη δική της μεγάλη στιγμή, ο Αντώνης και η Κλεοπάτρα παρασύρονται από το πάθος τους, ενώ μια αποκάλυψη ετοιμάζεται να αιφνιδιάσει τον Κοσμά, σήμερα, Δευτέρα 30 Νοεμβρίου, στις 18:40, στον ΣΚΑΪ."
+        },
+        {
+          "title": "Θα μας πάρει τις δουλειές η τεχνητή νοημοσύνη;",
+          "url": "https://www.tovima.gr/2026/11/30/to-vima-intelligence/tha-mas-parei-tis-douleies-i-texniti-noimosyni/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T14:52:23+00:00",
+          "summary": "Τρεις στους τέσσερις Έλληνες εκτιμούν ότι η τεχνητή νοημοσύνη θα καταργήσει περισσότερες θέσεις εργασίας από όσες θα δημιουργήσει. Τα ευρήματα της νέας έρευνας της διαΝΕΟσις για το τι πιστεύουν οι Έλληνες για την τεχνητή νοημοσύνη στην εργασία είναι αποκαλυπτικά."
+        },
+        {
+          "title": "Τροπολογία του ΚΚΕ για την κατάργηση των περικοπών των κύριων και επικουρικών συντάξεων λόγω θανάτου",
+          "url": "https://www.efsyn.gr/politiki/1520624/tropologia-toy-kke-gia-tin-katargisi-ton-perikopon-ton-kyrion-kai-epikoyrikon-syntaxeon-logo-thanatoy/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T15:53:47+00:00",
+          "summary": "Το ΚΚΕ προτείνει το συνολικό ποσό της σύνταξης λόγω θανάτου να συνεχίσει να καταβάλλεται μετά την παρέλευση της πρώτης τριετίας, ανεξαρτήτως ηλικίας, εργασίας, αυτοαπασχόλησης ή λήψης σύνταξης από οποιαδήποτε άλλη πηγή."
+        },
+        {
+          "title": "Στη Σαλαμίνα την Τρίτη ο Κ. Μητσοτάκης – Θα επισκεφθεί τη φρεγάτα «Νέαρχος» στον Ναύσταθμο",
+          "url": "https://www.naftemporiki.gr/politics/2196560/sti-salamina-tin-triti-o-k-mitsotakis-tha-episkefthei-ti-fregata-nearchos-ston-naystathmo/?utm_source=rss&utm_medium=rss&utm_campaign=sti-salamina-tin-triti-o-k-mitsotakis-tha-episkefthei-ti-fregata-nearchos-ston-naystathmo",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T15:49:57+00:00",
+          "summary": "Ο πρωθυπουργός Κυριάκος Μητσοτάκης αύριο Τρίτη στις 11.00 το πρωί θα επισκεφθεί τη φρεγάτα «Νέαρχος», στον Ναύσταθμο Σαλαμίνας. Ακολούθως το μεσημέρι, ο πρωθυπουργός και πρόεδρος της Νέας Δημοκρατίας θα συναντηθεί… Στη Σαλαμίνα την Τρίτη ο Κ. Μητσοτάκης – Θα επισκεφθεί τη φρεγάτα «Νέαρχος» στον Ναύσταθμο - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Ένοχοι δύο άνδρες για διάρρηξη στην εξοχική κατοικία του πρίγκιπα Ουίλιαμ – Έκλεψαν κοσμήματα και ρολόι",
+          "url": "https://www.ertnews.gr/eidiseis/enoxoi-dyo-andres-gia-diarriksi-stin-eksoxiki-katoikia-tou-prigkipa-ouiliam-eklepsan-kosmimata-kai-roloi/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T15:30:00+00:00",
+          "summary": "Δύο Αλβανοί άνδρες ομολόγησαν τη Δευτέρα (30/11) στο δικαστήριο ότι εισέβαλαν στο εξοχικό σπίτι του πρίγκιπα Ουίλιαμ νωρίτερα αυτόν τον μήνα, κλέβοντας έξι ζευγάρια μανικετόκουμπα και ένα ρολόι. Ο 34χρονος Μίργκεν Ντόκου και ο 32χρονος Άριλεν Ντότσι δήλωσαν ένοχοι για διάρρηξη, σε δικαστήριο στο Νόριτς της ανατολικής Αγγλίας. Σύμφωνα με όσα ακούστηκαν στο δικαστήριο, το ... Περισσότερα…"
+        },
+        {
+          "title": "«Μία ακόμα επίθεση»: Ο Νετανιάχου ζήτησε παράταση της θητείας του για να «τελειώσει τη δουλειά» με το Ιράν",
+          "url": "https://www.kathimerini.gr/world/564622927/mia-akoma-epithesi-o-netaniachoy-zitise-paratasi-tis-thiteias-toy-gia-na-teleiosei-ti-doyleia-me-to-iran/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T15:09:08+00:00",
+          "summary": "Ο Νετανιάχου φέρεται να επιδίωξε τη συναίνεση του πολιτικού του αντιπάλου για νέα στρατιωτική επιχείρηση κατά της Τεχεράνης, εν μέσω των διεργασιών για τον σχηματισμό κυβέρνησης στο Ισραήλ."
+        },
+        {
+          "title": "Ρωσία: Προσκαλεί τους Ευρωπαίους στη Μόσχα και τους απειλεί με «σύντομο» πόλεμο",
+          "url": "https://www.tovima.gr/2026/11/30/world/rosia-proskalei-tous-eyropaious-sti-mosxa-kai-tous-apeilei-me-syntomo-polemo/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T14:51:43+00:00",
+          "summary": "Η Μόσχα επαναφέρει την πυρηνική απειλή ενώ προσκαλεί τους Ευρωπαίους σε συνομιλίες – Ένταση στη Βαλτική, αδιέξοδο στην Ουκρανία"
+        },
+        {
+          "title": "Δούκας κατά Μπακογιάννη για τα Σπιτάκια Ανακύκλωσης: «Δεν θα πληρώσουμε τον λογαριασμό από επιλογές άλλων»",
+          "url": "https://www.efsyn.gr/ellada/1520631/doykas-aihmes-kata-mpakogianni-gia-ta-spitakia-anakyklosis-den-tha-plirosoyme-ton-logariasmo-apo-epiloges-allon/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T15:48:35+00:00",
+          "summary": "Πέρασε ομόφωνα από το δημοτικό συμβούλιο της Αθήνας, το ψήφισμα για καταγγελία της σύμβασης με την Ανταποδοτική Ανακύκλωση και τη διεκδίκηση αποζημιώσεων."
+        },
+        {
+          "title": "«Εξοικονομώ» και «Εξοικονομώ Επιχειρώ»: Παράταση σε συγκεκριμένες κατηγορίες δικαιούχων για ολοκλήρωση των παρεμβάσεων",
+          "url": "https://www.naftemporiki.gr/finance/economy/2196547/exoikonomo-kai-exoikonomo-epicheiro-paratasi-se-sygkekrimenes-katigories-dikaioychon-gia-oloklirosi-ton-paremvaseon/?utm_source=rss&utm_medium=rss&utm_campaign=exoikonomo-kai-exoikonomo-epicheiro-paratasi-se-sygkekrimenes-katigories-dikaioychon-gia-oloklirosi-ton-paremvaseon",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T15:48:01+00:00",
+          "summary": "Επιπλέον χρόνο για την ολοκλήρωση των εγκεκριμένων παρεμβάσεων ενεργειακής αναβάθμισης κατοικιών και επιχειρήσεων δίνουν σε συγκεκριμένες κατηγορίες δικαιούχων των προγραμμάτων «Εξοικονομώ» και «Εξοικονομώ Επιχειρώ» το υπουργείο Περιβάλλοντος & Ενέργειας και… «Εξοικονομώ» και «Εξοικονομώ Επιχειρώ»: Παράταση σε συγκεκριμένες κατηγορίες δικαιούχων για ολοκλήρωση των παρεμβάσεων - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Αντιπλημμυρικά έργα σε Αργολίδα και Λακωνία",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/tripoli/antiplimmyrika-erga-se-argolida-kai-lakonia/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T15:25:24+00:00",
+          "summary": "Στην έγκριση δημοπράτησης δύο έργων αντιπλημμυρικής προστασίας στην Αργολίδα και τη Λακωνία, συνολικού προϋπολογισμού 1,5 εκατ. ευρώ, προχώρησε η Περιφερειακή Επιτροπή της Πελοποννήσου. Ειδικότερα, εγκρίθηκε η δημοπράτηση των ακόλουθων έργων: – Π.Ε. Αργολίδας: «Καθαρισμός – Συντήρηση ρεμάτων και χειμάρρων», προϋπολογισμού 600.000 ευρώ, με χρηματοδότηση από το Περιφερειακό Πρόγραμμα Ανάπτυξης…"
+        },
+        {
+          "title": "Κακοκαιρία «Αργος»: Πάνω από 1.200 κλήσεις για κοπές δέντρων στην Αττική",
+          "url": "https://www.kathimerini.gr/society/564622936/kakokairia-argos-pano-apo-1-200-kliseis-gia-kopes-dentron-stin-attiki/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T15:07:34+00:00",
+          "summary": "Συνολικά 270 πυροσβέστες με 106 οχήματα επιχειρούν στην περιφέρεια Αττικής - Κλήσεις για αφαιρέσεις αντικειμένων, αντλήσεις υδάτων και μεταφορές πολιτών σε ασφαλή σημεία."
+        },
+        {
+          "title": "5ο GenAI Summit: Οι AI agents είναι έτοιμοι. Οι επιχειρήσεις;",
+          "url": "https://www.tovima.gr/2026/11/30/market/5o-genai-summit-oi-ai-agents-einai-etoimoi-oi-epixeiriseis/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T14:43:45+00:00",
+          "summary": "7.000 builders και tech leaders από 10+ χώρες και 70 χορηγοί και συνεργάτες έδωσαν για μια ακόμα χρονιά το \"παρών\" στο 5ο GenAI Summit, το μεγαλύτερο συνέδριο για την Παραγωγική Τεχνητή Νοημοσύνη στη Νοτιοανατολική Ευρώπη."
+        },
+        {
+          "title": "Θεσσαλονίκη: Καταδίκη 44χρονου για revenge porn κατά 38χρονης – Είχε προηγηθεί η καταδίκη του πρώην συντρόφου της",
+          "url": "https://www.efsyn.gr/ellada/1520632/thessaloniki-katadiki-44hronoy-gia-revenge-porn-kata-38hronis-eihe-proigithei-i-katadiki-toy-proin-syntrofoy-tis/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T15:47:29+00:00",
+          "summary": "Σε ποινή φυλάκισης 5 ετών καταδικάστηκε 44χρονος για υπόθεση δημοσιοποίησης προσωπικών φωτογραφιών και βίντεο σεξουαλικού περιεχομένου με θύμα 38χρονη. Το Τριμελές Εφετείο Κακουργημάτων Θεσσαλονίκης τον έκρινε ένοχο για παραβίαση προσωπικών δεδομένων με σκοπό βλάβης, πράξη που διώκεται σε βαθμό κακουργήματος. Του αναγνώρισε το ελαφρυντικό του πρότερου σύννομου βίου, ενώ η εκτέλεση της ποινής…"
+        },
+        {
+          "title": "Βουλή: Τροπολογία ΚΚΕ για την «καθολική κατάργηση των περικοπών κύριων και επικουρικών συντάξεων»",
+          "url": "https://www.naftemporiki.gr/politics/2196550/voyli-tropologia-kke-gia-tin-katholiki-katargisi-ton-perikopon-kyrion-kai-epikoyrikon-syntaxeon/?utm_source=rss&utm_medium=rss&utm_campaign=voyli-tropologia-kke-gia-tin-katholiki-katargisi-ton-perikopon-kyrion-kai-epikoyrikon-syntaxeon",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T15:43:07+00:00",
+          "summary": "Τροπολογία που προβλέπει την «καθολική κατάργηση των περικοπών των κύριων και επικουρικών συντάξεων» κατέθεσε το ΚΚΕ στο νομοσχέδιο του υπουργείου Εργασίας για τους «Κανόνες στη χρήση της τεχνητής νοημοσύνης στην… Βουλή: Τροπολογία ΚΚΕ για την «καθολική κατάργηση των περικοπών κύριων και επικουρικών συντάξεων» - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Πτώσεις δέντρων σε περιοχές της Κοζάνης από την έντονη χιονόπτωση",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/kozani/ptoseis-dentron-se-perioxes-tis-kozanis-apo-tin-entoni-xionoptosi/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T15:24:32+00:00",
+          "summary": "Προβλήματα σε διάφορες περιοχές της Περιφερειακής Ενότητας Κοζάνης προκάλεσε η έντονη χιονόπτωση, με πτώσεις δέντρων και σπασμένα κλαδιά να καταγράφονται σε οικισμούς και σημεία του οδικού δικτύου. Στην Τοπική Κοινότητα Χαραυγής έπεσαν συνολικά επτά δέντρα. Τα δέντρα που έπεσαν στο οδικό δίκτυο και εμπόδιζαν τη διέλευση των οχημάτων έχουν ήδη απομακρυνθεί από συνεργεία Πολιτικής Προστασίας ...…"
+        },
+        {
+          "title": "Στη θρονική εορτή του Οικουμενικού Πατριαρχείου ο Κωνσταντίνος Τασούλας",
+          "url": "https://www.kathimerini.gr/politics/564622876/sti-throniki-eorti-toy-oikoymenikoy-patriarcheioy-o-konstantinos-tasoylas/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T14:57:50+00:00",
+          "summary": "Η Θεία Λειτουργία τελέστηκε στον Πατριαρχικό Ναό του Αγίου Γεωργίου στο Φανάρι, προεξάρχοντος του Οικουμενικού Πατριάρχη Βαρθολομαίου, ενώ τον θείο λόγο κήρυξε ο Πάπας και Πατριάρχης Αλεξανδρείας και Πάσης Αφρικής Θεόδωρος Β΄"
+        },
+        {
+          "title": "Γκλαούκ Κονιούφτσα: «Μην αφήνετε το Κόσοβο εκτός Ευρώπης»",
+          "url": "https://www.tovima.gr/2026/11/30/diplomatia/gklaouk-koniouftsa-min-afinete-to-kosovo-ektos-eyropis/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T14:19:45+00:00",
+          "summary": "Ο υπουργός Εξωτερικών του Κοσόβου, Γκλαούκ Κονιούφτσα, εξηγεί τι ζητάει η Πρίστινα από την Αθήνα και γιατί - Ο «ελέφαντας» στις Βρυξέλλες και οι χώρες που αντιδρούν."
+        },
+        {
+          "title": "Το προφίλ του ακροδεξιού Αμπασκάλ: Ο παππούς δήμαρχος επί Φράνκο και η πολιτική διαδρομή με «λάβαρο» τον εθνικισμό",
+          "url": "https://www.efsyn.gr/kosmos/1520601/to-profil-toy-ispanoy-akrodexioy-ampaskal-o-pappoys-toy-dimarhos-toy-frankismoy-kai-i-politiki-diadromi-me-lavaro-ton-ethnikismo/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T15:39:52+00:00",
+          "summary": "«Έχει αυτές τις, σχεδόν παλιομοδίτικες, αντιλήψεις περί πίστης, θάρρους και τιμής, και αυτές οι αρχές τον καθιστούν εξαιρετικά άκαμπτο», παρατηρούν Ισπανοί ερευνητές πολιτικοί επιστήμονες"
+        },
+        {
+          "title": "149 «φίλοι» του έλεγαν ψέματα για 4 μήνες – Πώς η δημόσια τηλεόραση της Δανίας έστησε το πιο «σκληρό» ριάλιτι",
+          "url": "https://www.naftemporiki.gr/society/2196539/149-filoi-toy-elegan-psemata-gia-4-mines-pos-i-dimosia-tileorasi-tis-danias-estise-to-pio-skliro-rialiti/?utm_source=rss&utm_medium=rss&utm_campaign=149-filoi-toy-elegan-psemata-gia-4-mines-pos-i-dimosia-tileorasi-tis-danias-estise-to-pio-skliro-rialiti",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T15:40:30+00:00",
+          "summary": "Για τον Δανό κωμικό, ηθοποιό και σεναριογράφο Ράσμους Γουόλμπριτζ, η πρόταση να δημιουργήσει τη δική του δανέζικη εκδοχή της διάσημης παρωδίας τρόμου «Scary Movie» φάνταζε ως η ευκαιρία της ζωής… 149 «φίλοι» του έλεγαν ψέματα για 4 μήνες – Πώς η δημόσια τηλεόραση της Δανίας έστησε το πιο «σκληρό» ριάλιτι - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Προβλήματα στην τηλεθέρμανση της Κοζάνης – Διαρροές σε δύο οδούς και μειωμένη απόδοση στη Νέα Χαραυγή",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/kozani/provlimata-stin-tilethermansi-tis-kozanis-diarroes-se-dyo-odous-kai-meiomeni-apodosi-sti-nea-xaraygi/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T15:23:10+00:00",
+          "summary": "Προβλήματα στην τηλεθέρμανση αντιμετωπίζουν καταναλωτές στην Κοζάνη, καθώς δύο διαρροές σε κεντρικούς δρόμους της πόλης οδήγησαν σε προσωρινή διακοπή της παροχής θερμικής ενέργειας, προκειμένου να πραγματοποιηθούν εργασίες αποκατάστασης. Σύμφωνα με ανακοίνωση της ΔΕΥΑ Κοζάνης, οι διαρροές εντοπίστηκαν στις οδούς Μοσχοπόλεως και Νικοπόλεως. Για τον λόγο αυτό διακόπτεται προσωρινά η τηλεθέρμανση…"
+        },
+        {
+          "title": "Επίδομα θέρμανσης: Πότε θα γίνει η καταβολή της πρώτης δόσης",
+          "url": "https://www.kathimerini.gr/economy/local/564622864/epidoma-thermansis-pote-tha-ginei-i-katavoli-tis-protis-dosis/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T14:48:34+00:00",
+          "summary": "Στις 4 Δεκεμβρίου εκπνέει η προθεσμία για τις αιτήσεις."
+        },
+        {
+          "title": "Απολογίες για τα «σπιτάκια ανακύκλωσης» – Οι κατηγορούμενοι, τα αδικήματα",
+          "url": "https://www.tovima.gr/2026/11/30/dikaiosyni/apologies-gia-ta-spitakia-anakyklosis-oi-katigoroumenoi-ta-adikimata/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T14:00:19+00:00",
+          "summary": "Σε πλήρη εξέλιξη οι έρευνες της Ευρωπαϊκής Εισαγγελίας."
+        },
+        {
+          "title": "Ο ΠΑΟΚ απέκτησε τον NBAer Τζάστιν Άντερσον",
+          "url": "https://www.efsyn.gr/athlitismos/1520621/o-paok-apektise-ton-nbaer-tzastin-anterson/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T15:37:57+00:00",
+          "summary": "Πρόκειται για σημαντική ενίσχυση του ΠΑΟΚ με έναν έμπειρο παίκτη που έχει περάσει από αρκετές ομάδες στο NBA και που παράλληλα έχει αγωνιστεί και στην Euroleague."
+        },
+        {
+          "title": "Χ. Δούκας για «Σπιτάκια Ανακύκλωσης»: Η Αθήνα δεν θα πληρώσει αδιαμαρτύρητα τις επιλογές άλλων – Ο Δήμος Αθηναίων καταγγέλλει τη σύμβαση",
+          "url": "https://www.naftemporiki.gr/politics/2196544/ch-doykas-gia-spitakia-anakyklosis-i-athina-den-tha-plirosei-adiamartyrita-ton-logariasmo-ton-epilogon-allon-o-dimos-athinaion-kataggellei-ti-symvasi/?utm_source=rss&utm_medium=rss&utm_campaign=ch-doykas-gia-spitakia-anakyklosis-i-athina-den-tha-plirosei-adiamartyrita-ton-logariasmo-ton-epilogon-allon-o-dimos-athinaion-kataggellei-ti-symvasi",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T15:40:07+00:00",
+          "summary": "Την ενεργοποίηση της διαδικασίας καταγγελίας της σύμβασης με την Ανταποδοτική Ανακύκλωση και τη διεκδίκηση αποζημιώσεων αποφάσισε ομόφωνα το Δημοτικό Συμβούλιο της Αθήνας, κατά την 41η Τακτική Συνεδρίασή του, κατόπιν εισήγησης… Χ. Δούκας για «Σπιτάκια Ανακύκλωσης»: Η Αθήνα δεν θα πληρώσει αδιαμαρτύρητα τις επιλογές άλλων – Ο Δήμος Αθηναίων καταγγέλλει τη σύμβαση - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Ο Γιώργος Σούρλας μιλά για τη διαφθορά και τα πολιτικά ανταλλάγματα – «Πρέπει να τελειώσει αυτή η ιστορία»",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/volos/o-giorgos-sourlas-mila-gia-ti-diafthora-kai-ta-politika-antallagmata-prepei-na-teleiosei-ayti-i-istoria/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T15:21:00+00:00",
+          "summary": "«Και όπου υπάρχει διαφθορά δεν υπάρχει πολιτική βούληση», δήλωσε ο Γιώργος Σούρλας στην ΕΡΤ Βόλου, ανατρέχοντας στη θητεία του στο υπουργείο Υγείας και στο εθνικό σχέδιο διαφάνειας που εκπόνησε το 2013. Ο πρώην υπουργός, βουλευτής Μαγνησίας και αντιπρόεδρος της Βουλής μίλησε τη Δευτέρα 30 Νοεμβρίου 2026 στον Γιάννη Ξυνόπουλο, στην εκπομπή «Θεσσαλικό Περισκόπιο», με αφορμή ... Περισσότερα…"
+        },
+        {
+          "title": "Γερμανία – Ιταλία: Στο τραπέζι η ανάπτυξη νέου ευρωπαϊκού μαχητικού αεροσκάφους",
+          "url": "https://www.kathimerini.gr/world/564622846/germania-italia-sto-trapezi-i-anaptyxi-neoy-eyropaikoy-machitikoy-aeroskafoys/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T14:45:46+00:00",
+          "summary": "Οι υπουργοί Αμυνας των δύο χωρών θα συναντηθούν σύντομα με εκπροσώπους της αμυντικής βιομηχανίας."
+        },
+        {
+          "title": "Δεν γίνονται Γιορτές χωρίς μια βόλτα στο Lido",
+          "url": "https://www.tovima.gr/2026/11/30/elliniki-kouzina/den-ginontai-giortes-xoris-mia-volta-sto-lido/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T13:22:08+00:00",
+          "summary": "Από την Πόλη μέχρι το Παγκράτι, τα γλυκά του Lido κουβαλάνε 60 χρόνια ιστορίας και δεν έχουν αλλάξει στο παραμικρό."
+        },
+        {
+          "title": "Ημαθία: Νεκρός 68χρονος οδηγός μετά από τροχαίο – Τραυματίστηκε και η σύντροφός του",
+          "url": "https://www.efsyn.gr/ellada/1520618/imathia-nekros-odigos-meta-apo-trohaio-traymatistike-kai-i-syntrofos-toy/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T15:32:49+00:00",
+          "summary": "Σύγκρουση δικύκλου με Ι.Χ στην Ημαθία είχε ως τραγικό αποτέλεσμα τον θάνατο ενός 68χρονου άντρα"
+        },
+        {
+          "title": "Ευ. Μυτιληναίος: Επόμενη μεγάλη πρόκληση η αλλαγή του παραγωγικού μοντέλου",
+          "url": "https://www.naftemporiki.gr/business/2196535/ey-mytilinaios-epomeni-megali-proklisi-i-allagi-toy-paragogikoy-monteloy/?utm_source=rss&utm_medium=rss&utm_campaign=ey-mytilinaios-epomeni-megali-proklisi-i-allagi-toy-paragogikoy-monteloy",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T15:36:23+00:00",
+          "summary": "Στις προοπτικές της ελληνικής οικονομίας, τις στρατηγικές προτεραιότητες της METLEN και τις μεγάλες προκλήσεις που αντιμετωπίζει η ευρωπαϊκή βιομηχανία, αναφέρθηκε ο εκτελεστικός πρόεδρος της METLEN, Ευάγγελος Μυτιληναίος, κατά τη συμμετοχή… Ευ. Μυτιληναίος: Επόμενη μεγάλη πρόκληση η αλλαγή του παραγωγικού μοντέλου - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Θεσσαλονίκη: Πάνω από 53 εκατομμύρια επιβάτες κινήθηκαν με το Μετρό στην πρώτη διετία λειτουργίας του",
+          "url": "https://www.ertnews.gr/roi-idiseon/thessaloniki-pano-apo-53-ekatommyria-epivates-kinithikan-me-to-metro-stin-proti-dietia-leitourgias-tou/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T15:15:00+00:00",
+          "summary": "Περισσότεροι από 53,1 εκατομμύρια επιβάτες κινήθηκαν από τον Νοέμβριο του 2024 ως προς το πρώτο δεκαήμερο του τρέχοντος μήνα με το Μετρό Θεσσαλονίκης, το οποίο συμπληρώνει σήμερα δύο χρόνια από την έναρξη της λειτουργίας του, έχοντας πραγματοποιήσει περίπου 326.000 διαδρομές ώς το τέλος Οκτωβρίου του 2026, με ακρίβεια άφιξης 99,9% και σημαντικό θετικό αντίκτυπο στην ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "Υπόθεση «Καλυψώ»: Διεκόπη η δίκη των τελωνειακών για την απάτη με κινεζικές εισαγωγές",
+          "url": "https://www.kathimerini.gr/society/564622828/ypothesi-kalypso-sto-edolio-pente-teloneiakoi-gia-tin-apati-me-kinezikes-eisagoges/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T14:34:00+00:00",
+          "summary": "Στην Αθήνα η πρώτη δίκη στο πλαίσιο της μεγάλης έρευνας της Ευρωπαϊκής Εισαγγελίας – Διακόπηκε για τον Δεκέμβριο - Σε τουλάχιστον 800 εκατ. ευρώ υπολογίζεται η συνολική ζημία από τη φερόμενη δράση των εγκληματικών δικτύων."
+        },
+        {
+          "title": "«Νέαρχος»: Η δεύτερη Belharra εντάχθηκε στον Στόλο – Ο ορίζοντας του 2030",
+          "url": "https://www.tovima.gr/2026/11/30/diplomatia/nearxos-i-deyteri-belharra-entaxthike-ston-stolo-o-orizontas-tou-2030/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T12:47:03+00:00",
+          "summary": "Η ενίσχυση της αντιαεροπορικής άμυνας περιοχής, οι νέες επιχειρησιακές δυνατότητες του Πολεμικού Ναυτικού και ο σχεδιασμός για την αναβάθμιση των τεσσάρων ελληνικών FDI στην πλέον προηγμένη διαμόρφωση Standard 2+++ – Τα επόμενα βήματα με τις φρεγάτες «Φορμίων» και «Θεμιστοκλής»."
+        },
+        {
+          "title": "Αντιπρόεδρος ΕΚΤ: Η Γαλλία δεν θα αντιμετωπίσει σενάριο σαν την Ελλάδα του 2010",
+          "url": "https://www.efsyn.gr/oikonomia/1520622/antiproedros-ekt-i-gallia-den-tha-antimetopisei-senario-sta-tin-ellada-toy-2010/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T15:31:44+00:00",
+          "summary": "O αντιπρόεδρος της Ευρωπαϊκής Κεντρικής Τράπεζας (ΕΚΤ) Μπόρις Βούισιτς αποκλείει το ενδεχόμενο να αντιμετωπίσει η Γαλλία ένα σενάριο αντίστοιχο με εκείνο της Ελλάδας το 2010, ωστόσο, υπογραμμίζει την ανάγκη λήψης «δημοσιονομικών μέτρων» για τη μείωση του ελλείμματος και του γαλλικού δημόσιου χρέους. Όπως αναφέρει η γαλλική εφημερίδα Figaro, ο Μπόρις Βούισιτς δήλωσε προς εκπροσώπους των […]"
+        },
+        {
+          "title": "Μ. Αποστολάκη: Αφού αδράνησε επί χρόνια, η κυβέρνηση δεσμεύεται να εντάξει τους δανειολήπτες του πρώην ΟΕΚ στον εξωδικαστικό μηχανισμό",
+          "url": "https://www.naftemporiki.gr/politics/2196534/m-apostolaki-afoy-adranise-epi-chronia-i-kyvernisi-desmeyetai-na-entaxei-toys-daneioliptes-toy-proin-oek-ston-exodikastiko-michanismo/?utm_source=rss&utm_medium=rss&utm_campaign=m-apostolaki-afoy-adranise-epi-chronia-i-kyvernisi-desmeyetai-na-entaxei-toys-daneioliptes-toy-proin-oek-ston-exodikastiko-michanismo",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T15:30:15+00:00",
+          "summary": "Τη δέσμευση της κυβέρνησης για την ένταξη των οφειλών των δανειοληπτών του πρώην Οργανισμού Εργατικής Κατοικίας (ΟΕΚ) στην πλατφόρμα του εξωδικαστικού μηχανισμού απέσπασε η βουλευτής του ΠΑΣΟΚ, Μιλένα Αποστολάκη, κατά… Μ. Αποστολάκη: Αφού αδράνησε επί χρόνια, η κυβέρνηση δεσμεύεται να εντάξει τους δανειολήπτες του πρώην ΟΕΚ στον εξωδικαστικό μηχανισμό - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Ημαθία: Θανατηφόρα σύγκρουση μοτοποδηλάτου με Ι.Χ. – Νεκρός ο 68χρονος οδηγός, τραυματίστηκε 69χρονη",
+          "url": "https://www.ertnews.gr/roi-idiseon/imathia-thanatifora-sygkrousi-motopodilatou-me-i-x-nekros-o-68xronos-odigos-traymatistike-69xroni/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T15:03:00+00:00",
+          "summary": "Ένας 68χρονος έχασε την ζωή του και μία 69χρονη τραυματίστηκε σε τροχαίο δυστύχημα που σημειώθηκε το μεσημέρι της Δευτέρας (30/11) στην Ημαθία. Σύμφωνα με ανακοίνωση της Γενικής Περιφερειακής Αστυνομικής Διεύθυνσης Κεντρικής Μακεδονίας, το δυστύχημα σημειώθηκε περίπου στις 12.50 μμ, στο 3ο χιλιόμετρο της επαρχιακής οδού Πλατάνου – Πρασινάδας, όταν δίκυκλο μοτοποδήλατο με ρυμουλκούμενη καρότσα,…"
+        },
+        {
+          "title": "Σουηδία: Δεύτερη θητεία για τον Κρίστερσον με τη στήριξη της ακροδεξιάς",
+          "url": "https://www.kathimerini.gr/world/564622822/soyidia-deyteri-thiteia-gia-ton-kristerson-me-ti-stirixi-tis-akrodexias/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T14:25:45+00:00",
+          "summary": "Ο Κρίστερσον θα ηγηθεί συνασπισμού ανάμεσά στο δικό του κόμμα, τους Μετριοπαθείς, και τους Χριστιανοδημοκράτες, τους Φιλελεύθερους και το Κόμμα Κέντρου."
+        },
+        {
+          "title": "ΔΠΔ: Δικάζει τον «φίλο» του Τραμπ Ροντρίγκο Ντουτέρτε και συνεδριάζει εκτός Νέας Υόρκης",
+          "url": "https://www.tovima.gr/2026/11/30/world/dpd-dikazei-ton-filo-tou-tramp-rontrigko-ntouterte-kai-synedriazei-ektos-neas-yorkis/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T12:44:08+00:00",
+          "summary": "Η έναρξη της δίκης του πρώην προέδρου των Φιλιππίνων συμπίπτει με τις προσπάθειες των κρατών-μερών να αντιμετωπίσουν τις αμερικανικές κυρώσεις"
+        },
+        {
+          "title": "Βρετανία: Οι ασθενείς θα μπορούν να κάνουν εξέταση αίματος για τον εντοπισμό καρκίνων άγνωστης προέλευσης",
+          "url": "https://www.efsyn.gr/epistimi/1520561/vretania-oi-astheneis-tha-mporoyn-na-kanoyn-exetasi-aimatos-gia-ton-entopismo-karkinon-agnostis-proeleysis/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T15:18:43+00:00",
+          "summary": "Τι είναι η γονιδιωματική «υγρή βιοψία» και πώς μπορεί να βοηθήσει στους «μυστηριώδεις» καρκίνους."
+        },
+        {
+          "title": "Κακοκαιρία Άργος: Εργασίες της ΕΥΔΑΠ για αποκατάσταση βλαβών από πτώσεις δέντρων",
+          "url": "https://www.naftemporiki.gr/society/2196529/kakokairia-argos-ergasies-tis-eydap-gia-apokatastasi-vlavon-apo-ptoseis-dentron/?utm_source=rss&utm_medium=rss&utm_campaign=kakokairia-argos-ergasies-tis-eydap-gia-apokatastasi-vlavon-apo-ptoseis-dentron",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T15:29:20+00:00",
+          "summary": "Με ενισχυμένο προσωπικό επιχειρεί η ΕΥΔΑΠ να αποκαταστήσει τις ζημιές στο δίκτυο ύδρευσης, από εκριζώσεις και πτώσεις δέντρων, λόγω των ισχυρών ανέμων στην Αττική το τελευταίο εικοσιτετράωρο, εν μέσω της… Κακοκαιρία Άργος: Εργασίες της ΕΥΔΑΠ για αποκατάσταση βλαβών από πτώσεις δέντρων - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Γαλλία: Δικαστήριο επικύρωσε την πενταετή ποινή φυκάκισης του Σαρκοζί στην «υπόθεση Καντάφι» – Δεν πηγαίνει φυλακή προσώρας",
+          "url": "https://www.ertnews.gr/eidiseis/gallia-dikastirio-epikyrose-tin-pentaeti-poini-fykakisis-tou-sarkozi-stin-ypothesi-kantafi-den-pigainei-fylaki-prosoras/",
+          "source": "ertnews.gr",
+          "published": "2026-11-30T14:49:29+00:00",
+          "summary": "Γαλλικό εφετείο επικύρωσε τη Δευτέρα την καταδίκη του πρώην προέδρου Νικολά Σαρκοζί και την ποινή φυλάκισης πέντε ετών για «σύσταση συμμορίας της οποιας ήταν ο μοναδικός αποδέκτης», ένεκα της αναζήτησης παράνομης χρηματοδότησης από τη Λιβύη για την προεκλογική του εκστρατεία του 2007. Για να αιτιολογήσει την ποινή φυλάκισης, το εφετείο επικαλέστηκε «την εξαιρετική σοβαρότητα των ... Περισσότερα…"
+        },
+        {
+          "title": "Η περιπέτεια των υπαλλήλων του Οργανισμού Ανακύκλωσης",
+          "url": "https://www.kathimerini.gr/society/564619390/i-peripeteia-ton-ypallilon-toy-organismoy-anakyklosis/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-11-30T14:22:39+00:00",
+          "summary": "Είχαν δώσει αρνητική εισήγηση για τα «σπιτάκια». Στοχοποιήθηκαν. Διώχθηκαν. Και δικαιώθηκαν από τα δικαστήρια."
+        },
+        {
+          "title": "Παράταση στις επιδοτήσεις καυσίμων – Τι ισχύει για βενζίνη, diesel και πετρέλαιο θέρμανσης",
+          "url": "https://www.tovima.gr/2026/11/30/finance/paratasi-stis-epidotiseis-kaysimon-ti-isxyei-gia-venzini-diesel-kai-petrelaio-thermansis/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-11-30T12:29:50+00:00",
+          "summary": "Παρά την αποκλιμάκωση των τιμών, η κρατική στήριξη στην αντλία συνεχίζεται και τον Δεκέμβριο. Πόσο κερδίζουν οι καταναλωτές ανά λίτρο και τι αλλάζει στα καύσιμα."
+        },
+        {
+          "title": "Κουφονικολάκου: Εάν η ΕΛΑΣ έρθει πρώτο κόμμα, ο Τσίπρας θα τηλεφωνήσει στον Ανδρουλάκη για συνεργασία",
+          "url": "https://www.efsyn.gr/politiki/1520609/koyfonikolakoy-ean-i-elas-erthei-proto-komma-o-tsipras-tha-tilefonisei-ston-androylaki-gia-synergasia/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-11-30T15:13:15+00:00",
+          "summary": "«Η ΕΛΑΣ μιλάει για την ανάγκη προοδευτικής διακυβέρνησης της χώρας», τόνισε η εκπρόσωπος Τύπου του κόμματος."
+        },
+        {
+          "title": "Τηλεφωνική επικοινωνία Γεραπετρίτη με τον ΥΠΕΞ της Σαουδικής Αραβίας",
+          "url": "https://www.naftemporiki.gr/politics/2196516/tilefoniki-epikoinonia-gerapetriti-me-ton-ypex-tis-saoydikis-aravias/?utm_source=rss&utm_medium=rss&utm_campaign=tilefoniki-epikoinonia-gerapetriti-me-ton-ypex-tis-saoydikis-aravias",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-11-30T15:26:07+00:00",
+          "summary": "Τηλεφωνική επικοινωνία είχε ο Υπουργός Εξωτερικών, Γιώργος Γεραπετρίτης με τον ΥΠΕΞ της Σαουδικής Αραβίας. Στην τηλεφωνική συνομιλία, ο Γιώργος Γεραπετρίτης και ο πρίγκιπας Φαϊσάλ μπιν Φαρχάν Αλ Σαούντ συζήτησαν τη… Τηλεφωνική επικοινωνία Γεραπετρίτη με τον ΥΠΕΞ της Σαουδικής Αραβίας - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://www.ertnews.gr/feed/": {
+          "items": 35,
+          "status": "ok",
+          "secs": 0.9
+        },
+        "https://feeds.feedburner.com/kathimerini/DJpy": {
+          "items": 100,
+          "status": "ok",
+          "secs": 0.3
+        },
+        "https://www.tovima.gr/feed/": {
+          "items": 50,
+          "status": "ok",
+          "secs": 0.4
+        },
+        "https://www.efsyn.gr/feed.xml": {
+          "items": 90,
+          "status": "ok",
+          "secs": 1.3
+        },
+        "https://www.naftemporiki.gr/feed/": {
+          "items": 30,
+          "status": "ok",
+          "secs": 1.2
+        }
+      }
+    },
+    "bulgaria": {
+      "items": [
+        {
+          "title": "Автомобилните превозвачи у нас настояват за държавна подкрепа заради поскъпването на горивата",
+          "url": "https://www.bta.bg/bg/news/economy/1257828-avtomobilnite-prevozvachi-u-nas-nastoyavat-za-darzhavna-podkrepa-zaradi-poskapva",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T16:09:09+00:00",
+          "summary": "Камарата на автомобилните превозвачи в България (КАПБ) настоява в държавния бюджет за 2027 г. да бъдат предвидени средства за подпомагане на транспортния сектор заради високите цени на горивата. Това се посочва в становище на камарата, изпратено до БТА. От организацията изразяват безпокойство от липсата на предвидена подкрепа за автомобилния транспорт в проекта на държавния бюджет за 2027 г.…"
+        },
+        {
+          "title": "Според Божанов Китай или Русия стоят зад кибератаката срещу България",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/11/30/4986575_spored_bojanov_kitai_ili_rusiia_stoiat_zad/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T16:11:00+00:00",
+          "summary": "Зад кибератаката срещу България стоят Китай или Русия. Това заяви съпредседателят на \"Да, България\" Божидар Божанов в ефира на Би Ти Ви за протестната нота на Китай срещу него. Той твърди с \"висока степен на вероятност\", че именно Москва..."
+        },
+        {
+          "title": "Снимка на деня: Мелания Тръмп представи коледната украса на Белия дом",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sedmicata/2026/11/30/4986010_snimka_na_denia_melaniia_trump_predstavi_kolednata/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T15:00:00+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Не е извършен триаж в Спешна помощ и \"Пирогов\" при починалото след падане от трактор дете",
+          "url": "https://www.mediapool.bg/bulgaria/ne-e-izvarshen-triazh-v-speshna-pomosht-i-pirogov-pri-pochinaloto-sled-padane-ot-traktor-dete/",
+          "source": "Mediapool.bg",
+          "published": "2026-11-30T16:00:25+00:00",
+          "summary": "Медицински триаж не е извършен нито в Центъра за спешна медицинска помощ (ЦСМП) – София, нито в „Пирогов“ при случая с 10-годишния Росен, който почина след падане от трактор на 24 октомври. Това показват констативните протоколи от проверката на Изпълнителна агенция „Медицински надзор“ (ИАМН), съобщиха здравният министър Катя Ивкова и директорът на дирекция „Спешна медицинска помощ“ в…"
+        },
+        {
+          "title": "Freezing Weather to Continue Across Bulgaria on Monday, Temperatures of -9°C",
+          "url": "https://www.novinite.com/view_news.php?id=241835",
+          "source": "Novinite.com (Sofia News Agency)",
+          "published": "2026-11-29T16:53:48+00:00",
+          "summary": "Temperatures across Bulgaria are forecast to fall to as low as -9°C, with icy winds, snowfall and blizzard conditions expected to persist through Monday, November 30. Cold air will continue moving into the country overnight, bringing moderate northerly and northeasterly winds that will strengthen in eastern Bulgaria. Snowfall is expected mainly in mountainous areas, with the heaviest amounts…"
+        },
+        {
+          "title": "Bulgaria’s authorities discuss steps to deal with tanker stranded on the rocks near Sozopol",
+          "url": "https://sofiaglobe.com/2026/11/30/bulgarias-authorities-discuss-steps-to-deal-with-tanker-stranded-on-the-rocks-near-sozopol/",
+          "source": "The Sofia Globe",
+          "published": "2026-11-30T11:40:31+00:00",
+          "summary": "Bulgaria’s authorities have held discussions on how to deal with the oil tanker Kairos, stranded on the rocks near Sozopol,"
+        },
+        {
+          "title": "Международна конференция за опазване на подводното културно наследство ще се проведе в Бургас в началото на декември",
+          "url": "https://www.bta.bg/bg/news/lik/1257836-mezhdunarodna-konferentsiya-za-opazvane-na-podvodnoto-kulturno-nasledstvo-shte-s",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T16:08:43+00:00",
+          "summary": "Втората международна конференция „Разширяване на Големия син хоризонт – иновативни практики и насоки за политики за устойчиво управление и опазване на подводното културно наследство“ (Widening the Big Blue Horizon) ще се проведе на 3 и 4 декември в Културен център „Морско казино“ в Бургас. Форумът е под патронажа на ЮНЕСКО и се организира в рамките на европейския проект BCThubs (Blue Culture…"
+        },
+        {
+          "title": "Кой печели голямата награда в киноиграта \"Запознай се с техните\"",
+          "url": "https://www.dnevnik.bg/razvlechenie/2026/11/30/4986562_koi_pecheli_goliamata_nagrada_v_kinoigrata_zapoznai_se/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T15:36:00+00:00",
+          "summary": "Приключи киноиграта на \"Дневник\" и \"Форум филм България\", свързана с филма \"Запознай се с техните\", който излезе по кината на 27 ноември, като са ясни участниците, които печелят награди от второ ниво, както и носителят на голямата награда. ..."
+        },
+        {
+          "title": "Турция е приела на въоръжение първите дрон-изтребители Kizilelma",
+          "url": "https://www.capital.bg/politika_i_ikonomika/otbrana/2026/11/30/4986447_turciia_e_priela_na_vuorujenie_purvite/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T14:30:00+00:00",
+          "summary": "Турският отбранителен гигант Baykar, който произвежда знаменитите ударни дронове \"Байрактар\", най-вероятно за втори път ще се впише в историята на авиацията, тъй като е постигнал първоначални оперативни способности на първия безпилотен изтребител Bayraktar Kizilelma. Според официално изявление на компанията от 19 ноември турските сили за сигурност вече са получили за бойно използване три машини…"
+        },
+        {
+          "title": "\"Смъртна заплаха\". Ръководителят на окупираната Запорожка област предупреди да не се пътува по \"сухопътния мост\" към Крим",
+          "url": "https://www.mediapool.bg/voina-v-ukraina/smartna-zaplaha-rakovoditelyat-na-okupiranata-zaporozhka-oblast-predupredi-da-ne-se-patuva-po-suhopatniya-most-kam-krim/",
+          "source": "Mediapool.bg",
+          "published": "2026-11-30T15:54:53+00:00",
+          "summary": "Движението през нощта по магистрала Р-280 „Новоросия“, която след частичното разрушаване на Кримския мост се превърна в единствения пълноценен сухопътен маршрут за снабдяване на анексирания полуостров, представлява смъртна опасност.Това заяви назначеният от Москва ръководител на окупираната част на Запорожска област Евгений Балицки.По думите му в тъмната част на денонощието над „сухопътния мост“…"
+        },
+        {
+          "title": "Bulgaria’s Foreign Ministry warns of flight disruptions at several airports across Europe",
+          "url": "https://sofiaglobe.com/2026/11/30/bulgarias-foreign-ministry-warns-of-flight-disruptions-at-several-airports-across-europe/",
+          "source": "The Sofia Globe",
+          "published": "2026-11-30T11:20:13+00:00",
+          "summary": "Bulgaria’s Foreign Ministry said on November 30 that as of noon, according to data from its situation centre, there were"
+        },
+        {
+          "title": "Турция ще задълбочи борбата срещу терористичните организации, заяви вътрешният министър пред окръжни ръководители на разузнаването",
+          "url": "https://www.bta.bg/bg/news/balkans/1257854-turtsiya-shte-zadalbochi-borbata-sreshtu-teroristichnite-organizatsii-zayavi-va",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T16:06:38+00:00",
+          "summary": "Министърът на вътрешните работи на Турция Мустафа Чифтчи заяви, че страната ще задълбочи борбата срещу терористичните организации, предаде турската частна информационна агенция ДХА, позовавайки се на изявление на министърa по време на среща с ръководителите на разузнаването от 81-те окръга на страната. На срещата за оценка на дейността на полицейското разузнаване в столицата Анкара министър…"
+        },
+        {
+          "title": "Ще се търси отговорност от шефа на \"Пирогов\", ако се установят пропуски след смъртта на дете",
+          "url": "https://www.dnevnik.bg/zdrave/2026/11/30/4986503_ivkova_shte_tursi_otgovornost_ot_shefa_na_pirogov_ako/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T15:26:00+00:00",
+          "summary": "\"Ако проверката действително установи липса на триаж, аз лично ще потърся отговорност и от директора на Център за спешна медицинска помощ в София, и от директора на болница \"Пирогов\". Това коментира здравния министър Катя Ивкова по повод случая от..."
+        },
+        {
+          "title": "Класацията К100 | Най-големите транспортни компании: Авиовъзход, бурно море и тежки камиони",
+          "url": "https://www.capital.bg/biznes/kompanii/2026/12/17/4966897_klasaciiata_k100_nai-golemite_transportni_kompanii/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T13:52:00+00:00",
+          "summary": "[[img:4967034]]Статията е част от класацията на \"Капитал\" \"К100: Най-големите компании в България\". Достъп до пълната класация имат читателите с абонамент \"Kpro Принт Premium\" и \"Капитал Про\". Вижте още за бизнес доклада. Класацията К100 може да бъде закупена в хартиен формат тук. През ноември очаквайте Bulgaria Top 500 Companies. Бизнес докладът на английски ще съдържа анализи и база от данни с…"
+        },
+        {
+          "title": "Втори ден хаос, закъснения и изнервени пътници на летището в София",
+          "url": "https://www.mediapool.bg/bulgaria/vtori-den-haos-zakasneniya-i-iznerveni-patnitsi-na-letishteto-v-sofiya/",
+          "source": "Mediapool.bg",
+          "published": "2026-11-30T15:52:32+00:00",
+          "summary": "Втори ден продължава хаосът на летището в София, чийто концесионер е \"СОФ Кънект\", рекламиращ го като 5-звезден аеропорт. Хиляди пътници продължават да са блокирани и в неведение кога ще излетят или кацнат, полети се отлагат, пренасочват или закъсняват с часове. Информацията за случващото се от отговорните институции е откъслечна или изобщо липсва.Това се случва за втора поредна година, но този…"
+        },
+        {
+          "title": "VDL receives ‘Blueprint to power Europe’s economy with industrial AI’",
+          "url": "https://sofiaglobe.com/2026/11/30/vdl-receives-blueprint-to-power-europes-economy-with-industrial-ai/",
+          "source": "The Sofia Globe",
+          "published": "2026-11-30T11:10:11+00:00",
+          "summary": "European Commission (EC) President Ursula von der Leyen received on November 30 a blueprint from Jim Hagemann Snabe, Special Envoy"
+        },
+        {
+          "title": "Аджерпрес: „Вестас“ ще достави турбини за вятърния парк „Дунареа Ийст“ на „Резолв Енърджи“ в Румъния",
+          "url": "https://www.bta.bg/bg/news/balkans/1257858-adzherpres-vestas-shte-dostavi-turbini-za-vyatarniya-park-dunarea-iyst-na-",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T16:05:32+00:00",
+          "summary": "„Резолв Енържди“ (Rezolv Energy), независим производител на енергия от възобновяеми източници, подписа споразумение с „Вестас“ (Vestas) за доставка и обслужване на турбини за вятърния парк „Дунарея Ийст“ (Dunarea East) с капацитет 292,5 MВт, разположен в окръг Констанца, предаде за БТА румънската агенция Аджерпрес. Съгласно споразумението „Вестас“ ще достави 45 турбини EnVentus V162, всяка с…"
+        },
+        {
+          "title": "Община Плевен обяви 2 декември за неучебен заради студа",
+          "url": "https://www.dnevnik.bg/obrazovanie/2026/11/30/4986552_obshtina_pleven_obiavi_2_dekemvri_za_neucheben_zaradi/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T15:18:00+00:00",
+          "summary": "Община Плевен обяви 2 декември (сряда) за неучебен ден. Причината е много ниските сутрешни температури, които се очакват да достигнат около минус 16 градуса, съобщи \"Нова телевизия\". Заповедта важи за всички училища и центрове за..."
+        },
+        {
+          "title": "Нискоемисионната зона в София влиза в сила от 1 декември, остава въпросът за ефективния контрол",
+          "url": "https://www.capital.bg/politika_i_ikonomika/gradove/2026/11/30/4986434_niskoemisionnata_zona_v_sofiia_vliza_v_sila_utre/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T13:49:00+00:00",
+          "summary": "На 1 декември 2026 г. (вторник) за трета поредна година влиза в сила Зоната за ниски емисии в София. Както и предишни години в нея - до 28 февруари 2027 г., ще действат ограничения за движение на най-старите и замърсяващи автомобили: в т.нар. Малък ринг (центърът на града) е забранено движението на автомобили от I и II екогрупа, а в т.нар. Голям ринг (широкият център) е забранено движението на…"
+        },
+        {
+          "title": "\"Демократична България\" поиска оставката на цялото ръководство на \"Топлофикация София\"",
+          "url": "https://www.mediapool.bg/bulgaria/demokratichna-bulgaria-poiska-ostavkata-na-tsyaloto-rakovodstvo-na-toplofikatsiya-sofiya/",
+          "source": "Mediapool.bg",
+          "published": "2026-11-30T14:52:45+00:00",
+          "summary": "Председателите на „Да България“, Божидар Божанов и Ивайло Мирчев, поискаха незабавната оставка на ръководството на „Топлофикация София“. Поводите са липсата на парно и топла вода за хиляди софиянци, както и днешният инцидент в 6. ОУ „Граф Н…"
+        },
+        {
+          "title": "NSI poll: Business sentiment in Bulgaria largely unchanged in November",
+          "url": "https://sofiaglobe.com/2026/11/30/nsi-poll-business-sentiment-in-bulgaria-largely-unchanged-in-november/",
+          "source": "The Sofia Globe",
+          "published": "2026-11-30T09:49:40+00:00",
+          "summary": "A regular monthly poll by the National Statistical Institute (NSI), the results of which were released on November 30, has"
+        },
+        {
+          "title": "Разчитаме участвалите в нападението в Марсилия да понесат отговорност, каза министър Иван Демерджиев в разговор с френския си колега",
+          "url": "https://www.bta.bg/bg/news/bulgaria/1257847-razchitame-uchastvalite-v-napadenieto-v-marsiliya-da-ponesat-otgovornost-kaza-m",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T16:03:02+00:00",
+          "summary": "Разчитаме участвалите в нападението да бъдат установени и да понесат отговорност спрямо законите на Франция, каза министърът на вътрешните работи Иван Демерджиев в телефонен разговор с френския си колега Лоран Нунес по повод нападението над българи в Марсилия, съобщиха от пресцентъра на вътрешното министерство. „Атаката продължава няколко минути, без да се намесят силите за сигурност или стюарди.…"
+        },
+        {
+          "title": "Испанската десница ще успее да образува кабинет",
+          "url": "https://www.dnevnik.bg/sviat/2026/11/30/4986539_ispanskata_desnicata_shte_uspee_da_obrazuva_kabinet/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T15:08:00+00:00",
+          "summary": "Испанската десница ще може да оформи правителство. При 99.99% преброени гласове Народната партия печели 132 места в Конгреса, а \"Вокс\" - 52. Двете формации събират общо 184 мандата при необходими 176. Най-сериозен ръст бележи \"Вокс\",..."
+        },
+        {
+          "title": "Летище под блокада, танкери под прозорците",
+          "url": "https://www.capital.bg/biznes/transport/2026/11/30/4986268_letishte_pod_blokada_tankeri_pod_prozorcite/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T13:40:00+00:00",
+          "summary": "Транспортни кризи белязаха изминалия снежен уикенд. Снегът парализира част от София. Стигна се до рекордни закъснения в жп транспорта, като паднали дървета и клони повредиха контактната мрежа на редица места, а закъсненията на отделни композиции достигнаха близо 21 часа. В Бургаския залив силната буря откъсна танкера Kairos от котвената му стоянка и го изхвърли край Созопол. Дори последната…"
+        },
+        {
+          "title": "Апелативен съд в Париж потвърди присъдата на бившия френски президент Никола Саркози",
+          "url": "https://www.mediapool.bg/evropa/apelativen-sad-v-parizh-potvardi-prisadata-na-bivshiya-frenski-prezident-nikola-sarkozi/",
+          "source": "Mediapool.bg",
+          "published": "2026-11-30T14:47:41+00:00",
+          "summary": "Апелативен съд в Париж потвърди днес присъдата от пет години лишаване от свобода на бившия френски президент Никола Саркози за участие в престъпно сдружение във връзка с опитите за набиране на средства от Либия за предизборната му кампания, но го оправда по обвинението в корупция заради президентския имунитет, с който той се е ползвал по онова време, предаде Ройтерс. Макар председателят на…"
+        },
+        {
+          "title": "Bulgaria’s Sofia Airport reopens for arriving flights",
+          "url": "https://sofiaglobe.com/2026/11/30/bulgarias-sofia-airport-reopens-for-arriving-flights/",
+          "source": "The Sofia Globe",
+          "published": "2026-11-30T09:31:09+00:00",
+          "summary": "Vassil Levski Sofia Airport in Bulgaria’s capital city reopened for arriving flights on November 30, after closing for landing flights"
+        },
+        {
+          "title": "Стихосбирката „Аз победих света“ на Димитър Калев ще бъде представена в София",
+          "url": "https://www.bta.bg/bg/news/lik/1257844-stihosbirkata-az-pobedih-sveta-na-dimitar-kalev-shte-bade-predstavena-v-sofiya",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T16:01:45+00:00",
+          "summary": "Стихосбирката „Аз победих света“ на Димитър Калев ще има премиера утре от 18:00 ч. в Конферентната зала на Съюза на архитектите в България на ул. „Кракра“ № 11, съобщиха издателите от издателство „Захарий Стоянов“. В книгата красотата вселява сетива в поезията, казват издателите. Димитър Калев е роден в Омуртаг през 1953 г. Живее във Варна. Има медицинско образование и е практикуващ лекар.…"
+        },
+        {
+          "title": "От утре колите от първа и втора екогрупа нямат право да влизат в центъра на София",
+          "url": "https://www.dnevnik.bg/gradska_sreda/2026/11/30/4986544_ot_utre_kolite_ot_purva_i_vtora_ekogrupa_niamat_pravo/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T14:52:00+00:00",
+          "summary": "От утре, 1 декември, до края на февруари се забранява влизането на коли от първа и втора екологична група в историческия център на София. Това е т.нар. Малък ринг, обособен между бул. \"Васил Левски\", \"Патриарх Евтимий\", \"Скобелев\", ул. \"Опълченска\"..."
+        },
+        {
+          "title": "🇪🇺 ЕС отблизо: \"Жълт картон\" за публичните финанси - възможно е спиране на еврофондовете още през април 2027 г., ако няма мерки",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/11/30/4986431__es_otblizo_jult_karton_za_publichnite_finansi/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T13:20:00+00:00",
+          "summary": "[[img:4986428]] Миналата седмица Европейската комисия даде жълт картон на финансовата политика на България. С доклада за Европейския семестър (есенен пакет) комисията констатира, че София не е предприела достатъчно мерки за ограничаване на разходите по процедурата за свръхдефицит. За 2026 г. Брюксел беше определил таван за растеж на нетните разходи 4.2%, но според представения бюджетен план те ще…"
+        },
+        {
+          "title": "Шведският парламент одобри Улф Кристершон за втори премиерски мандат",
+          "url": "https://www.mediapool.bg/evropa/shvedskiyat-parlament-odobri-ulf-kristershon-za-vtori-premierski-mandat/",
+          "source": "Mediapool.bg",
+          "published": "2026-11-30T14:31:04+00:00",
+          "summary": "Шведският парламент одобри днес лидера на дясната Умерена партия Улф Кристершон за втори премиерски мандат, с което беше сложен край на продължилата повече от два месеца политическа безизходица след парламентарните избори, предаде Ройтерс. Кристершон ще оглави десноцентристко правителство на малцинството, което ще разчита на подкрепата на крайната десница. В 349-местния шведски парламент 158…"
+        },
+        {
+          "title": "Bulgaria’s Sofia Airport closes for all landing flights overnight, unable to cope with snowy winter conditions",
+          "url": "https://sofiaglobe.com/2026/11/29/bulgarias-sofia-airport-closes-for-all-landing-flights-overnight-unable-to-cope-with-snowy-winter-conditions/",
+          "source": "The Sofia Globe",
+          "published": "2026-11-29T21:41:29+00:00",
+          "summary": "Bulgaria’s Vassil Levski Sofia Airport closed for all landing flights from 9am on November 29 until an unspecified time on"
+        },
+        {
+          "title": "Бюджетният дефицит на България към октомври достигна 4 процента от прогнозния БВП, съобщи финансовото министерство",
+          "url": "https://www.bta.bg/bg/news/economy/1257857-byudzhetniyat-defitsit-na-balgariya-kam-oktomvri-dostigna-4-protsenta-ot-prognoz",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T16:00:54+00:00",
+          "summary": "Бюджетният дефицит на България възлиза на 5,162 млрд. евро на касова основа към края на октомври 2026 г., което е 4 процента от прогнозния брутен вътрешен продукт (БВП), съобщиха от Министерството на финансите. Отчетеният бюджетен дефицит на касова основа към октомври съвпада с предварителните очаквания на финансовото ведомство, публикувани в началото на ноември. Дефицитът по консолидираната…"
+        },
+        {
+          "title": "Прокуратурата започна проверка на INSAIT за непрозрачно финансиране",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/11/30/4986471_prokuraturata_zapochna_proverka_na_insait_za/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T14:49:00+00:00",
+          "summary": "Софийската градска прокуратура (СГП) се самосезирала по медийни публикации за непрозрачност при работата на Института за компютърни науки, изкуствен интелект и технологии INSAIT след медийни публикации за непрозрачност при управлението на публичните..."
+        },
+        {
+          "title": "Инфлацията остава висока и през ноември – 5.9% на годишна база",
+          "url": "https://www.capital.bg/politika_i_ikonomika/ikonomika/2026/11/30/4986185_inflaciiata_ostava_visoka_i_prez_noemvri_59_na/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T12:50:00+00:00",
+          "summary": "Инфлацията се забавя минимално през ноември, но остава повишена - 5.9% на годишна база спрямо 6% през октомври. Това показва експресна оценка на националната статистика. Основните двигатели на ръста на цените тази година остават енергийните ресурси след поскъпването на петрола заради войната в Иран, но не по-малък принос имат и услугите. В рамките на месеца потребителската кошница е поскъпнала с…"
+        },
+        {
+          "title": "ПБ: Ще сложим ред в имотния бранш, няма да спрем само с ДДС",
+          "url": "https://www.mediapool.bg/biznes/pb-shte-slozhim-red-v-imotniya-bransh-nyama-da-sprem-samo-s-dds/",
+          "source": "Mediapool.bg",
+          "published": "2026-11-30T14:21:38+00:00",
+          "summary": "Управляващите смятат да въведат ред в имотния бранш и да продължат да затварят законовите \"вратички\" за укриване на данъци и обороти в строителството. Това става ясно от позиция на председателя на икономическата комисия в парламента Стефан Белчев. Тя е провокирана от публичния отпор срещу една от мерките за затягане на контрола в сектора в пакета данъчни промени за 2027 г…"
+        },
+        {
+          "title": "Delays, cancellations at several airports in Europe amid heavy snowfall and icing",
+          "url": "https://sofiaglobe.com/2026/11/29/delays-cancellations-at-several-airports-in-europe-amid-heavy-snowfall-and-icing/",
+          "source": "The Sofia Globe",
+          "published": "2026-11-29T14:20:57+00:00",
+          "summary": "Bulgaria’s Foreign Ministry said on November 29 that because of deteriorating weather conditions, intense snowfall and icing, serious difficulties, delays"
+        },
+        {
+          "title": "Гади Айзенкот обяви, че преговорите с партията на Нетаняху за съставяне на правителство в Израел са в \"задънена улица\"",
+          "url": "https://www.bta.bg/bg/news/world/1257849-gadi-ayzenkot-obyavi-che-pregovorite-s-partiyata-na-netanyahu-za-sastavyane-na-",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T15:59:46+00:00",
+          "summary": "Преговорите за съставяне на правителство на националното единство в Израел между партиите на Гади Айзенкот и Бенямин Нетаняху са в \"задънена улица\", заяви центристът Айзенкот, цитиран от Франс прес. Именно на Айзенкот е възложено да състави следващото израелско правителство. \"Опитахме няколко подхода и стигнахме до задънена улица\", каза той след среща с Нетаняху, по време на която двамата…"
+        },
+        {
+          "title": "Местни избори в Тайван приближават най-лошия сценарий за Китай",
+          "url": "https://www.dnevnik.bg/sviat/2026/11/30/4986359_mestni_izbori_v_taivan_priblijava_nai-loshiia_scenarii/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T14:44:00+00:00",
+          "summary": "Местните избори в Тайван по традиция не са тест за президентските. В общините тайванците гласуваха за \"малката\" политика, а президент излъчваха с мисъл за \"голямата\". Затова необичайната им развръзка в неделя може да крие всичко, от което Китай се..."
+        },
+        {
+          "title": "Бизнес глобус: ОПЕК+ отлага решенията за добива през 2027 г.; Китай става водещ център за клинични изпитвания",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/biznes-globus/2026/11/30/4986293_biznes_globus_opek_otlaga_resheniiata_za_dobiva_prez/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T11:27:00+00:00",
+          "summary": "Разногласия блокират решението на ОПЕК+ за добива през 2027 г. ОПЕК+ не успя да постигне съгласие за ключови въпроси относно добива на петрол през 2027 г., след като Ирак оспори оценката за производствения си капацитет. Групата оставя непроменени настоящите квоти поне през първото тримесечие на следващата година, но отлага решението за бъдещите нива на добив за юни 2027 г. или по-рано при…"
+        },
+        {
+          "title": "Прокуратурата разследва опит за убийство на двама левскари в Марсилия",
+          "url": "https://www.mediapool.bg/bulgaria/prokuraturata-razsledva-opit-za-ubiystvo-na-dvama-levskari-v-marsiliya/",
+          "source": "Mediapool.bg",
+          "published": "2026-11-30T14:18:56+00:00",
+          "summary": "Софийската градска прокуратура е образувала дело за опит за убийство на двама българи по време на мача между „Левски“ и „Олимпик“-Марсилия. Миналия четвъртък българските фенове бяха нападнати и бити от местни ултраси. Трима души пострадаха тежко, а един от тях все още е в болница във Франция с опасност за живота…"
+        },
+        {
+          "title": "Народни, поп и джаз песни ще звучат по време на музикално матине в Бюрото по труда в Русе",
+          "url": "https://www.bta.bg/bg/news/bulgaria/1257842-narodni-pop-i-dzhaz-pesni-shte-zvuchat-po-vreme-na-muzikalno-matine-v-byuroto-p",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T15:59:24+00:00",
+          "summary": "Музикално матине ще се организира на 2 декември (сряда) в Бюрото по труда в Русе. То е част от инициативата, осъществена в партньорство с Националното училище по изкуствата (НУИ) \"Проф. Веселин Стоянов\" в града и сдружение \"Русчук БГ\". Това съобщи директорът на Бюрото по труда в Русе Йоана Терзиева. Възпитаниците на НУИ ще зарадват посетителите на институцията с разнообразна музикална програма,…"
+        },
+        {
+          "title": "Мъж счупи стъклото на една от входните врати на президентството за втори път за седмица",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/11/30/4986491_muj_schupi_stukloto_na_edna_ot_vhodnite_vrati_na/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T14:37:00+00:00",
+          "summary": "Мъж е счупил стъклото на една от входните врати на сградата на президентството. Веднага след инцидента служители на жандармерията са забелязали извършителя, но той е успял да избяга, съобщава БНТ. Според държавната телевизия извършителят..."
+        },
+        {
+          "title": "\"Гранд Хотел София\": The Recognition You deserve!",
+          "url": "https://www.capital.bg/biznes/kompanii/2026/11/25/4968596_grand_hotel_sofiia_the_recognition_you_deserve/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T10:00:00+00:00",
+          "summary": "Три ключови предимства на \"Гранд Хотел София\" Локация в сърцето на София - хотелът се намира на ул. \"Гурко\" №1, до Градската градина и Народния театър \"Иван Вазов\", в непосредствена близост до основните бизнес и културни точки на столицата. Петзвезден комфорт и простор - 105 стаи и 17 апартамента, с изключително просторни помещения, елегантен интериор и обслужване на високо ниво. Конферентен…"
+        },
+        {
+          "title": "Три деца пострадаха при спукване на тръба с гореща вода в софийско училище",
+          "url": "https://www.mediapool.bg/obrazovanie/tri-detsa-postradaha-pri-spukvane-na-traba-s-goreshta-voda-v-sofiysko-uchilishte/",
+          "source": "Mediapool.bg",
+          "published": "2026-11-30T14:09:18+00:00",
+          "summary": "Три деца са пострадали при инцидент в 6. ОУ „Граф Н. П…"
+        },
+        {
+          "title": "Балетна формация „Търговище“ спечели Гран при на Международната балетна и танцова олимпиада в София",
+          "url": "https://www.bta.bg/bg/news/lik/1257838-baletna-formatsiya-targovishte-specheli-gran-pri-na-mezhdunarodnata-baletna-i-",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T15:58:34+00:00",
+          "summary": "Балетна формация „Търговище“ към Младежкия дом в града спечели Гран при за цялостно представяне на 15-ата Международна балетна и танцова олимпиада. Съставът с ръководител Севдалина Стойчева участва в конкурса в София с девет танцови композиции, всяка от които бе отличена с награда, информират от културната институция. Първи награди получиха Мелани Илиева и Симона Иванова за изпълнението на танца…"
+        },
+        {
+          "title": "Последна възможност за абонамент за \"Дневник\" на цената от Черния петък",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/11/26/4981827_zashto_da_prochetete_tochno_tozi_tekst_za_cheren_petuk/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T14:27:00+00:00",
+          "summary": "Вероятно вече сте видели поне 137 оферти за Черен петък. Или 1037. Може и да сте пазарували с отстъпки. Може и да сте от хората, които никога не са купували нищо на Черен петък. Може да очаквате последните дни със стратегията цените да паднат още...."
+        },
+        {
+          "title": "Rosslyn Dimyat Hotel Varna: Истинско гостоприемство",
+          "url": "https://www.capital.bg/biznes/kompanii/2026/11/26/4976835_rosslyn_dimyat_hotel_varna_istinsko_gostopriemstvo/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T09:00:00+00:00",
+          "summary": "Три ключови предимства на Rosslyn Dimyat Hotel Varna Стратегическа локация с много възможности - намира се в непосредствена близост до Морската градина, крайбрежната ивица и на пешеходно разстояние от центъра. Удобно разположен до едни от най-важните ключови обекти и забележителности в града, което го прави още по-привлекателно място за настаняване по време на вашето бизнес пътуване или почивка…"
+        },
+        {
+          "title": "Софийска градска прокуратура ще направи проверка на INSAIT (Обновена)",
+          "url": "https://www.mediapool.bg/biznes/sofiyska-gradska-prokuratura-shte-napravi-proverka-na-insait-obnovena/",
+          "source": "Mediapool.bg",
+          "published": "2026-11-30T14:00:00+00:00",
+          "summary": "Проф. Мартин Вечев: NSAIT е публичен институт и всяко изразходвано евро подлежи на финансов контрол. NSAIT е публичен институт и всяко изразходвано от него евро подлежи на финансов контрол, коментира в понеделник председателят на INSAIT проф…"
+        },
+        {
+          "title": "Всички линии на градския транспорт в София се движат по график, аварийните екипи са реагирали на 35 сигнала за паднали дървета",
+          "url": "https://www.bta.bg/bg/news/bulgaria/1257841-vsichki-linii-na-gradskiya-transport-v-sofiya-se-dvizhat-po-grafik-avariynite-e",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T15:54:52+00:00",
+          "summary": "Екипите на дирекция „Аварийна помощ и превенция“ са реагирали на 40 сигнала, 35 от тях са за паднали дървета. Това съобщиха от пресцентъра на Столична община (СО). През деня екипи от Столичната дирекция на МВР и на „Пожарна безопасност и защита на населението“ са премахнали паднали дървета и опасни ледени висулки, извършили са четири огледа с последващо обезопасяване. В работата по отстраняване…"
+        },
+        {
+          "title": "Българските изкуствени елхи запазват цените си",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/11/30/4986470_bulgarskite_izkustveni_elhi_zapazvat_cenite_si/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T14:11:00+00:00",
+          "summary": "Цените на изкуствените елхи, произвеждани в България, се запазват през тази година. Годишно се произвеждат близо 260 хил. декоративни елхи, като над 70% са за износ. Това съобщават от фабриката \"Грипс\" в Раковски. По данни на..."
+        },
+        {
+          "title": "20 въпроса | Цветан Иванов, колоездачът, който спасява зъби",
+          "url": "https://www.capital.bg/moiat_capital/lica/2026/11/30/4985869_20_vuprosa_cvetan_ivanov_koloezdachut_koito_spasiava/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T09:00:00+00:00",
+          "summary": "Цветан Иванов е един от най-изявените български планински и шосейни колоездачи. Неколкократен национален шампион на България по планинско колоездене и участник на Европейско първенство по шосейно колоездене. По професия е стоматолог. Стоматологията му дава смисъл да помага и \"да усмихва директно своите пациенти, които се превръщат в приятели\", а колоезденето го \"зарежда със свобода и щастие\".…"
+        },
+        {
+          "title": "Всички пътища в Бургаско са проходими при зимни условия",
+          "url": "https://www.bta.bg/bg/news/bulgaria/1257845-vsichki-patishta-v-burgasko-sa-prohodimi-pri-zimni-usloviya",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T15:54:47+00:00",
+          "summary": "Пътната обстановка в област Бургас към 17:00 часа е спокойна. Всички пътища в региона са проходими при зимни условия, без въведени ограничения, съобщиха от Областното пътно управление (ОПУ) в Бургас. Екипите на управлението продължават дейностите по поддържането и обработката на републиканската пътна мрежа. В община Малко Търново, където обстановката беше най-усложнена, пътищата вече са напълно…"
+        },
+        {
+          "title": "\"Пълнят бюджета чрез глоби\": вето на данъчните закони поиска \"Да, България\"",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/11/30/4986469_pulniat_bjudjeta_chrez_globi_veto_na_danuchnite_zakoni/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T14:10:00+00:00",
+          "summary": "\"Да, България\" поиска от президента Илияна Йотова да наложи вето на данъчните закони. По време на брифинг Мартин Димитров призова държавния глава да върне за ново обсъждане в парламента всички текстове, с които управляващите от \"Прогресивна..."
+        },
+        {
+          "title": "Земеделският бизнес през 2025 г.: Лек ръст след две трудни години",
+          "url": "https://www.capital.bg/biznes/zemedelie/2026/11/30/4980520_zemedelskiiat_biznes_prez_2025_g_lek_rust_sled_dve/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T08:05:00+00:00",
+          "summary": "След две години на спад през 2025 г. най-големите земеделски компании в страната увеличават приходите си със средно 3.9%, като над половината от тях отбелязват ръстове. Макар че рентабилността леко се понижава до 4%, почти всички дружества са на печалба. Като цяло секторът, изглежда, излиза от тежкия период, който последва бума след началото на войната в Украйна. Има обаче и жертви. Две от…"
+        },
+        {
+          "title": "Възстановено е електрозахранването в над 100 населени места в Югоизточна България, съобщи „Електроразпределение Юг“",
+          "url": "https://www.bta.bg/bg/news/economy/1257831-vazstanoveno-e-elektrozahranvaneto-v-nad-100-naseleni-mesta-v-yugoiztochna-balga",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T15:54:01+00:00",
+          "summary": "Eкипите на „Електроразпределение Юг“ успяха да възстановят електрозахранването за повече от 100 населени места в различни области в Югоизточна България. Това съобщиха от дружеството. Цялостно или частично без електрозахранване остават 80 малки населени места в труднодостъпни райони, основно в планинските части в области Пазарджик, Пловдив, Смолян и Хасково. Целта на дружеството остава максимално…"
+        },
+        {
+          "title": "Шведският премиер остава на власт и отново зависи от крайната десница",
+          "url": "https://www.dnevnik.bg/sviat/2026/11/30/4986422_shvedskiiat_premier_ostava_na_vlast_i_otnovo_zavisi_ot/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T13:57:00+00:00",
+          "summary": "Шведският парламент одобри дясноцентристко правителство на малцинството, което разчита на крайната десница. С това се слага край на повече от двумесечна политическа безизходица след парламентарните избори. Министър-председателят Улф Кристершон си..."
+        },
+        {
+          "title": "Grand Hotel Millennium Sofia: Където всеки престой се превръща в история",
+          "url": "https://www.capital.bg/biznes/turizum/2026/11/26/4968421_grand_hotel_millennium_sofia_kudeto_vseki_prestoi_se/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T08:00:00+00:00",
+          "summary": "Ключови предимства Стратегическа локация: Разположен в сърцето на столицата, в близост до културни забележителности, зелени паркове и ключови институции. Мащаб и многофункционалност: 400 стаи и конгресен център с 14 зали за до 2000 гости, подходящи за конференции и лични събития. Разнообразие от преживявания: 10 ресторанта и барове, СПА и уелнес център, фитнес и салон за красота - съчетават…"
+        },
+        {
+          "title": "Общинските съветници в Банско одобриха отпускането на безлихвени заеми за училище и общинско дружество",
+          "url": "https://www.bta.bg/bg/news/bulgaria/1257843-obshtinskite-savetnitsi-v-bansko-odobriha-otpuskaneto-na-bezlihveni-zaemi-za-uch",
+          "source": "BG RSS Free",
+          "published": "2026-11-30T15:52:54+00:00",
+          "summary": "Общинските съветници в Банско одобриха отпускането на безлихвен заем за Гимназията по туризъм „Алеко Константинов“ в Банско и за общинското дружество „Топлоснабдяване Банско“ ЕООД по време на днешното си заседание. Сред приетите точки е и предложение за отпускането на безлихвен заем за изпълнението на проекта „Подкрепа за учениците с таланти в Община Банско“. В рамките на заседанието беше…"
+        },
+        {
+          "title": "\"Да, България\" поиска оставката на директора на \"Топлофикация София\"",
+          "url": "https://www.dnevnik.bg/skorost/2026/11/30/4986443_da_bulgariia_poiska_ostavkata_na_direktora_na/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-11-30T13:54:00+00:00",
+          "summary": "\"Да, България\" поиска оставката на директора на \"Топлофикация София\". \"Положението вече е абсолютно нетърпимо, има над 500 аварии, а вече има и пострадали деца от столично училище\", каза по време на брифинг съпредседателят на партията Ивайло..."
+        },
+        {
+          "title": "Нови 160 млн. евро за геотермална енергия и отопление",
+          "url": "https://www.capital.bg/biznes/energetika/2026/11/30/4985939_novi_160_mln_evro_za_geotermalna_energiia_i_otoplenie/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-11-30T08:00:00+00:00",
+          "summary": "Ползите от термална енергия по българските земи са познати още от римски времена. Топлите минерални води са позволявали изграждането на терми и балнеолечението в селищата около Сердика и днешен Хисаря. Потенциалът обаче се простира далеч отвъд термалните води, като геоложките проучвания още от края на миналия век показват, че нискотемпературният геотермален потенциал на страната е около 1500 -…"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://www.bta.bg/bg/rss/free": {
+          "items": 20,
+          "status": "ok",
+          "secs": 1.1
+        },
+        "https://www.dnevnik.bg/rss/": {
+          "items": 30,
+          "status": "ok",
+          "secs": 0.8
+        },
+        "https://www.capital.bg/rss/": {
+          "items": 24,
+          "status": "ok",
+          "secs": 0.8
+        },
+        "https://www.mediapool.bg/rss": {
+          "items": 10,
+          "status": "ok",
+          "secs": 0.4
+        },
+        "https://www.novinite.com/services/news_rdf.php": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.3
+        },
+        "https://sofiaglobe.com/feed/": {
+          "items": 7,
+          "status": "ok",
+          "secs": 0.7
+        }
+      }
+    }
+  }
+}
