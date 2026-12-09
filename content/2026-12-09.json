@@ -1,0 +1,746 @@
+{
+  "date": "2026-12-09",
+  "generated": "2026-12-09T18:36:45.861412+00:00",
+  "ai": "OpenRouter",
+  "ai_sections": 1,
+  "glance": {
+    "el": [
+      "Η Microsoft διόρθωσε πάνω από 1.300 κενά ασφαλείας και προειδοποίησε για zero-day",
+      "Kodak revives microfilm production as analog backup with 500-year shelf life",
+      "«Καραγκιόζης by Night για Ενήλικες Vol. 7 – Έρως, πίστις και πατροκτονία»: Ένας απαγορευμένος έρωτας σε μια δραματική παράσταση θεάτρου σκιών",
+      "Демерджиев получил уверение, че ще бъдат установени всички, свързани с нападенията над фенове на \"Левски\""
+    ],
+    "en": [
+      "Η Microsoft διόρθωσε πάνω από 1.300 κενά ασφαλείας και προειδοποίησε για zero-day",
+      "Kodak revives microfilm production as analog backup with 500-year shelf life",
+      "«Καραγκιόζης by Night για Ενήλικες Vol. 7 – Έρως, πίστις και πατροκτονία»: Ένας απαγορευμένος έρωτας σε μια δραματική παράσταση θεάτρου σκιών",
+      "Демерджиев получил уверение, че ще бъдат установени всички, свързани с нападенията над фенове на \"Левски\""
+    ]
+  },
+  "meta": {
+    "el": "Η Microsoft διόρθωσε πάνω από 1.300 κενά ασφαλείας και προειδοποίησε για zero-day; Kodak revives microfilm production as analog backup with 500-year shelf ",
+    "en": "Η Microsoft διόρθωσε πάνω από 1.300 κενά ασφαλείας και προειδοποίησε για zero-day; Kodak revives microfilm production as analog backup with 500-year shelf "
+  },
+  "sections": [
+    {
+      "key": "security",
+      "title": {
+        "el": "Κυβερνοασφάλεια & AI Security",
+        "en": "Cybersecurity & AI Security"
+      },
+      "stories": [
+        {
+          "title": {
+            "el": "Η Microsoft διόρθωσε πάνω από 1.300 κενά ασφαλείας και προειδοποίησε για zero-day",
+            "en": "Microsoft patched over 1,300 vulnerabilities and warned of zero-day"
+          },
+          "summary": {
+            "el": "Η εταιρεία κυκλοφόρησε ενημερώσεις για το Windows και σχετικό λογισμικό. Παράλληλα, ανέφερε ότι υπάρχει σφάλμα στο Outlook Web Access που επιτρέπει την ανάγνωση ή αποστολή μηνυμάτων από θυρίδες του Exchange Server.",
+            "en": "The company released updates for Windows and related software. It also reported a flaw in Outlook Web Access that allows reading or sending emails from Exchange Server mailboxes."
+          },
+          "sources": [
+            {
+              "name": "Krebs on Security",
+              "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Κενό ασφαλείας στο Microsoft IIS επιτρέπει την κλοπή κλειδιών ASP.NET",
+            "en": "Microsoft IIS vulnerability allows ASP.NET key theft"
+          },
+          "summary": {
+            "el": "Το σφάλμα IIS2Bleed (CVE-2026-145705) επιτρέπει σε μη εγκεκριμένους χρήστες την ανάγνωση μνήμης διακομιστή. Σύμφωνα με το SANS Internet Storm Center, η ευπάθεια μπορεί να οδηγήσει σε απομακρυσμένη εκτέλεση κώδικα.",
+            "en": "The IIS2Bleed flaw (CVE-2026-145705) enables unauthenticated users to read server memory. According to the SANS Internet Storm Center, the vulnerability can lead to remote code execution."
+          },
+          "sources": [
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+            },
+            {
+              "name": "SANS Internet Storm Center, InfoCON: yellow",
+              "url": "https://isc.sans.edu/diary/rss/33592"
+            },
+            {
+              "name": "SANS Internet Storm Center, InfoCON: yellow",
+              "url": "https://isc.sans.edu/diary/rss/33594"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Διαρροή προσωπικών δεδομένων 5,3 εκατομμυρίων ατόμων από την ταχυδρομική υπηρεσία της Αυστραλίας",
+            "en": "Australia Post data breach affects 5.3 million individuals"
+          },
+          "summary": {
+            "el": "Η Australia Post επιβεβαίωσε την έκθεση στοιχείων επικοινωνίας πελατών και πληροφοριών υπαλλήλων. Σύμφωνα με την εταιρεία, δεν υπήρξε πρόσβασις σε τραπεζικά στοιχεία ή δεδομένα πιστωτικών καρτών.",
+            "en": "Australia Post confirmed the exposure of customer contact details and employee information. According to the company, no banking or credit card data was accessed."
+          },
+          "sources": [
+            {
+              "name": "Security Affairs",
+              "url": "https://securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html"
+            },
+            {
+              "name": "SecurityWeek",
+              "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Η Woolworths διέκοψε τις ηλεκτρονικές αγορές μετά από δεύτερη κυβερνοεπίθεση",
+            "en": "Woolworths halted online shopping following a second cyberattack"
+          },
+          "summary": {
+            "el": "Η εταιρεία απενεργοποίησε την πλατφόρμα αγορών και το πρόγραμμα πιστότητας Everyday Rewards. Προηγουμένως είχε ανακοινώσει την πρόσβασή σας σε βάση δεδομένων με 14 εκατομμύρια εγγραφές πελατών.",
+            "en": "The company disabled its shopping platform and the Everyday Rewards loyalty program. It had previously announced unauthorized access to a database containing 14 million customer records."
+          },
+          "sources": [
+            {
+              "name": "Help Net Security",
+              "url": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Σφάλμα 26 ετών στη βιβλιοθήκη glibc επιτρέπει την ανύψωση προνομίων σε Linux",
+            "en": "Twenty-six-year-old glibc flaw enables privilege escalation on Linux"
+          },
+          "summary": {
+            "el": "Το κενό CVE-2026-136270 επηρεάζει τις εκδόσεις 2.2 και μετά της GNU C Library. Οι διανομές Ubuntu και Debian έχουν ήδη διαθέσει διορθωτικά πακέτα για την αντιμετώπιση του προβλήματος.",
+            "en": "Vulnerability CVE-2026-136270 affects GNU C Library versions 2.2 and later. Ubuntu and Debian distributions have already released patched packages to address the issue."
+          },
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Τέσσερα κενά στο gVisor επιτρέπουν την έξοδο από το sandbox και πρόσβασις root",
+            "en": "Four gVisor flaws allow sandbox escape and host root access"
+          },
+          "summary": {
+            "el": "Ερευνητές της Xint εντόπισαν ευπάθειες που επιτρέπουν σε κακόβουλα images εμπορίου να εκτελέσουν κώδικα ως root στον ξενιστή. Η Google διαθέσε την τελευταία διόρθωση την προηγούμενη εβδομάδα.",
+            "en": "Xint researchers identified vulnerabilities allowing malicious container images to execute code as root on the host. Google released the final fix last week."
+          },
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Το λογισμικό TURNTAG στοχεύει βιομηχανικούς ελεγκτές Rockwell Automation",
+            "en": "TURNTAG malware targets Rockwell Automation industrial controllers"
+          },
+          "summary": {
+            "el": "Το κακόβουλο λογισμικό τροποποιεί τις ρυθμίσεις ασφαλείας σε συστήματα PLCs που είναι εκτεθειμένα στο διαδίκτυο. Σύμφωνα με την Dragos, η επίθεση στοχεύει εγκαταστάσεις παραγωγής, πετρελαίου και υδάτινων δικτύων.",
+            "en": "The malware alters safety settings on internet-exposed PLCs. According to Dragos, the attack targets manufacturing, oil, gas, and water facilities."
+          },
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Το LawfulRAT στοχεύει χρήστες Mac μέσω πλαστού εγκαταστατή TradingView",
+            "en": "LawfulRAT targets Mac users via fake TradingView installer"
+          },
+          "summary": {
+            "el": "Το Trojan, γραμμένο σε Rust, επιτρέπει την κλοπή αρχείων και τον έλεγχο του υπολογιστή χωρίς οπτική ένδειξη στην οθόνη. Η Jamf Threat Labs αναφέρει ότι μπορεί να διαβάσει στοιχεία ταυτότητας και συνεδρίες προγράμματος περιήγησης.",
+            "en": "The Rust-based Trojan enables file theft and remote computer control without on-screen indicators. Jamf Threat Labs reports it can read credentials and browser sessions."
+          },
+          "sources": [
+            {
+              "name": "CSO Online",
+              "url": "https://www.csoonline.com/article/4258467/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation.html"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Επιθέσεις ClickFix χρησιμοποιούν τον AI πράκτορα OpenCode για κλοπή δεδομένων",
+            "en": "ClickFix attacks use OpenCode AI agent to steal data"
+          },
+          "summary": {
+            "el": "Σύμφωνα με τη Microsoft, οι επιτιθέμενοι εγκαθιστούν έναν νόμιμο πράκτορα κώδικα σε μηχανήματα Windows για τη συλλογή πληροφοριών. Η καμπάνια στοχεύει χρήστες κρυπτονομισμάτων μέσω κακόβουλων επεκτάσεων προγράμματος περιήγησης.",
+            "en": "According to Microsoft, attackers install a legitimate coding agent on Windows machines to harvest information. The campaign targets cryptocurrency users via malicious browser extensions."
+          },
+          "sources": [
+            {
+              "name": "CSO Online",
+              "url": "https://www.csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Η Anthropic περιορίζει τις δυνατότητες του Claude στην ανάλυση κρυπτογραφίας",
+            "en": "Anthropic limits Claude’s capabilities in cryptography analysis"
+          },
+          "summary": {
+            "el": "Η εταιρεία ενημέρωσε την πολιτική χρήσης και τους περιορισμούς του μοντέλου για να αποτρέψει την ανάπτυξη νέων επιθέσεων κατά της κρυπτογραφίας. Η κίνηση αυτή βασίζεται στην αύξηση των μαθηματικών δυνατοτήτων της τεχνητής νοημοσύνης.",
+            "en": "The company updated its usage policy and model restrictions to prevent the development of new cryptographic attacks. This move is based on the increasing mathematical capabilities of AI."
+          },
+          "sources": [
+            {
+              "name": "Security Affairs",
+              "url": "https://securityaffairs.com/205087/hacking/anthropic-limits-claudes-ability-to-find-new-weaknesses-in-encryption.html"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Κλοπή αριθμών κοινωνικής ασφάλισης και στοιχείων λογαριασμών από τράπεζα του Τέξας",
+            "en": "Social Security numbers and account details stolen from Texas bank"
+          },
+          "summary": {
+            "el": "Η International Bank of Commerce ανέφερε ότι κατά τη διάρκεια κυβερνοεπίθεσης τον Νοέμβριο κλάπηκαν δεδομένα πελατών. Η κλοπή προηγήθηκε από απειλές εκβιασμού.",
+            "en": "International Bank of Commerce reported that customer data was stolen during a cyberattack in November. The theft preceded extortion threats."
+          },
+          "sources": [
+            {
+              "name": "The Record from Recorded Future News",
+              "url": "https://therecord.media/texas-bank-cyberattack-ransomware"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Διαρροή στοιχείων επενδυτών από την πλατφόρμα Hargreaves Lansdown",
+            "en": "Investor details leaked from Hargreaves Lansdown platform"
+          },
+          "summary": {
+            "el": "Η πλατφόρμα επενδύσεων επιβεβαίωσε την έκθεση στοιχείων ταυτότητας και υπολοίπων λογαριασμών. Η εταιρεία δήλωσε ότι τα κεφάλαια των πελατών παραμένουν ασφαλή.",
+            "en": "The investment platform confirmed the exposure of identity details and account balances. The company stated that customer funds remain safe."
+          },
+          "sources": [
+            {
+              "name": "www.theregister.com - Articles",
+              "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "title": {
+        "el": "Τεχνολογία",
+        "en": "Technology"
+      },
+      "stories": [
+        {
+          "title": {
+            "el": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+            "en": "Kodak revives microfilm production as analog backup with 500-year shelf life"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Most workers say babysitting AI agents is more hassle than just doing the job",
+            "en": "Most workers say babysitting AI agents is more hassle than just doing the job"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "www.theregister.com - Articles",
+              "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+            "en": "A landmark report forecast AI doom by 2030. We checked if it’s on track"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "MIT Technology Review",
+              "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Kodak Revives Microfilm for Long-Term Records Preservation",
+            "en": "Kodak Revives Microfilm for Long-Term Records Preservation"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Hacker News: Front Page",
+              "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Chiding EPA, scientists say it’s clear climate change impacts health",
+            "en": "Chiding EPA, scientists say it’s clear climate change impacts health"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "AI appetite pushes colocation revenue past $20B a quarter",
+            "en": "AI appetite pushes colocation revenue past $20B a quarter"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "www.theregister.com - Articles",
+              "url": "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Fraud prevention as a catalyst for growth",
+            "en": "Fraud prevention as a catalyst for growth"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "MIT Technology Review",
+              "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Anneal – Formal verification for Rust programs in Lean 4",
+            "en": "Anneal – Formal verification for Rust programs in Lean 4"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Hacker News: Front Page",
+              "url": "https://github.com/google/anneal"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+            "en": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial."
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Kodak brings microfilm back into the picture",
+            "en": "Kodak brings microfilm back into the picture"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "www.theregister.com - Articles",
+              "url": "https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "greece",
+      "title": {
+        "el": "Ελλάδα",
+        "en": "Greece"
+      },
+      "stories": [
+        {
+          "title": {
+            "el": "«Καραγκιόζης by Night για Ενήλικες Vol. 7 – Έρως, πίστις και πατροκτονία»: Ένας απαγορευμένος έρωτας σε μια δραματική παράσταση θεάτρου σκιών",
+            "en": "«Καραγκιόζης by Night για Ενήλικες Vol. 7 – Έρως, πίστις και πατροκτονία»: Ένας απαγορευμένος έρωτας σε μια δραματική παράσταση θεάτρου σκιών"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "ertnews.gr",
+              "url": "https://www.ertnews.gr/eidiseis/karagkiozis-by-night-gia-enilikes-vol-7-eros-pistis-kai-patroktonia-enas-apagoreymenos-erotas-se-mia-dramatiki-parastasi-theatrou-skion/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Με την ιλαρά να εξαπλώνεται, παιδίατροι στις ΗΠΑ συνιστούν τον πρόωρο εμβολιασμό περισσότερων βρεφών",
+            "en": "Με την ιλαρά να εξαπλώνεται, παιδίατροι στις ΗΠΑ συνιστούν τον πρόωρο εμβολιασμό περισσότερων βρεφών"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+              "url": "https://www.kathimerini.gr/world/564643483/me-tin-ilara-na-exaplonetai-paidiatroi-stis-ipa-synistoyn-ton-prooro-emvoliasmo-perissoteron-vrefon/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "«Τέλος» ή «σε εξέλιξη»; Οι αντιφάσεις για την κυβερνοεπίθεση στη ΓΓΠΣ",
+            "en": "«Τέλος» ή «σε εξέλιξη»; Οι αντιφάσεις για την κυβερνοεπίθεση στη ΓΓΠΣ"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "ΤΟ ΒΗΜΑ",
+              "url": "https://www.tovima.gr/2026/12/09/society/telos-i-se-ekseliksi-oi-antifaseis-gia-tin-kyvernoepithesi/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "120 δόσεις: Άνοιξε η πλατφόρμα για τη ρύθμιση των οφειλών – Ποιες οι προϋποθέσεις υπαγωγής",
+            "en": "120 δόσεις: Άνοιξε η πλατφόρμα για τη ρύθμιση των οφειλών – Ποιες οι προϋποθέσεις υπαγωγής"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Η Εφημερίδα των Συντακτών",
+              "url": "https://www.efsyn.gr/oikonomia/1527198/120-doseis-anoixe-i-platforma-gia-ti-rythmisi-ton-ofeilon-poies-oi-proypotheseis-ypagogis/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "ΗΠΑ: Θα δοκιμάσουμε έναν πύραυλο αναχαίτισης στο διάστημα το 2027, εφόσον υπάρξει επαρκής χρηματοδότηση του προγράμματος «Χρυσός Θόλος»",
+            "en": "ΗΠΑ: Θα δοκιμάσουμε έναν πύραυλο αναχαίτισης στο διάστημα το 2027, εφόσον υπάρξει επαρκής χρηματοδότηση του προγράμματος «Χρυσός Θόλος»"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+              "url": "https://www.naftemporiki.gr/kosmos/2200879/ipa-tha-dokimasoyme-enan-pyraylo-anachaitisis-sto-diastima-to-2027-efoson-yparxei-eparkis-chrimatodotisi-toy-programmatos-chrysos-tholos/?utm_source=rss&utm_medium=rss&utm_campaign=ipa-tha-dokimasoyme-enan-pyraylo-anachaitisis-sto-diastima-to-2027-efoson-yparxei-eparkis-chrimatodotisi-toy-programmatos-chrysos-tholos"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Καταβλήθηκαν από το υπουργείο Αγροτικής Ανάπτυξης, αποζημιώσεις 3,3 εκατ. ευρώ σε 322 κτηνοτροφικές εκμεταλλεύσεις",
+            "en": "Καταβλήθηκαν από το υπουργείο Αγροτικής Ανάπτυξης, αποζημιώσεις 3,3 εκατ. ευρώ σε 322 κτηνοτροφικές εκμεταλλεύσεις"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "ertnews.gr",
+              "url": "https://www.ertnews.gr/eidiseis/oikonomia/katavlithikan-apo-to-ypourgeio-agrotikis-anaptyksis-apozimioseis-3-3-ekat-eyro-se-322-ktinotrofikes-ekmetalleyseis/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Η Κομισιόν προτείνει την απαγόρευση των κλουβιών για τα πουλερικά",
+            "en": "Η Κομισιόν προτείνει την απαγόρευση των κλουβιών για τα πουλερικά"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+              "url": "https://www.kathimerini.gr/world/564643471/i-komision-proteinei-tin-apagoreysi-ton-kloyvion-gia-ta-poylerika/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Κυβερνοασφάλεια: Προειδοποίηση της Εσθονίας για την ευρωπαϊκή ψηφιακή ταυτότητα",
+            "en": "Κυβερνοασφάλεια: Προειδοποίηση της Εσθονίας για την ευρωπαϊκή ψηφιακή ταυτότητα"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "ΤΟ ΒΗΜΑ",
+              "url": "https://www.tovima.gr/2026/12/09/world/kyvernoasfaleia-proeidopoiisi-tis-esthonias-gia-tin-eyropaiki-psifiaki-taytotita/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Μυστήριο με την επίσκεψη του διευθυντή του FBI στη Μόσχα: Η πρώτη από το 2013 – Δεν ανακοινώθηκε επισήμως",
+            "en": "Μυστήριο με την επίσκεψη του διευθυντή του FBI στη Μόσχα: Η πρώτη από το 2013 – Δεν ανακοινώθηκε επισήμως"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Η Εφημερίδα των Συντακτών",
+              "url": "https://www.efsyn.gr/kosmos/1527194/mystirio-me-tin-episkepsi-toy-dieythynti-toy-fbi-sti-mosha-i-proti-apo-to-2013-den-anakoinothike-episimos/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Axios: Ο διευθυντής του FBI επισκέφθηκε τη Μόσχα- Συναντήθηκε με Ρώσους αξιωματούχους",
+            "en": "Axios: Ο διευθυντής του FBI επισκέφθηκε τη Μόσχα- Συναντήθηκε με Ρώσους αξιωματούχους"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+              "url": "https://www.naftemporiki.gr/kosmos/2200878/axios-o-dieythyntis-toy-fbi-episkefthike-ti-moscha-synantithike-me-rosoys-axiomatoychoys/?utm_source=rss&utm_medium=rss&utm_campaign=axios-o-dieythyntis-toy-fbi-episkefthike-ti-moscha-synantithike-me-rosoys-axiomatoychoys"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bulgaria",
+      "title": {
+        "el": "Βουλγαρία",
+        "en": "Bulgaria"
+      },
+      "stories": [
+        {
+          "title": {
+            "el": "Демерджиев получил уверение, че ще бъдат установени всички, свързани с нападенията над фенове на \"Левски\"",
+            "en": "Демерджиев получил уверение, че ще бъдат установени всички, свързани с нападенията над фенове на \"Левски\""
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Dnevnik.bg",
+              "url": "https://www.dnevnik.bg/burzi-novini/2026/12/09/4990255_demerdjiev_poluchil_uverenie_che_shte_budat_ustanoveni/?ref=rss"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Снимка на деня: Нова федерална забрана в САЩ застрашава пазара на напитки и храни с THC",
+            "en": "Снимка на деня: Нова федерална забрана в САЩ застрашава пазара на напитки и храни с THC"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Капитал - статии",
+              "url": "https://www.capital.bg/politika_i_ikonomika/sedmicata/2026/12/09/4989879_snimka_na_denia_nova_federalna_zabrana_v_sasht/?ref=rss"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Много приказки, малко отговори: 4 часа изслушване за кризата с парното в София",
+            "en": "Много приказки, малко отговори: 4 часа изслушване за кризата с парното в София"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Mediapool.bg",
+              "url": "https://www.mediapool.bg/bulgaria/mnogo-prikazki-malko-otgovori-4-chasa-izslushvane-za-krizata-s-parnoto-v-sofiya/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "BulgariaB’s Parliament passes law not quite (or at all) banning gambling advertisings governs government: State and private companies to assist in restoring heating in Sofia",
+            "en": "BulgariaB’s Parliament passes law not quite (or at all) banning gambling advertisings governs government: State and private companies to assist in restoring heating in Sofia"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "The Sofia Globe",
+              "url": "https://sofiaglobe.com/2026/12/08/bulgarias-parliament-passes-law-not-quite-or-at-all-banning-gambling-advertising/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Столичната полиция издирва 15-годишно момче",
+            "en": "Столичната полиция издирва 15-годишно момче"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Dnevnik.bg",
+              "url": "https://www.dnevnik.bg/burzi-novini/2026/12/09/4990251_stolichnata_policiia_izdirva_15-godishno_momche/?ref=rss"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Удължен график и нови плащания за 7-и и 8-и блок на АЕЦ \"Козлодуй\"",
+            "en": "Удължен график и нови плащания за 7-и и 8-и блок на АЕЦ \"Козлодуй\""
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Капитал - статии",
+              "url": "https://www.capital.bg/biznes/energetika/2026/12/09/4989932_uduljen_grafik_i_novi_plashtaniia_za_7-mi_i_8-mi_blok/?ref=rss"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "\"На всеки два батальона по един генерал\". Радев нарежда генералския пъзел",
+            "en": "\"На всеки два батальона по един генерал\". Радев нарежда генералския пъзел"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Mediapool.bg",
+              "url": "https://www.mediapool.bg/bulgaria/na-vseki-dva-batalyona-po-edin-general-radev-narezhda-generalskiya-pazel/"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Момиче е избягало от интерната в Подем по време на проверка, разпоредена от министър",
+            "en": "Момиче е избягало от интерната в Подем по време на проверка, разпоредена от министър"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Dnevnik.bg",
+              "url": "https://www.dnevnik.bg/obrazovanie/2026/12/09/4990230_momiche_e_izbiagalo_ot_internata_v_podem_po_vreme_na/?ref=rss"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "Ритейл новини: 🛒Моделът на коледния базар пред НДК; Ръст в продажбите на Черния петък",
+            "en": "Ритейл новини: 🛒Моделът на коледния базар пред НДК; Ръст в продажбите на Черния петък"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Капитал - статии",
+              "url": "https://www.capital.bg/biznes/stoki_i_prodajbi/2026/12/09/4989872_riteil_novini_modelut_na_koledniia_bazar_pred_ndk_rust/?ref=rss"
+            }
+          ]
+        },
+        {
+          "title": {
+            "el": "БДЖ ще продава билети и за частните пътнически влакове",
+            "en": "БДЖ ще продава билети и за частните пътнически влакове"
+          },
+          "summary": {
+            "el": "",
+            "en": ""
+          },
+          "sources": [
+            {
+              "name": "Mediapool.bg",
+              "url": "https://www.mediapool.bg/bulgaria/bdzh-shte-prodava-bileti-i-za-chastnite-patnicheski-vlakove/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
