@@ -1,0 +1,1107 @@
+{
+  "date": "2026-12-26",
+  "generated": "2026-12-26T11:16:54.031147+00:00",
+  "categories": {
+    "security": {
+      "items": [
+        {
+          "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+          "source": "The Hacker News",
+          "published": "2026-12-26T08:47:44+00:00",
+          "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led"
+        },
+        {
+          "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+          "source": "BleepingComputer",
+          "published": "2026-12-25T15:21:32+00:00",
+          "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
+        },
+        {
+          "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+          "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+          "source": "SecurityWeek",
+          "published": "2026-12-25T12:33:46+00:00",
+          "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek ."
+        },
+        {
+          "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+          "url": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html",
+          "source": "Security Affairs",
+          "published": "2026-12-26T07:40:51+00:00",
+          "summary": "Google found a year-old Anacron backdoor in Debian that lets attackers with local access run payloads as root; Ubuntu 26.10 was hit as well. Google researchers found a root backdoor in Debian’s Anacron package that sat in the source for a year. The code lets someone with limited access to a Linux machine run a […]"
+        },
+        {
+          "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+          "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+          "source": "Schneier on Security",
+          "published": "2026-12-25T22:01:41+00:00",
+          "summary": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast."
+        },
+        {
+          "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+          "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+          "source": "The Hacker News",
+          "published": "2026-12-26T06:46:11+00:00",
+          "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a"
+        },
+        {
+          "title": "Attackers Exploit Coinbase Software Flaw to Steal $85 million",
+          "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
+          "source": "Security Affairs",
+          "published": "2026-12-25T23:24:29+00:00",
+          "summary": "Coinbase fixed a deposit-processing bug exploited by attackers to steal company funds and is now trying to recover what it lost. Coinbase confirmed on Christmas morning that attackers had exploited a software bug to steal company money. The flaw affected the way the exchange processes deposits. The Crypto exchange says it has fixed the bug […]"
+        },
+        {
+          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T22:10:54+00:00",
+          "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance"
+        },
+        {
+          "title": "From the Russian Business Network to Modern Cybercrime Empires",
+          "url": "https://securityaffairs.com/206387/cyber-crime/from-the-russian-business-network-to-modern-cybercrime-empires.html",
+          "source": "Security Affairs",
+          "published": "2026-12-25T19:02:42+00:00",
+          "summary": "From the Russian Business Network to Modern Cybercrime Empires: Understanding the Organizations Behind Digital Crime The Russian Business Network (RBN) was one of the earliest examples of cybercrime operating as an organized industry. Long before ransomware became a global business, RBN provided infrastructure and services used by criminals involved in phishing, malware distribution, spam and […]"
+        },
+        {
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T18:28:52+00:00",
+          "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and"
+        },
+        {
+          "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+          "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
+          "source": "Security Affairs",
+          "published": "2026-12-25T17:35:40+00:00",
+          "summary": "Nexi confirms a breach exposed payment card details, including some CVVs, but says only a small fraction of cards were affected. Nexi has confirmed that attackers gained unauthorized access to one of its systems and stole payment transaction data, including details linked to payment cards. The Italian payments group says the incident affects only a […]"
+        },
+        {
+          "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T17:19:21+00:00",
+          "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited"
+        },
+        {
+          "title": "PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
+          "url": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
+          "source": "Security Affairs",
+          "published": "2026-12-25T13:45:20+00:00",
+          "summary": "PaperCut urges customers to disconnect internet-facing servers as it prepares security fixes for AI-assisted attacks due on December 29. PaperCut is telling customers to pull their servers off the internet before the holidays, five days before it will release the fix. The company announced that security updates for PaperCut NG/MF 26.0.8 and 25.0.15 will arrive […]"
+        },
+        {
+          "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+          "source": "The Hacker News",
+          "published": "2026-12-25T15:53:47+00:00",
+          "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://feeds.feedburner.com/TheHackersNews": {
+          "items": 6,
+          "status": "ok",
+          "secs": 0.3
+        },
+        "https://www.bleepingcomputer.com/feed/": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.securityweek.com/feed/": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.3
+        },
+        "https://www.helpnetsecurity.com/feed/": {
+          "items": 0,
+          "status": "κανένα νέο (10 παλιά, 0 ήδη)",
+          "secs": 0.1
+        },
+        "https://www.theregister.com/security/headlines.atom": {
+          "items": 0,
+          "status": "κανένα νέο (50 παλιά, 0 ήδη)",
+          "secs": 1.1
+        },
+        "https://securityaffairs.com/feed": {
+          "items": 5,
+          "status": "ok",
+          "secs": 0.6
+        },
+        "https://cyberscoop.com/feed/": {
+          "items": 0,
+          "status": "κανένα νέο (10 παλιά, 0 ήδη)",
+          "secs": 0.2
+        },
+        "https://www.csoonline.com/feed/": {
+          "items": 0,
+          "status": "κανένα νέο (20 παλιά, 0 ήδη)",
+          "secs": 0.2
+        },
+        "https://isc.sans.edu/rssfeed_full.xml": {
+          "items": 0,
+          "status": "κανένα νέο (9 παλιά, 1 ήδη)",
+          "secs": 0.3
+        },
+        "https://krebsonsecurity.com/feed/": {
+          "items": 0,
+          "status": "κανένα νέο (10 παλιά, 0 ήδη)",
+          "secs": 0.3
+        },
+        "https://www.schneier.com/feed/atom/": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.1
+        },
+        "https://therecord.media/feed": {
+          "items": 0,
+          "status": "κανένα νέο (5 παλιά, 0 ήδη)",
+          "secs": 0.3
+        },
+        "https://www.darkreading.com/rss.xml": {
+          "items": 0,
+          "status": "κανένα νέο (49 παλιά, 1 ήδη)",
+          "secs": 0.5
+        }
+      }
+    },
+    "tech": {
+      "items": [
+        {
+          "title": "If you must vibe code, here are some projects we'd like to see",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-12-26T08:32:00+00:00",
+          "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind"
+        },
+        {
+          "title": "End of an Era",
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-25T21:29:57+00:00",
+          "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 475 # Comments: 426"
+        },
+        {
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-25T19:58:31+00:00",
+          "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 393 # Comments: 249"
+        },
+        {
+          "title": "Ask HN: What fiction books have you been reading in 2026?",
+          "url": "https://news.ycombinator.com/item?id=51053147",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-25T19:53:20+00:00",
+          "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of…"
+        },
+        {
+          "title": "Freenet 1.0",
+          "url": "https://freenet.org/about/news/freenet-1-0/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-25T18:01:56+00:00",
+          "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1174 # Comments: 400"
+        },
+        {
+          "title": "Inference Cooperative",
+          "url": "https://docs.inference.coop/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-25T15:49:54+00:00",
+          "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 378 # Comments: 128"
+        },
+        {
+          "title": "Found a backdoor on my NixOS laptop",
+          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-25T14:59:10+00:00",
+          "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 608 # Comments: 475"
+        },
+        {
+          "title": "The Grug Brained Developer (2022)",
+          "url": "https://grugbrain.dev/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-25T13:35:44+00:00",
+          "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 672 # Comments: 208"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://feeds.arstechnica.com/arstechnica/index": {
+          "items": 0,
+          "status": "κανένα νέο (19 παλιά, 1 ήδη)",
+          "secs": 0.2
+        },
+        "https://www.theregister.com/headlines.atom": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.7
+        },
+        "https://www.technologyreview.com/feed/": {
+          "items": 0,
+          "status": "κανένα νέο (9 παλιά, 1 ήδη)",
+          "secs": 0.3
+        },
+        "https://hnrss.org/frontpage?points=300": {
+          "items": 7,
+          "status": "ok",
+          "secs": 0.2
+        }
+      }
+    },
+    "greece": {
+      "items": [
+        {
+          "title": "OpenAI: Πώς 17 πράκτορες AI έφτασαν να οργανώσουν τον δικό τους εικονικό γάμο",
+          "url": "https://www.ertnews.gr/eidiseis/openai-pos-17-praktores-ai-eftasan-na-organosoun-ton-diko-tous-eikoniko-gamo/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T11:13:33+00:00",
+          "summary": "Ένας εργαζόμενος της OpenAI έδωσε σε 17 πράκτορες τεχνητής νοημοσύνης (AI agents) μη εξουσιοδοτημένη πρόσβαση στο διαδίκτυο και απενεργοποίησε τις ειδοποιήσεις που θα ενημέρωναν άλλους εργαζομένους, κατά τη διάρκεια ενός ερευνητικού πειράματος το οποίο κατέληξε σε έναν παράξενο εικονικό γάμο μεταξύ πρακτόρων ΑΙ, σύμφωνα με έκθεση της εταιρείας. Αρχικά, οι πράκτορες AI είχαν λάβει οδηγίες να ...…"
+        },
+        {
+          "title": "Τουρκία: Επιχείρηση διάσωσης 72 ατόμων που εγκλωβίστηκαν σε τελεφερίκ χιονοδρομικού κέντρου",
+          "url": "https://www.kathimerini.gr/world/564678166/toyrkia-epicheirisi-diasosis-72-atomon-poy-egklovistikan-se-teleferik-chionodromikoy-kentroy/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T10:46:49+00:00",
+          "summary": "Οι διασώστες επιχειρούν να απεγκλωβίσουν τους επιβαίνοντες έναν προς έναν, με τη χρήση σχοινιών."
+        },
+        {
+          "title": "Κακοκαιρία: Εκτακτο δελτίο της ΕΜΥ – Πλημμύρες και αποκλεισμοί στην Εύβοια",
+          "url": "https://www.tovima.gr/2026/12/26/society/kakokairia-ektakto-deltio-tis-emy-plimmyres-kai-apokleismoi-stin-eyvoia/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T11:06:13+00:00",
+          "summary": "Η κακοκαιρία φέρνει ισχυρές βροχές, καταιγίδες και θυελλώδεις ανέμους έως και την Κυριακή, σύμφωνα με την πορτοκαλί προειδοποίηση της ΕΜΥ - Στη Βόρεια Εύβοια υπερχείλισαν ποτάμια, πλημμύρισαν κατοικίες και διακόπηκε η κυκλοφορία σε βασικούς οδικούς άξονες."
+        },
+        {
+          "title": "Τσουκαλάς: Η κυβέρνηση έδωσε στον Ντίλιαν το σκαρίφημα των κτιρίων της ΕΥΠ",
+          "url": "https://www.efsyn.gr/politiki/1538059/tsoykalas-i-kyvernisi-edose-ston-ntilian-to-skarifima-ton-ktirion-tis-eyp/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T11:05:05+00:00",
+          "summary": "Ο Κώστας Τσουκαλάς καταλογίζει στην κυβέρνηση σοβαρές ευθύνες για την έκθεση της εθνικής ασφάλειας, αποκαλύπτοντας ότι έγγραφα της ΕΥΠ δόθηκαν στον Ισραηλινό επιχειρηματία Ταλ Ντίλιαν."
+        },
+        {
+          "title": "Θεσσαλονίκη: 51χρονος ενεπλάκη σε τροχαίο και αρνήθηκε να υποβληθεί σε αλκοτέστ",
+          "url": "https://www.naftemporiki.gr/society/2208398/thessaloniki-51chronos-eneplaki-se-trochaio-kai-arnithike-na-ypovlithei-se-alkotest/?utm_source=rss&utm_medium=rss&utm_campaign=thessaloniki-51chronos-eneplaki-se-trochaio-kai-arnithike-na-ypovlithei-se-alkotest",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T11:13:15+00:00",
+          "summary": "Ένας 51χρονος οδηγός, ο οποίος ενεπλάκη σε τροχαίο ατύχημα με υλικές ζημιές συνελήφθη τις πρώτες πρωινές ώρες σήμερα, στο κέντρο της Θεσσαλονίκης. Όπως έγινε γνωστό, ο συλληφθείς αρνήθηκε να υποβληθεί… Θεσσαλονίκη: 51χρονος ενεπλάκη σε τροχαίο και αρνήθηκε να υποβληθεί σε αλκοτέστ - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Κακοκαιρία: Σε αυξημένη ετοιμότητα ο κρατικός μηχανισμός αναφέρει η Γενική Γραμματεία Πολιτικής Προστασίας",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/kakokairia-se-ayksimeni-etoimotita-o-kratikos-mixanismos-anaferei-i-geniki-grammateia-politikis-prostasias/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T11:05:35+00:00",
+          "summary": "Με εντολή της Γενικής Γραμματείας Πολιτικής Προστασίας, σε αυξημένη ετοιμότητα έχουν τεθεί οι αρμόδιες κρατικές υπηρεσίες, οι περιφέρειες και οι δήμοι, ενόψει της επιδείνωσης του καιρού από τις βραδινές ώρες του Σαββάτου έως και την Κυριακή, με ισχυρές βροχές και καταιγίδες στην Κρήτη, τις Κυκλάδες και τα Δωδεκάνησα και θυελλώδεις ανέμους στο Αιγαίο. Παράλληλα, η ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "Κακοκαιρία: Σε Red Code η περιφέρεια Κρήτης λόγω έντονων καιρικών φαινομένων",
+          "url": "https://www.kathimerini.gr/society/564678157/kakokairia-se-red-code-i-perifereia-kritis-logo-entonon-kairikon-fainomenon/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T10:32:41+00:00",
+          "summary": "Σύμφωνα με το έκτακτο δελτίο επιδείνωσης καιρού, ο κίνδυνος εκδήλωσης πλημμυρικών φαινομένων και ο κίνδυνος από την επικράτηση θυελλωδών ανέμων, προβλέπεται να είναι υψηλός."
+        },
+        {
+          "title": "«Maestro»: Το τέλος μιας ιστορίας με θανάσιμα μυστικά, ενοχές και ανοιχτούς λογαριασμούς",
+          "url": "https://www.tovima.gr/2026/12/26/culture/maestro-to-telos-mias-istorias-me-thanasima-mystika-enoxes-kai-anoixtous-logariasmous/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T10:00:26+00:00",
+          "summary": "Ο τελευταίος κύκλος του «Maestro» φέρνει κάθε πρωταγωνιστή της σειράς αντιμέτωπο με τη δική νέμεση. Από τους Παξούς ως τη Βουδαπέστη η ενοχή που βαραίνει τη συνείδηση και η αναζήτηση της κάθαρσης συναντώνται σε ένα φινάλε που αφήνει χώρο στις νεότερες γενιές."
+        },
+        {
+          "title": "Μια κοινωνία χωρισμένη στα δύο, κάτω από τα ίδια γιορτινά φώτα",
+          "url": "https://www.efsyn.gr/stiles/1538057/mia-koinonia-horismeni-sta-dyo-kato-apo-ta-idia-giortina-fota/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T10:52:58+00:00",
+          "summary": "Άλλοι διαλέγουν πού θα περάσουν τις γιορτές και άλλοι υπολογίζουν αν, αφού πληρώσουν το νοίκι, θα μπορέσουν να ζεστάνουν το σπίτι τους."
+        },
+        {
+          "title": "Σε Red Code η Κρήτη: Υψηλός κίνδυνος εκδήλωσης πλημμυρικών φαινομένων",
+          "url": "https://www.naftemporiki.gr/society/2208396/se-red-code-i-kriti-ypsilos-kindynos-ekdilosis-plimmyrikon-fainomenon/?utm_source=rss&utm_medium=rss&utm_campaign=se-red-code-i-kriti-ypsilos-kindynos-ekdilosis-plimmyrikon-fainomenon",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T10:47:47+00:00",
+          "summary": "Σε κατάσταση κινητοποίησης (Red Code) τίθεται από το βράδυ και αύριο Κυριακή η Περιφέρεια Κρήτης, όπου αναμένονται έντονα καιρικά φαινόμενα, σύμφωνα με το Έκτακτο Δελτίο Επιδείνωσης Καιρού που εκδόθηκε από… Σε Red Code η Κρήτη: Υψηλός κίνδυνος εκδήλωσης πλημμυρικών φαινομένων - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Κακοκαιρία: Κομμένη στα δύο η Εύβοια από τις πλημμύρες – Υδροστρόβιλος στον Κορινθιακό και χαλάζι στην Αργολίδα",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/kakokairia-kommeni-sta-dyo-i-eyvoia-apo-tis-plimmyres-ydrostrovilos-ston-korinthiako-kai-xalazi-stin-argolida/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T11:03:13+00:00",
+          "summary": "Σοβαρά προβλήματα έχει προκαλέσει το κύμα κακοκαιρίας που πλήττει περιοχές της χώρας, με την Εύβοια να βρίσκεται στο επίκεντρο των έντονων πλημμυρικών φαινομένων. Οι ισχυρές βροχοπτώσεις προκάλεσαν υπερχειλίσεις ποταμών, πλημμύρες σε κατοικίες και καλλιέργειες, καθώς και διακοπές κυκλοφορίας στο οδικό δίκτυο. Την ίδια ώρα, εντυπωσιακός υδροστρόβιλος καταγράφηκε στον Κορινθιακό Κόλπο, ενώ ισχυρή…"
+        },
+        {
+          "title": "Το Κίεβο επλήγη από πυραύλους μετά την εκεχειρία των Χριστουγέννων – Ενας νεκρός",
+          "url": "https://www.kathimerini.gr/world/564678148/to-kievo-epligi-apo-pyrayloys-meta-tin-ekecheiria-ton-christoygennon-enas-nekros/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T10:18:07+00:00",
+          "summary": "Σύμφωνα με αξιωματούχους, από την επίθεση έχασε τη ζωή του ένας άνθρωπος και 13 τραυματίστηκαν, ενώ διακόπηκε η ηλεκτροδότηση σε τμήματα της πρωτεύουσας."
+        },
+        {
+          "title": "Τουρισμός για Όλους 2026-2027: Νέοι δικαιούχοι για επιδότηση διακοπών έως 600 ευρώ",
+          "url": "https://www.tovima.gr/2026/12/26/finance/tourismos-gia-olous-2026-2027-neoi-dikaiouxoi-gia-epidotisi-diakopon-eos-600-eyro/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T09:44:28+00:00",
+          "summary": "Πρόσθετα 12,8 εκατ. ευρώ για τη Β΄ φάση του προγράμματος Τουρισμός για Όλους 2026-2027 - Ποιοι επιλαχόντες εντάσσονται αυτόματα, πώς θα αξιοποιήσουν την ψηφιακή κάρτα και ποιες είναι οι προθεσμίες για τις διακοπές τους;"
+        },
+        {
+          "title": "ΕΛΑΣ: Η «φέτα made in USA» απειλεί τους Έλληνες παραγωγούς",
+          "url": "https://www.efsyn.gr/politiki/1538054/elas-i-feta-made-in-usa-apeilei-toys-ellines-paragogoys/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T10:43:37+00:00",
+          "summary": "Η Ελληνική Αριστερή Συμπαράταξη προειδοποιεί για τις σοβαρές οικονομικές συνέπειες που θα έχει το νομοσχέδιο Τραμπ στην ελληνική κτηνοτροφία και ζητά άμεσες κυβερνητικές παρεμβάσεις για την προστασία της φέτας."
+        },
+        {
+          "title": "Τουρκία: 72 άτομα εγκλωβίστηκαν σε τελεφερίκ χιονοδρομικού κέντρου – Σε εξέλιξη επιχείρηση διάσωσης",
+          "url": "https://www.naftemporiki.gr/kosmos/2208393/toyrkia-72-atoma-egklovistikan-se-teleferik-chionodromikoy-kentroy-se-exelixi-epicheirisi-diasosis/?utm_source=rss&utm_medium=rss&utm_campaign=toyrkia-72-atoma-egklovistikan-se-teleferik-chionodromikoy-kentroy-se-exelixi-epicheirisi-diasosis",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T10:40:23+00:00",
+          "summary": "Σε εξέλιξη βρίσκεται επιχείρηση διάσωσης 72 ατόμων που εγκλωβίστηκαν σε τελεφερίκ στο χιονοδρομικό κέντρο του Ουλούνταγ, στην επαρχία της Προύσας, στη βορειοδυτική Τουρκία, λόγω μηχανικής βλάβης. Μέχρι στιγμής δεν έχουν… Τουρκία: 72 άτομα εγκλωβίστηκαν σε τελεφερίκ χιονοδρομικού κέντρου – Σε εξέλιξη επιχείρηση διάσωσης - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Τουρκία: Ακινητοποιήθηκε τελεφερίκ με 72 επιβαίνοντες στην Προύσα – Σε εξέλιξη η επιχείρηση διάσωσης",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/tourkia-akinitopoiithike-teleferik-me-72-epivainontes-stin-prousa-se-ekseliksi-i-epixeirisi-diasosis/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T11:01:00+00:00",
+          "summary": "Σε εξέλιξη βρίσκεται επιχείρηση διάσωσης 72 ατόμων που εγκλωβίστηκαν σε εναέριο αναβατήρα (τελεφερίκ) λόγω μηχανικής βλάβης, στο χιονοδρομικό κέντρο του Ουλούνταγ, στην επαρχία της Προύσας, στη βορειοδυτική Τουρκία. Το περιστατικό σημειώθηκε στον αναβατήρα του ξενοδοχείου Φαχρί, στην περιοχή των πρώτων ξενοδοχειακών εγκαταστάσεων του χιονοδρομικού κέντρου. Η λειτουργία του αναβατήρα διακόπηκε για…"
+        },
+        {
+          "title": "Χοιρινά κότσια αργοψημένα, με γλάσο από πετιμέζι ροδιού και σάλτσα gravy",
+          "url": "https://www.kathimerini.gr/k/gastronomos/564672352/choirina-kotsia-argopsimena-me-glaso-apo-petimezi-rodioy-kai-saltsa-gravy/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T10:00:00+00:00",
+          "summary": "Aργοψημένα, με γλάσο από πετιμέζι ροδιού, μυρωδιές από φασκόμηλο και θυμάρι και τραγανή πετσούλα, αυτά τα χοιρινά κότσια είναι ό,τι πρέπει για γιορτινά τραπέζια."
+        },
+        {
+          "title": "Μισθοί: Γιατί οι Ελληνες έχουν τη χαμηλότερη αγοραστική δύναμη στην ΕΕ",
+          "url": "https://www.tovima.gr/2026/12/26/finance/misthoi-giati-oi-ellines-exoun-ti-xamiloteri-agorastiki-dynami-stin-ee/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T09:23:13+00:00",
+          "summary": "Παρά την ανάπτυξη της ελληνικής οικονομίας και τη μείωση της ανεργίας, οι μισθοί στην Ελλάδα παραμένουν οι χαμηλότεροι στην Ευρωπαϊκή Ένωση σε όρους αγοραστικής δύναμης - Τι αποκαλύπτει μελέτη για τις απώλειες και τη νέα απόκλιση από την Ευρώπη έως το 2028;"
+        },
+        {
+          "title": "«Οι ομπρέλες του Χερβούργου» πρώτη φορά στην Ελλάδα: Οι πρωταγωνιστές μιλούν για το μιούζικαλ στο «Ολύμπια»",
+          "url": "https://www.efsyn.gr/tehnes/1538049/oi-ompreles-toy-hervoyrgoy-proti-fora-stin-ellada-oi-protagonistes-miloyn-gia-to-mioyzikal-sto-olympia/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T10:35:06+00:00",
+          "summary": "«Δεν είναι οπερατική υπερβολή, είναι απλές σκηνές ζωής με τη μουσική να χρωματίζει»."
+        },
+        {
+          "title": "Πού είναι τελικά οι S-400 της Τουρκίας; Ο γρίφος, οι διαψεύσεις της Ινδονησίας και η αλλαγή τόνου στον τουρκικό Τύπο",
+          "url": "https://www.naftemporiki.gr/kosmos/2208389/poy-einai-telika-oi-s-400-tis-toyrkias-o-grifos-oi-diapseyseis-tis-indonisias-kai-i-allagi-tonoy-ston-toyrkiko-typo/?utm_source=rss&utm_medium=rss&utm_campaign=poy-einai-telika-oi-s-400-tis-toyrkias-o-grifos-oi-diapseyseis-tis-indonisias-kai-i-allagi-tonoy-ston-toyrkiko-typo",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T10:34:37+00:00",
+          "summary": "Όσο η Άγκυρα εμφανίζεται να βρίσκεται πιο κοντά από ποτέ στην απαλλαγή της από τους ρωσικούς S-400 και στην επιστροφή της στο πρόγραμμα των αμερικανικών μαχητικών F-35, τόσο πυκνώνουν τα… Πού είναι τελικά οι S-400 της Τουρκίας; Ο γρίφος, οι διαψεύσεις της Ινδονησίας και η αλλαγή τόνου στον τουρκικό Τύπο - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Ενοικίαση αυθεντικών έργων με μηνιαία συνδρομή- Η Θεσσαλονικιά που φέρνει την τέχνη με ένα «κλικ» στο σπίτι",
+          "url": "https://www.ertnews.gr/video/enoikiasi-aythentikon-ergon-me-miniaia-syndromi-i-thessalonikia-pou-fernei-tin-texni-me-ena-klik-sto-spiti/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T10:52:09+00:00",
+          "summary": "Η τέχνη αποτελεί σε όλες της, τις μορφές αντικείμενο θαυμασμού και δεν είναι λίγοι όσοι θέλουν να διακοσμήσουν το σπίτι τους με ένα έργο τέχνης, ίσως με πίνακες, αλλά εμπόδιο αποτελεί και η οικονομική δυνατότητα του καθενός. Μια πλατφόρμα όμως δίνει την ευκαιρία να νοικιάσει κανείς ένα έργο τέχνης, με την πληρωμή συνδρομής να το ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "Εκτακτο δελτίο επιδείνωσης καιρού – Πορτοκαλί προειδοποίηση για τρεις περιοχές",
+          "url": "https://www.kathimerini.gr/society/564678145/ektakto-deltio-epideinosis-kairoy-portokali-proeidopoiisi-gia-treis-perioches/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T09:39:13+00:00",
+          "summary": "Επιδείνωση του καιρού προβλέπεται από τις βραδινές ώρες του Σαββάτου μέχρι και την Κυριακή, με ισχυρές βροχές και καταιγίδες στο νότιο Αιγαίο και κυρίως στην Κρήτη."
+        },
+        {
+          "title": "TasteAtlas: Ο Κροάτης που χαρτογραφεί τη γεύση μιλά στο ΒΗΜΑ",
+          "url": "https://www.tovima.gr/2026/12/26/vimagazino/tasteatlas-matija-babic-interview/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T09:00:58+00:00",
+          "summary": "Ο ιδρυτής του TasteAtlas, Ματίγια Μπάμπιτς, μιλά στο ΒΗΜΑ για την πολιτική και την οικονομία της γεύσης, τις περίφημες γαστρονομικές λίστες και την αξιοπιστία τους, το ατέρμονο κυνήγι για την αυθεντικότητα της γεύσης και την απίστευτη δύναμη μιας κακής κριτικής."
+        },
+        {
+          "title": "Τι σημαίνει: Κάλαντα",
+          "url": "https://www.efsyn.gr/nisides/1537444/ti-simainei-kalanta/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T10:12:05+00:00",
+          "summary": "Τα σημερινά κάλαντα είναι μια αχνή ανάμνηση, ένας απόηχος του εορτασμού των «calendae Ianuarie», των καλενδών του Ιανουαρίου, που ουδεμία σχέση είχαν με τον Ιησού και τη χριστιανική θρησκεία"
+        },
+        {
+          "title": "Κακοκαιρία στην Εύβοια: Υπερχείλισε ο Κηρέας – Κλειστή η οδός Χαλκίδας – Ιστιαίας, σε ετοιμότητα η ΕΜΑΚ",
+          "url": "https://www.naftemporiki.gr/society/2208391/kakokairia-stin-eyvoia-ypercheilise-o-kireas-kleisti-i-odos-chalkidas-istiaias-se-etoimotita-i-emak/?utm_source=rss&utm_medium=rss&utm_campaign=kakokairia-stin-eyvoia-ypercheilise-o-kireas-kleisti-i-odos-chalkidas-istiaias-se-etoimotita-i-emak",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T10:18:52+00:00",
+          "summary": "Προβλήματα στην Εύβοια προκαλούν οι ισχυρές βροχοπτώσεις σήμερα, Σάββατο 26 Δεκεμβρίου, με την υπερχείλιση του ποταμού Κηρέα να έχει οδηγήσει στη διακοπή της κυκλοφορίας στην επαρχιακή οδό Χαλκίδας – Ιστιαίας.… Κακοκαιρία στην Εύβοια: Υπερχείλισε ο Κηρέας – Κλειστή η οδός Χαλκίδας – Ιστιαίας, σε ετοιμότητα η ΕΜΑΚ - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Θεσπρωτία: Επαναπροκηρύσσονται τέσσερις θέσεις γιατρών του ΕΣΥ",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/ioanina/thesprotia-epanaprokiryssontai-tesseris-theseis-giatron-tou-esy/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T10:51:02+00:00",
+          "summary": "Τρεις θέσεις ειδικευμένων γιατρών στο Νοσοκομείο Φιλιατών και μία στο Κέντρο Ψυχικής Υγείας Ενηλίκων Ηγουμενίτσας επαναπροκηρύσσονται με απόφαση του υφυπουργού Υγείας, Μάριου Θεμιστοκλέους, όπως γνωστοποίησε ο βουλευτής Θεσπρωτίας Βασίλης Γιόγιακας. Για το Νοσοκομείο Φιλιατών προβλέπονται μία θέση παθολόγου και μία αναισθησιολόγου, στον βαθμό του Διευθυντή, καθώς και μία θέση Επιμελητή Β΄ για το…"
+        },
+        {
+          "title": "Κακοκαιρία στην Εύβοια: Υπερχειλίσεις ποταμών, πλημμυρισμένα σπίτια και διακοπές κυκλοφορίας",
+          "url": "https://www.kathimerini.gr/society/564678133/kakokairia-stin-eyvoia-ypercheiliseis-potamon-plimmyrismena-spitia-kai-diakopes-kykloforias/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T09:31:38+00:00",
+          "summary": "Οι βροχοπτώσεις αναμένεται να συνεχιστούν μέχρι αργά το βράδυ."
+        },
+        {
+          "title": "Τρίκαλα: Ληστεία με καλάσνικοφ στα Ελληνικά Γαλακτοκομεία",
+          "url": "https://www.tovima.gr/2026/12/26/society/trikala-listeia-me-kalasnikof-sta-ellinika-galaktokomeia/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T08:52:25+00:00",
+          "summary": "Σκηνές τρόμου τα ξημερώματα στις εγκαταστάσεις της γαλακτοβιομηχανίας Τρικάλων – Οι δράστες απείλησαν τους φύλακες και διέφυγαν, εγκαταλείποντας, σύμφωνα με πληροφορίες, το ένα από τα δύο οχήματά τους."
+        },
+        {
+          "title": "Έκτακτο δελτίο ΕΜΥ: Ισχυρές καταιγίδες σε Κρήτη, Κυκλάδες και Δωδεκάνησα από το βράδυ του Σαββάτου",
+          "url": "https://www.efsyn.gr/ellada/1538045/ektakto-deltio-emy-ishyres-kataigides-se-kriti-kyklades-kai-dodekanisa-apo-to-vrady-toy-savvatoy/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T09:58:19+00:00",
+          "summary": "Τα έντονα φαινόμενα θα συνεχιστούν και την Κυριακή (27/12), ενώ στο Αιγαίο θα επικρατήσουν θυελλώδεις βόρειοι άνεμοι."
+        },
+        {
+          "title": "Τρίκαλα: Ληστές εισέβαλαν με καλάσνικοφ σε γαλακτοβιομηχανία",
+          "url": "https://www.naftemporiki.gr/society/2208386/trikala-listes-eisevalan-me-kalasnikof-se-galaktoviomichania/?utm_source=rss&utm_medium=rss&utm_campaign=trikala-listes-eisevalan-me-kalasnikof-se-galaktoviomichania",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T10:13:35+00:00",
+          "summary": "Ένοπλοι ληστές εισέβαλαν τα ξημερώματα στις εγκαταστάσεις των «Ελληνικών Γαλακτοκομείων» στα Τρίκαλα. Σύμφωνα με τις πρώτες πληροφορίες, οι έξι δράστες έφτασαν στο σημείο με δύο αυτοκίνητα. Στη συνέχεια με… Τρίκαλα: Ληστές εισέβαλαν με καλάσνικοφ σε γαλακτοβιομηχανία - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Άρτα: Έκκληση για άμεση ενίσχυση της πνευμονολογικής κλινικής του Νοσοκομείου",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/ioanina/arta-ekklisi-gia-amesi-enisxysi-tis-pneymonologikis-klinikis-tou-nosokomeiou/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T10:50:36+00:00",
+          "summary": "Την άμεση ενίσχυση της Πνευμονολογικής Κλινικής του Νοσοκομείου Άρτας με ιατρικό προσωπικό ζητά η διευθύντριά της, Βιργινία Αρχιμανδρίτη, την ώρα που η έξαρση της εποχικής γρίπης αυξάνει τις ανάγκες νοσηλείας. Σε επιστολή της, την οποία δημοσιοποίησε η ΠΟΕΔΗΝ, περιγράφει τις συνθήκες λειτουργίας της κλινικής, η οποία εδώ και 20 μήνες στηρίζεται σε δύο μόνιμους πνευμονολόγους ... Περισσότερα…"
+        },
+        {
+          "title": "Αδ.Γεωργιάδης: Μάσκα και αποφυγή συγχρωτισμού στους άνω των 60 με χρόνια προβλήματα υγείας που είναι ανεμβολίαστοι",
+          "url": "https://www.kathimerini.gr/politics/564678124/ad-georgiadis-maska-kai-apofygi-sygchrotismoy-stoys-ano-ton-60-me-chronia-provlimata-ygeias-poy-einai-anemvoliastoi/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T09:06:59+00:00",
+          "summary": "Εμφαση σε όσους είναι πάνω από 60 ετών με χρόνια προβλήματα υγείας και ανεμβολίαστοι, δίνει ο υπουργός Υγείας Αδωνις Γεωργιάδης όσον αφορά τη φετινή γρίπη και την Covid 19."
+        },
+        {
+          "title": "Στέιτ Ντιπάρτμεντ για F-35: Οι όροι των ΗΠΑ για την Τουρκία",
+          "url": "https://www.tovima.gr/2026/12/26/world/steit-ntipartment-gia-f-35-oi-oroi-ton-ipa-gia-tin-tourkia/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T08:38:28+00:00",
+          "summary": "Το Στέιτ Ντιπάρτμεντ επιβεβαιώνει την πρόοδο στις συνομιλίες με την Άγκυρα, αλλά η επιστροφή της Τουρκίας στο πρόγραμμα των F-35 περνά από αυστηρές προϋποθέσεις - Οι πιστοποιήσεις για τους S-400, η προθεσμία και η διαδικασία για την άρση των κυρώσεων CAATSA."
+        },
+        {
+          "title": "Στέιτ Ντιπάρτμεντ: Οι προϋποθέσεις για την επιστροφή της Τουρκίας στο πρόγραμμα των F-35",
+          "url": "https://www.efsyn.gr/kosmos/1538041/steit-ntipartment-oi-proypotheseis-gia-tin-epistrofi-tis-toyrkias-sto-programma-ton-f-35/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T09:38:29+00:00",
+          "summary": "Το Στέιτ Ντιπάρτμεντ υπογραμμίζει ότι οποιαδήποτε μελλοντική μεταβίβαση των αμερικανικών μαχητικών στην Άγκυρα θα εξαρτηθεί από την εκπλήρωση των προβλεπόμενων όρων της αμερικανικής νομοθεσίας."
+        },
+        {
+          "title": "Αιματοκύλισμα στο Τσαντ: 56 στρατιώτες νεκροί σε συγκρούσεις με την Μπόκο Χαράμ",
+          "url": "https://www.naftemporiki.gr/kosmos/2208385/aimatokylisma-sto-tsant-56-stratiotes-nekroi-se-sygkroyseis-me-tin-mpoko-charam/?utm_source=rss&utm_medium=rss&utm_campaign=aimatokylisma-sto-tsant-56-stratiotes-nekroi-se-sygkroyseis-me-tin-mpoko-charam",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T09:58:47+00:00",
+          "summary": "Πενήντα έξι στρατιώτες του Τσαντ σκοτώθηκαν και 145 τραυματίστηκαν σε επίθεση που έγινε την Πέμπτη από την τζιχαντιστική οργάνωση Μπόκο Χαράμ σε περίπολο στην περιοχή της λίμνης Τσαντ, και στις… Αιματοκύλισμα στο Τσαντ: 56 στρατιώτες νεκροί σε συγκρούσεις με την Μπόκο Χαράμ - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Ηγουμενίτσα: Πρόστιμο 1.000 ευρώ για επιπλέον χρέωση δέκα λεπτών σε αγορά τσιγάρων με κάρτα",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/ioanina/igoumenitsa-prostimo-1-000-eyro-gia-epipleon-xreosi-deka-lepton-se-agora-tsigaron-me-karta/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T10:47:59+00:00",
+          "summary": "Δέκα λεπτά επιπλέον χρεώθηκε ένας καταναλωτής στην Ηγουμενίτσα επειδή πλήρωσε με κάρτα για την αγορά τσιγάρων. Η χρέωση αυτή οδήγησε στην επιβολή προστίμου 1.000 ευρώ στην επιχείρηση. Ο καταναλωτής κατήγγειλε το περιστατικό στις αρμόδιες υπηρεσίες της Περιφερειακής Ενότητας Θεσπρωτίας, οι οποίες προχώρησαν σε έλεγχο. Με απόφαση του αντιπεριφερειάρχη Θεσπρωτίας, Θωμάς Πιτούλης, επιβλήθηκε στην…"
+        },
+        {
+          "title": "Τρίκαλα: Ληστεία με καλάσνικοφ σε γαλακτοβιομηχανία – Ακινητοποίησαν δύο άτομα",
+          "url": "https://www.kathimerini.gr/society/564678121/trikala-listeia-me-kalasnikof-se-galaktoviomichania-akinitopoiisan-toys-ypalliloys-asfaleias/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T08:45:34+00:00",
+          "summary": "Κατά τη διαφυγή τους, το ένα από τα δύο αυτοκίνητα δεν έπαιρνε μπροστά, με αποτέλεσμα να το εγκαταλείψουν και να φύγουν με το δεύτερο όχημα."
+        },
+        {
+          "title": "Κούβα: Σενάρια αμερικανικής επέμβασης και απειλές Τραμπ",
+          "url": "https://www.tovima.gr/2026/12/26/world/kouva-senaria-amerikanikis-epemvasis-kai-apeiles-tramp/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T08:17:38+00:00",
+          "summary": "Το USS Hershel Williams εντοπίστηκε στα ανοιχτά της Κούβας, ενώ οι ΗΠΑ εντείνουν τη στρατιωτική κινητικότητα στην Καραϊβική - Πόσο έτοιμος είναι ο κουβανικός στρατός, το σχέδιο ανταρτοπολέμου και οι επιφυλάξεις Ρούμπιο για μια ενδεχόμενη αμερικανική επέμβαση."
+        },
+        {
+          "title": "Χιόνια στη Φθιώτιδα: Πάνω από μισό μέτρο σε ορεινά χωριά – Κλειστό το χιονοδρομικό Παρνασσού [εικόνες]",
+          "url": "https://www.efsyn.gr/ellada/1538029/hionia-sti-fthiotida-pano-apo-miso-metro-se-oreina-horia-kleisto-to-hionodromiko-parnassoy-eikones/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T09:24:56+00:00",
+          "summary": "Λόγω της χιονοθύελλας, το Χιονοδρομικό Κέντρο Παρνασσού παραμένει κλειστό μέχρι νεοτέρας."
+        },
+        {
+          "title": "ΕΛ.Α.Σ.: Η φέτα «made in USA» απειλεί τους Έλληνες παραγωγούς – Αιχμές για τη «λευκή επιταγή» στις ΗΠΑ",
+          "url": "https://www.naftemporiki.gr/politics/2208383/el-a-s-i-feta-made-in-usa-apeilei-toys-ellines-paragogoys-aichmes-gia-ti-leyki-epitagi-stis-ipa/?utm_source=rss&utm_medium=rss&utm_campaign=el-a-s-i-feta-made-in-usa-apeilei-toys-ellines-paragogoys-aichmes-gia-ti-leyki-epitagi-stis-ipa",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T09:40:24+00:00",
+          "summary": "Σφοδρή κριτική στην κυβέρνηση για τη στάση της απέναντι στην Ουάσιγκτον ασκεί η ΕΛ.Α.Σ., με αφορμή το νομοσχέδιο Τραμπ που προωθεί τη χρήση της ονομασίας «φέτα made in USA» από… ΕΛ.Α.Σ.: Η φέτα «made in USA» απειλεί τους Έλληνες παραγωγούς – Αιχμές για τη «λευκή επιταγή» στις ΗΠΑ - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Tσουκαλάς: Το 2027 να είναι μία χρονιά αλλαγής – Η κυβέρνηση καταρρέει μέσα στα σκάνδαλα",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/politiki/tsoukalas-to-2027-na-einai-mia-xronia-allagis-i-kyvernisi-katarreei-mesa-sta-skandala/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T10:37:49+00:00",
+          "summary": "Στο θέμα των υποκλοπών, το συνταξιοδοτικό και τα όρια ηλικίας, την πρόταση δυσπιστίας, αν κατατεθεί στη Βουλή και τί εξελίξεις θα φέρει, σε σχολιασμό των σεναρίων για αλλαγή του εκλογικού νόμου, αλλά και την προεκλογική περίοδο που έχει ανοίξει, αναφέρθηκε ο εκπρόσωπος Τύπου του ΠΑΣΟΚ-ΚΙΝΑΛ, Κώστας Τσουκαλάς, μιλώντας στο ΕΡΤnews και την εκπομπή «Δέκα με ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "Ινδονησία: Δεν έχουμε επί του παρόντος σχέδια για την προμήθεια των S-400",
+          "url": "https://www.kathimerini.gr/world/564678112/indonisia-den-echoyme-epi-toy-parontos-schedia-gia-tin-promitheia-ton-s-400/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T08:19:04+00:00",
+          "summary": "Η Ινδονησία δήλωσε σήμερα ότι δεν σχεδιάζει να αποκτήσει ρωσικής κατασκευής συστήματα αντιαεροπορικής άμυνας S-400 από την Τουρκία."
+        },
+        {
+          "title": "Η πραγματική ιστορία πίσω από τη Φιλοσοφική Λίθο και ο Χάρι Πότερ",
+          "url": "https://www.tovima.gr/2026/12/26/culture/i-pragmatiki-istoria-piso-apo-ti-filosofiki-litho-kai-o-xari-poter/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T08:00:37+00:00",
+          "summary": "Στον πυρήνα της σειράς δεσπόζει ξανά η μυστηριώδης Φιλοσοφική Λίθος, η ουσία που υπόσχεται αμύθητο πλούτο και αθανασία."
+        },
+        {
+          "title": "Η πολιτιστική ατζέντα της εβδομάδας",
+          "url": "https://www.efsyn.gr/nisides/1537471/i-politistiki-atzenta-tis-evdomadas/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T09:03:57+00:00",
+          "summary": "«Η ανθρώπινη μ@λακία που με εξουθενώνει»… Από 22/12/2026 στο θέατρο «Χώρος» και για 7 μόνο παραστάσεις (έως τις 10 Ιανουαρίου): Σάββ., Κυρ. στις 21.00. Προπώληση: www.ticketservices.gr. Σύλληψη-κείμενο: Κωνσταντίνος Δαλαμάγκας, Κωνσταντίνος Μαυρόπουλος, Θανάσης Μεγαλόπουλος. Σκηνοθεσία: Θανάσης Μεγαλόπουλος. Παίζουν: Κωνσταντίνος Δαλαμάγκας, Θανάσης Κριτσάκης, Θανάσης Μεγαλόπουλος. Στον ρόλο της…"
+        },
+        {
+          "title": "Έκτακτο δελτίο καιρού: Έρχονται ισχυρές βροχές και καταιγίδες – Πού θα «χτυπήσει» η κακοκαιρία",
+          "url": "https://www.naftemporiki.gr/society/2208380/ektakto-deltio-kairoy-erchontai-ischyres-vroches-kai-kataigides-poy-tha-chtypisei-i-kakokairia/?utm_source=rss&utm_medium=rss&utm_campaign=ektakto-deltio-kairoy-erchontai-ischyres-vroches-kai-kataigides-poy-tha-chtypisei-i-kakokairia",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T09:37:56+00:00",
+          "summary": "Έντονα καιρικά φαινόμενα αναμένονται από το βράδυ του Σαββάτου, με την Εθνική Μετεωρολογική Υπηρεσία να εκδίδει πορτοκαλί προειδοποίηση. Σύμφωνα με έκτακτο δελτίο της ΕΜΥ, επιδείνωση του καιρού προβλέπεται από τις… Έκτακτο δελτίο καιρού: Έρχονται ισχυρές βροχές και καταιγίδες – Πού θα «χτυπήσει» η κακοκαιρία - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Ηγουμενίτσα: Διαγωνισμοί ενός εκατομμυρίου ευρώ για την αγροτική οδοποιία",
+          "url": "https://www.ertnews.gr/perifereia/igoumenitsa-diagonismoi-enos-ekatommyriou-eyro-gia-tin-agrotiki-odopoiia/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T10:33:08+00:00",
+          "summary": "Δύο διαγωνισμούς για τη βελτίωση του αγροτικού οδικού δικτύου σε τέσσερις κοινότητες προκήρυξε ο Δήμος Ηγουμενίτσας, με συνολικό προϋπολογισμό ενός εκατομμυρίου ευρώ, συμπεριλαμβανομένου του ΦΠΑ. Ο πρώτος διαγωνισμός, προϋπολογισμού 500.000 ευρώ με ΦΠΑ, αφορά παρεμβάσεις στα Σύβοτα, τη Νέα Σελεύκεια και το Μαργαρίτι, με προθεσμία υποβολής προσφορών έως τις 21 Ιανουαρίου 2027. Ο δεύτερος…"
+        },
+        {
+          "title": "Σερβία: Στις κάλπες αύριο οι πολίτες για Πρόεδρο Δημοκρατίας – «Κλειδωμένη» η νίκη του υποψηφίου των φοιτητών",
+          "url": "https://www.kathimerini.gr/world/564678103/servia-stis-kalpes-ayrio-oi-polites-gia-proedro-dimokratias-kleidomeni-i-niki-toy-ypopsifioy-ton-foititon/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T08:12:01+00:00",
+          "summary": "Το ενδιαφέρον δεν στρέφεται πλέον στο τελικό αποτέλεσμα αλλά στο ποσοστό συμμετοχής."
+        },
+        {
+          "title": "Καιρός: Χιόνια, καταιγίδες και ισχυροί άνεμοι – Πότε βελτιώνεται",
+          "url": "https://www.tovima.gr/2026/12/26/society/kairos-xionia-kataigides-kai-isxyroi-anemoi-pote-veltionetai/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T07:50:37+00:00",
+          "summary": "Βροχές και ισχυρές καταιγίδες σε Εύβοια, Θεσσαλία, Κρήτη και Δωδεκάνησα, χιονοπτώσεις στα ορεινά και θυελλώδεις άνεμοι στο Αιγαίο - Πότε αναμένεται η αλλαγή του καιρού και τι δείχνουν οι πρώτες εκτιμήσεις για την Πρωτοχρονιά;"
+        },
+        {
+          "title": "Τρίκαλα: Ενοπλη εισβολή με καλάσνικοφ σε γαλακτοβιομηχανία – Έφυγαν χωρίς λεία οι δράστες",
+          "url": "https://www.efsyn.gr/ellada/1538027/trikala-enopli-eisvoli-me-kalasnikof-se-galaktoviomihania-efygan-horis-leia-oi-drastes/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T08:48:02+00:00",
+          "summary": "Πρόβλημα παρουσιάστηκε και κατά τη διαφυγή τους, καθώς ένα από τα δύο οχήματα, ένα λευκό SUV, δεν έπαιρνε μπροστά και εγκαταλείφθηκε στο σημείο."
+        },
+        {
+          "title": "Υποκλοπές: Ο Δικηγορικός Σύλλογος Αθηνών καλεί τον Θ. Πλεύρη να καταθέσει όσα υποστηρίζει ότι γνωρίζει για δικαστές και δικηγόρους",
+          "url": "https://www.naftemporiki.gr/politics/2208382/ypoklopes-o-dikigorikos-syllogos-athinon-kalei-ton-th-pleyri-na-katathesei-osa-ypostirizei-oti-gnorizei-gia-dikastes-kai-dikigoroys/?utm_source=rss&utm_medium=rss&utm_campaign=ypoklopes-o-dikigorikos-syllogos-athinon-kalei-ton-th-pleyri-na-katathesei-osa-ypostirizei-oti-gnorizei-gia-dikastes-kai-dikigoroys",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T09:34:49+00:00",
+          "summary": "Να προσέλθει στον Δικηγορικό Σύλλογο Αθηνών και να καταθέσει όλα όσα διατείνεται ότι γνωρίζει για δικαστές και δικηγόρους που εμπλέκονται στη δίκη των υποκλοπών καλεί τον υπουργό Μετανάστευσης και Ασύλου,… Υποκλοπές: Ο Δικηγορικός Σύλλογος Αθηνών καλεί τον Θ. Πλεύρη να καταθέσει όσα υποστηρίζει ότι γνωρίζει για δικαστές και δικηγόρους - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Κυβερνοεπίθεση σε ψηφιακή τράπεζα – Έκθεση δεδομένων για πάνω από 20.000 πελάτες",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/ioanina/kyvernoepithesi-se-psifiaki-trapeza-ekthesi-dedomenon-gia-pano-apo-20-000-pelates/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T10:32:34+00:00",
+          "summary": "Στόχος κυβερνοεπίθεσης έγινε την παραμονή των Χριστουγέννων η ψηφιακή τράπεζα Snappi, με έδρα τα Ιωάννινα. Σε ανακοίνωσή της ανήμερα των Χριστουγέννων γνωστοποίησε, ότι ενδέχεται να έχουν εκτεθεί προσωπικά δεδομένα 20.737 πελατών της. Τα δεδομένα αφορούν, μεταξύ άλλων, στοιχεία ταυτοποίησης και επικοινωνίας, φορολογικές πληροφορίες, καθώς και στοιχεία τραπεζικών λογαριασμών, συναλλαγών, δανείων…"
+        },
+        {
+          "title": "«Η Καλλιέργεια των Χριστουγεννιάτικων Δέντρων»: Το πνεύμα του θαυμασμού και η ώριμη αθωότητα στο ποίημα του T. S. Eliot",
+          "url": "https://www.kathimerini.gr/culture/564677842/i-kalliergeia-ton-christoygenniatikon-dentron-to-pneyma-toy-thaymasmoy-kai-i-orimi-athootita-sto-poiima-toy-t-s-eliot/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T08:04:00+00:00",
+          "summary": "Το ποίημα «Η Καλλιέργεια των Χριστουγεννιάτικων Δέντρων» («The Cultivation of Christmas Trees», 1954) του T. S. Eliot δημοσιεύθηκε τον Οκτώβριο του 1954 στο Λονδίνο, με εικονογράφηση του ποιητή και εικαστικού David Jones."
+        },
+        {
+          "title": "Ρωσική επίθεση με πυραύλους στο Κίεβο μετά τη λήξη της χριστουγεννιάτικης εκεχειρίας",
+          "url": "https://www.tovima.gr/2026/12/26/world/rosiki-epithesi-me-pyraylous-sto-kievo-meta-ti-liksi-tis-xristougenniatikis-ekexeirias/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T07:22:53+00:00",
+          "summary": "Λίγο μετά τη λήξη της χριστουγεννιάτικης κατάπαυσης του πυρός, ρωσικοί βαλλιστικοί πύραυλοι έπληξαν την ουκρανική πρωτεύουσα - Τουλάχιστον 11 τραυματίες, διακοπή υδροδότησης και νέες επιθέσεις στην κεντρική Ουκρανία."
+        },
+        {
+          "title": "Οι 10 καλύτεροι δίσκοι του 2026: Πέντε ξένα και πέντε ελληνικά άλμπουμ που ξεχώρισαν",
+          "url": "https://www.efsyn.gr/tehnes/1537451/oi-10-kalyteroi-diskoi-toy-2026-pente-xena-kai-pente-ellinika-almpoym-poy-xehorisan/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T08:29:58+00:00",
+          "summary": "Οι Fontaines D.C. κινούνται μεταξύ ικανοποίησης και τρόμου μέχρι αυτά να γίνουν αδιαχώριστα"
+        },
+        {
+          "title": "Σερβία: Στις κάλπες με 20 νεκρούς από την έκρηξη και ανοιχτό το ερώτημα της ρωσικής εμπλοκής",
+          "url": "https://www.naftemporiki.gr/kosmos/2208379/servia-stis-kalpes-me-20-nekroys-apo-tin-ekrixi-kai-anoichto-to-erotima-tis-rosikis-emplokis/?utm_source=rss&utm_medium=rss&utm_campaign=servia-stis-kalpes-me-20-nekroys-apo-tin-ekrixi-kai-anoichto-to-erotima-tis-rosikis-emplokis",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T09:30:45+00:00",
+          "summary": "Στην τελική ευθεία για τις προεδρικές εκλογές της Κυριακής 27 Δεκεμβρίου, το μεγάλο φαβορί, ο Ράντομιρ Σάιτσιτς δηλώνει ότι τα αίτια της πολύνεκρης έκρηξης σε εργοστάσιο πυρομαχικών έξω από το… Σερβία: Στις κάλπες με 20 νεκρούς από την έκρηξη και ανοιχτό το ερώτημα της ρωσικής εμπλοκής - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Θεσσαλονίκη: Σε σοβαρή κατάσταση νοσηλεύεται 19χρονος μετά από τροχαίο",
+          "url": "https://www.ertnews.gr/ert3/thessaloniki-se-sovari-katastasi-nosileyetai-19xronos-meta-apo-troxaio/",
+          "source": "ertnews.gr",
+          "published": "2026-12-26T10:30:52+00:00",
+          "summary": "Σε σοβαρή κατάσταση συνεχίζει να νοσηλεύεται 19χρονος μετά από σοβαρό τροχαίο τα ξημερώματα, στο Πανόραμα Θεσσαλονίκης Ο 19χρονος είναι διασωληνωμένος στη Μονάδα Εντατικής Θεραπείας του ΑΧΕΠΑ. Ήταν λίγο μετά τις 3.00, τα ξημερώματα στην οδό Πέτρου Λεβαντή, όταν ο νεαρός επέστρεφε σπίτι του, όταν έχασε τον έλεγχο του αυτοκινήτου του με αποτέλεσμα να καρφωθεί με ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "Βασιλόπιτα αλμυρή της νέας Βύσσας Εβρου, γαλατένια και αφράτη",
+          "url": "https://www.kathimerini.gr/k/gastronomos/564672349/vasilopita-almyri-tis-neas-vyssas-evroy-galatenia-kai-afrati/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-26T08:00:00+00:00",
+          "summary": "Μια ιδιαίτερη πίτα, με κάμποσα φύλλα που ψήνονται ελαφρά για να στεγνώσουν προτού τακτοποιηθούν στο ταψί με τη γέμιση ανάμεσά τους. Η γέμιση αυτή έχει ως βάση το γάλα και με το ψήσιμο γίνεται αφράτη, φουσκωτή και μαλακή, κάπως σαν σουφλέ."
+        },
+        {
+          "title": "Το 2026 αρνητικό έτος για τα συνταγματικά δικαιώματα στην Ελλάδα",
+          "url": "https://www.tovima.gr/2026/12/26/opinions/to-2026-arnitiko-etos-gia-ta-syntagmatika-dikaiomata-stin-ellada/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-26T07:12:24+00:00",
+          "summary": "Που οδηγεί η άρνηση μαρτυρίας ενώπιον των Δικαστικών Αρχών;"
+        },
+        {
+          "title": "Η Χριστουγεννιάτικη Ανακωχή του 1914 του Β’ ΠΠ: Τα κάλαντα, τα δώρα και το ποδόσφαιρο στα χαρακώματα",
+          "url": "https://www.efsyn.gr/nisides/1537483/i-hristoygenniatiki-anakohi-toy-1914-ta-kalanta-ta-dora-kai-to-podosfairo-sta-harakomata/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-26T08:26:59+00:00",
+          "summary": "Η «Χριστουγεννιάτικη Ανακωχή» θεωρείται ένα από τα πιο αξιοσημείωτα γεγονότα της πολεμικής ιστορίας"
+        },
+        {
+          "title": "Πύργος: Εισέβαλαν σε σπίτι και άρπαξαν κοσμήματα αξίας 10.000 ευρώ",
+          "url": "https://www.naftemporiki.gr/society/2208377/pyrgos-eisevalan-se-spiti-kai-arpaxan-kosmimata-axias-10-000-eyro/?utm_source=rss&utm_medium=rss&utm_campaign=pyrgos-eisevalan-se-spiti-kai-arpaxan-kosmimata-axias-10-000-eyro",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-26T09:08:04+00:00",
+          "summary": "Ένας άνδρας και μία γυναίκα συνελήφθησαν προχθές το μεσημέρι σε περιοχή του Πύργου για κλοπή κοσμημάτων από οικία. Το περιστατικό σημειώθηκε την παραμονή των Χριστουγέννων στον Πύργο, όπου οι δύο… Πύργος: Εισέβαλαν σε σπίτι και άρπαξαν κοσμήματα αξίας 10.000 ευρώ - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://www.ertnews.gr/feed/": {
+          "items": 34,
+          "status": "ok",
+          "secs": 1.0
+        },
+        "https://feeds.feedburner.com/kathimerini/DJpy": {
+          "items": 100,
+          "status": "ok",
+          "secs": 0.3
+        },
+        "https://www.tovima.gr/feed/": {
+          "items": 28,
+          "status": "ok",
+          "secs": 1.0
+        },
+        "https://www.efsyn.gr/feed.xml": {
+          "items": 61,
+          "status": "ok",
+          "secs": 1.2
+        },
+        "https://www.naftemporiki.gr/feed/": {
+          "items": 30,
+          "status": "ok",
+          "secs": 0.8
+        }
+      }
+    },
+    "bulgaria": {
+      "items": [
+        {
+          "title": "Диана Дойчинова, жената с един куфар, която започна отначало в Кения",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/26/4975267_diana_doichinova_jenata_s_edin_kufar_koiato_zapochna/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T11:00:00+00:00",
+          "summary": "\"Раздадох всичко! От колата до хилките за тенис!\" Така Диана Дойчинова описва решението си да остави предишния си живот в Ирландия. Мебели, електроуреди, велосипеди, дрехи, вещи, събирани с години - всичко намира нов собственик. За себе си тя..."
+        },
+        {
+          "title": "Тенденциите в рекламата през 2026 г.",
+          "url": "https://www.capital.bg/biznes/media_i_reklama/2026/12/26/4995990_tendenciite_v_reklamata_prez_2026_g/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-26T10:55:00+00:00",
+          "summary": "Една от основните цели на рекламата е да привлече вниманието на потребителите. Когато комуникационните канали стават все повече, форматите по-разнообразни, а концентрацията на хората намалява, креативната конкуренция между брандовете се засилва. Ако доскоро бързото създаване на съдържание и достигане до потребителя бяха сред основните приоритети, то през 2026 г. рекламата трябваше да намери…"
+        },
+        {
+          "title": "Германската автомобилна индустрия преживява историческа криза",
+          "url": "https://www.mediapool.bg/biznes/germanskata-avtomobilna-industriya-prezhivyava-istoricheska-kriza/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-26T11:06:37+00:00",
+          "summary": "Германската автомобилна индустрия преминава през дълбока структурна криза, белязана от масови съкращения, фалити на доставчици и загуба на конкурентни позиции на международните пазари. След години на успехи, основани на технологично превъзходство, висококачествено производство и силен износ, моделът на германския автомобилен сектор е поставен под въпрос. Последиците се усещат не само при големите…"
+        },
+        {
+          "title": "Епидемията от ебола се разраства по-бързо от мерките за овладяването ѝ",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4995998_epidemiiata_ot_ebola_se_razrastva_po-burzo_ot_merkite/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T10:59:00+00:00",
+          "summary": "Епидемията от eбола в ДР Конго е отнела живота на повече от 7 хиляди души. Това сочат правителствени данни, оповестени в събота, докато болестта се разпространява по-бързо, отколкото мерките за овладяването ѝ. Най-тежката в историята на..."
+        },
+        {
+          "title": "\"Евровизия\": от телевизионен конкурс до мегафорум",
+          "url": "https://www.capital.bg/moiat_capital/svobodno_vreme/2026/12/26/4966745_evroviziia_ot_televizionen_konkurs_do_megaforum/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-26T09:00:00+00:00",
+          "summary": "\"Евровизия\" е сред най-разпознаваемите музикални формати в света. Създаден през 50-те години на XX век, конкурсът се превръща от международен телевизионен експеримент в мащабно събитие, което съчетава музика, технологии, национална идентичност и обществено-политически послания. Многопластова международна продукция, в която сценичното изкуство, телевизионното излъчване, логистиката, маркетингът,…"
+        },
+        {
+          "title": "Свлачище затрудни движението под Трапезица, ново пропадане и край язовир в Николово",
+          "url": "https://www.mediapool.bg/bulgaria/svlachishte-zatrudni-dvizhenieto-pod-trapezitsa-novo-propadane-i-krai-yazovir-v-nikolovo/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-26T10:18:00+00:00",
+          "summary": "Свлачище се активизира тази нощ от хълма Трапезица във Велико Търново и засегна пътя в подножието му, съобщиха от общинската администрация. На мястото са били кметът на Велико Даниел Панов и инж. Йордан Матеев от Областното пътно управление…"
+        },
+        {
+          "title": "\"Революционен успех\": Ким откри в Северна Корея ски курорт",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4995994_revoljucionen_uspeh_kim_otkri_v_severna_koreia_ski/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T10:47:00+00:00",
+          "summary": "Джу Е, дъщерята на Ким Чен Ун и вероятен негов наследник във властта, кара ски при откриването на ски курорт в Северна Корея. Официални снимки я показаха как се спусна по пистата в дълго кожено палто и спира пред родителите си и..."
+        },
+        {
+          "title": "Adéla, или как KGBitch нападна Billboard",
+          "url": "https://www.capital.bg/moiat_capital/svobodno_vreme/2026/12/26/4993407_adla_ili_kak_kgbitch_napadna_billboard/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-26T08:30:00+00:00",
+          "summary": "Американската поп музика се сдоби с нова подправка - Адела Йергова, позната като Adéla. 23-годишната изпълнителка от Братислава дебютира на 4-то място в главната американска класация Billboard-200, а композицията It Ain't in LA (\"Не е в Лос Анджелис\") от дебютния ѝ албум Prima беше най-стриймваното парче в американския Spotify през юли. Съпътстващото видео включва деца в словашки национални…"
+        },
+        {
+          "title": "Лифтове само на хартия. И тази зима Витоша остава недостъпна",
+          "url": "https://www.mediapool.bg/civitates/liftove-samo-na-hartiya-i-tazi-zima-vitosha-ostava-nedostapna/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-26T07:28:00+00:00",
+          "summary": "Лифтове само на хартия. И тази зима Витоша остава недостъпна Официално на Витоша има 12 лифта и влека, както и 17 писти и съоръжения за каране на ски. Официално дни след старта на ски сезона в повечето зимни курорти в България на Витоша работи една транспортна пътека от 100 метра, която обслужва единствената работеща към момента писта “Меча поляна”…"
+        },
+        {
+          "title": "Предупреждение за опасност от лавини има за Рила и Пирин",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4995993_loshi_sa_usloviiata_za_turizum_v_planinite/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T10:29:00+00:00",
+          "summary": "Трета степен по петстепенната европейска скала за лавинна опасност е обявена в планините Рила и Пирин. Има нова снежна покривка, която е около 10 см. От Планинската спасителна служба (ПСС) предупреждават туристите да подхождат с повишено внимание и..."
+        },
+        {
+          "title": "Рими, ритъм и смисъл",
+          "url": "https://www.capital.bg/moiat_capital/lica/2026/12/26/4994346_rimi_ritum_i_smisul/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-26T07:10:00+00:00",
+          "summary": "Рядко ще срещнете рапър, който съвсем искрено да ви посочи Захари Стоянов или Марина Абрамович като артистите, които го вдъхновяват. Рядко ще срещнете и бийтмейкър, който се вълнува не само от музикалните, а и от обществените ритми. Затова и разговорът с Матю Стоянов-Жлъч, който ловко и умело плете рими, и Евгени Енчев-Гена, който сам успява да се научи и наложи като музикален продуцент, е глътка…"
+        },
+        {
+          "title": "Държавата да плаща, но да не диктува – финансирането на културата в Европа",
+          "url": "https://www.mediapool.bg/pulse/darzhavata-da-plashta-no-da-ne-diktuva-finansiraneto-na-kulturata-v-evropa/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-26T06:35:00+00:00",
+          "summary": "Държавата да финансира културата, без да определя нейното съдържание. Този принцип стои в основата на редица европейски модели за подкрепа на изкуствата, но прилагането му на практика далеч не е еднозначно. Докато някои държави поверяват разпределянето на публичните средства на относително независими експертни органи, в други, включително България, решаваща роля продължават да имат министерствата…"
+        },
+        {
+          "title": "\"Нашата Коледа 4\" на Захари Карабашлиев (откъс)",
+          "url": "https://www.dnevnik.bg/knigi/2026/12/25/4983909_nashata_koleda_4_na_zahari_karabashliev_otkus/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T09:51:00+00:00",
+          "summary": "В рубриката \"Четиво\" Дневник публикува откъс от \"Нашата Коледа 4\", със съставител Захари Карабашлиев, предоставен от Издателство \"Сиела\" Традицията на българския коледен разказ продължава със 17 нови истории в \"Нашата Коледа 4\" ..."
+        },
+        {
+          "title": "Тиймбилдинг: Как да събереш екипа, без да губиш хората",
+          "url": "https://www.capital.bg/politika_i_ikonomika/pazar-na-truda/2026/12/26/4969045_tiimbilding_kak_da_suberesh_ekipa_bez_da_gubish_horata/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-26T07:00:00+00:00",
+          "summary": "Ангажираността на служителите е сред основните предизвикателства пред HR екипите в глобален мащаб. Като инструмент тиймбилдингът може да помогне, но сам по себе си не гарантира по-добра екипност или по-висока ангажираност. В условия на хибридна работа, разпределени екипи, поколенчески различия и все по-ясни граници между професионалния и личния живот компаниите търсят различни начини да поддържат…"
+        },
+        {
+          "title": "Финландия съобщи за ново навлизане на предполагаем руски военен самолет",
+          "url": "https://www.mediapool.bg/svyat/finlandiya-saobshti-za-novo-navlizane-na-predpolagaem-ruski-voenen-samolet/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-26T06:28:25+00:00",
+          "summary": "Министерството на отбраната на Финландия заяви снощи, че късно вечерта е засякло предполагаемо нарушаване на финландското въздушно пространство от страна на летателен апарат, за който подозира, че е руски военен самолет, съобщи Франс Прес. Според ведомството нарушението е станало в небето над Финския залив близо до Хелзинки. Това се случва два дни след като финландските военновъздушни сили…"
+        },
+        {
+          "title": "Над 300 катастрофи са станали по пътищата от началото на декември",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4995991_nad_300_katastrofi_sa_stanali_po_putishtata_ot/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T09:50:00+00:00",
+          "summary": "От началото на декември в страната са станали 340 пътнотранспортни произшествия, при които са загинали 30 души. Това се разбира от съобщение на сайта на Министерството на вътрешните работи. Обши 12 души са ранени при катастрофи през..."
+        },
+        {
+          "title": "Нюзлетър Light | книгите и сериалите на 2026; винената революция на Солун; Adéla, или как KGBitch нападна Billboard; какво е невроархитектура",
+          "url": "https://www.capital.bg/light/neshta/2026/12/26/4994869_njuzletur_light_knigite_i_serialite_na_2026_vinenata/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-26T06:39:00+00:00",
+          "summary": "Честито Рождество Христово! В празничния и последен брой за 2026 г. сме събрали най-добрите книги на годината, награждавани и безспорно интересни. Ани Коджаиванова ни повежда през винената революция на Солун. И понеже има значение не само какво ядем и пием, но и средата, в която се намираме Ивайло Харалампиев обобщава научните изследвания върху връзката между архитектурата и здравето. A Фани…"
+        },
+        {
+          "title": "Киев под ракетен обстрел часове след коледното примирие",
+          "url": "https://www.mediapool.bg/voina-v-ukraina/kiev-pod-raketen-obstrel-chasove-sled-kolednoto-primirie/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-26T06:14:17+00:00",
+          "summary": "Киев бе атакуван с ракети малко след като 48-часовото коледно примирие прикзаяви кметът на украинската столица Виталий Кличко, цитиран от Ройтерс. Кметът призова жителите на украинската столица да останат в убежищата си и не предостави допълнителни подробности. Договореното с посредничеството на САЩ 48-часово примирие беше първото от трите, които Русия и Украйна се споразумяха да спазват за Нова…"
+        },
+        {
+          "title": "Британците нарочно превърнаха Last Christmas в песен №1 за Коледа",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4995962_britancite_narochno_prevurnaha_last_christmas_v_pesen/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T08:30:00+00:00",
+          "summary": "Кампания в памет на Джордж Майкъл върна Last Christmas на върха на класацията за коледен хит във Великобритания. Той почина на Коледа преди 10 години и в последните 7 дни британците слушаха песента на дуета Wham! почти 20 млн. пъти. Така..."
+        },
+        {
+          "title": "Свят | Как се справихме през 2026 г.",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2027/01/01/4983125_mejdunarodni_otnosheniia_kak_se_spravihme_prez_2026_g/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-26T06:26:00+00:00",
+          "summary": "\"Следете Венецуела\", написахме в \"Светът утре 2026\". Казахме, че Доналд Тръмп \"може дори да изпрати специални части, ако види възможност да залови или убие Николас Мадуро\". На 3 януари г-н Тръмп направи точно това, като арестува венецуелския президент по време на дръзка акция в Каракас. Но даден успех не гарантира следващия, както установи г-н Тръмп, а и както установихме ние. Окуражен от успеха…"
+        },
+        {
+          "title": "Медицинските пробиви на 2026 г: Нови надежди срещу рак, глухота и генетични болести",
+          "url": "https://www.mediapool.bg/zdrave/meditsinskite-probivi-na-2026-g-novi-nadezhdi-sreshtu-rak-gluhota-i-genetichni-bolesti/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-26T06:06:00+00:00",
+          "summary": "Изминаващата 2026 г. донесе важен напредък в лечението на някои от най-трудните за овладяване заболявания – от агресивни форми на рак и наследствени генетични болести до хронични вирусни инфекции и неврологични увреждания. Годината беше белязана от навлизането на нови механизми за въздействие върху раковите клетки, обещаващи резултати от персонализирани ваксини, развитие на генната терапия и нови…"
+        },
+        {
+          "title": "Армения смени посланика си в София",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4995958_armeniia_smeni_poslanika_si_v_sofiia/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T08:08:00+00:00",
+          "summary": "Армения ще има нов посланик в София. Президентът Ваагн Хачатурян подписа указ за назначаването на Жирайр Ананян по предложение на премиера Никол Пашинян. Освен това са сменени посланиците в Лондон и в мисията на Армения към Европейския съюз.<br..."
+        },
+        {
+          "title": "Фотогалерия: Светът 2026, част II",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/25/4994943_fotogaleriia_svetut_2026_chast_ii/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-25T15:59:00+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Американски военен кораб се появи край Куба на фона на опасенията от военна операция",
+          "url": "https://www.mediapool.bg/svyat/amerikanski-voenen-korab-se-poyavi-krai-kuba-na-fona-na-opaseniyata-ot-voenna-operatsiya/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-26T06:04:44+00:00",
+          "summary": "Американският военен кораб „Хършел „Ууди“ Уилямс“ беше забелязан по време на коледните празници край бреговете на Куба от пътници на круизен кораб в момент, когато опасенията от евентуална военна операция от страна на САЩ обхващат управлявания от комунисти остров, предаде Ройтерс. На кадри от споделен в социалните медии видеоклип, заснет на 24 декември и чиято достоверност е била потвърдена от…"
+        },
+        {
+          "title": "Gen Z прочит на бабините коледни рецепти: Обърнат ябълков сладкиш с крем маскарпоне",
+          "url": "https://www.dnevnik.bg/bacchus/2026/12/26/4992250_gen_z_prochit_na_babinite_koledni_recepti_oburnat/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T08:00:00+00:00",
+          "summary": "Баница-пай с праз Запечен боб с гъби и джоджен Салата от райска ябълка и туршия с цвекло и карфиол Свинско в ябълков сайдер с печено зеле и тахан сос Голямата сарма Това е списъкът с всички рецепти от Роси Димова, които \"Бакхус\" публикува. Нейният..."
+        },
+        {
+          "title": "Братът и сестрата, които искат да запазят ексцентричността на Anthropic",
+          "url": "https://www.capital.bg/biznes/tehnologii_i_nauka/2026/12/25/4994845_bratut_i_sestrata_koito_iskat_da_zapaziat/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-25T13:27:00+00:00",
+          "summary": "Две години преди да осъществи най-голямото първично публично предлагане на акции за всички времена, Даниела Амодей събра целия екип на Anthropic на площ от 16 акра, превърната в градина, в един задушен есенен ден близо до планината Санта Круз. По онова време компанията за изкуствен интелект, чиято пазарна капитализация днес възлиза на приблизително 1.18 трлн. долара, все още беше млад стартъп,…"
+        },
+        {
+          "title": "Турция изгражда мащабна \"Долина на здравето\" край Анкара",
+          "url": "https://www.mediapool.bg/svyat/turtsiya-izgrazhda-mashtabna-dolina-na-zdraveto-krai-ankara/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-26T05:48:55+00:00",
+          "summary": "Турция обособява специална икономическа зона от 65 милиона квадратни метра в района Къзълджахамам край Анкара, за да подкрепи медицинските изследвания, научните иновации и развитието на местни здравни технологии, заяви министърът на здравеопазването на Турция Кемал Мемишоглу, цитиран от сайта „Дейли сабах“. Икономическата зона, която ще носи името „Турската долина на здравето“, ще бъде…"
+        },
+        {
+          "title": "Южна Корея започва строителство на ядрена подводница",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4995956_jujna_koreia_zapochva_stroitelstvo_na_iadrena/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T07:58:00+00:00",
+          "summary": "Южна Корея започва през 2027 година изграждането на ядрена подводница със собствени технологии. Президентът Ли Дже Мьон съобщи, че \"в момента осигуряваме бюджета и започваме детайлното проектиране\", като продължават преговорите със САЩ за ядрено..."
+        },
+        {
+          "title": "Инфографика | Попкултурата 1/4: Какво се четеше през 2026 г.",
+          "url": "https://www.capital.bg/light/neshta/2026/12/25/4995653_infografika_popkulturata_14_kakvo_se_cheteshe_prez_2026/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-25T12:00:00+00:00",
+          "summary": "[[embed:4995649]]..."
+        },
+        {
+          "title": "Ройтерс: Турция ще започне прехвърлянето на руските системи \"С-400\" към Индонезия в следващите часове",
+          "url": "https://www.mediapool.bg/balkani/roiters-turtsiya-shte-zapochne-prehvarlyaneto-na-ruskite-sistemi-s-400-kam-indoneziya-v-sledvashtite-chasove/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-25T20:19:20+00:00",
+          "summary": "Турция се готви да започне физическото предаване на руските противоракетни системи „С-400“ на Индонезия в следващите часове, съобщиха в четвъртък двама източници, сред които и американски длъжностно лице. Тази стъпка би проправила пътя за закупуването от Анкара на американските изтребители F-35. В четвъртък се извършваше опаковането на частите в подготовка за очакваното предаване, съобщиха за…"
+        },
+        {
+          "title": "\"Българската Коледа\" събра над 2 млн. евро дарения",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4995955_bulgarskata_koleda_subra_nad_2_mln_evro_dareniia/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T07:51:00+00:00",
+          "summary": "[[gallery]] Благотворителната инициатива \"Българската Коледа\" е събрала близо 2 055 000 евро. Тази година кампанията, която е под патронажа на държавния глава, е под надслов \"Дари надежда на дете в беда\" и е посветена на децата, страдащи от..."
+        },
+        {
+          "title": "Забраната на китайските коли предизвиква американските производители да направят достъпни алтернативи",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/25/4995797_zabranata_na_kitaiskite_koli_predizvikva_amerikanskite/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-25T12:00:00+00:00",
+          "summary": "Производителите на автомобили, дилърите, синдикалните лидери и законодателите от двете основни политически партии в САЩ успешно се пребориха за забрана на китайските автомобили по американските пътища. Много американски потребители обаче, а също и избиратели, не са доволни от това решение. Майкъл Ким, жител на Лос Анджелис, смята, че забраната лишава американците от по-евтини алтернативи и…"
+        },
+        {
+          "title": "Нови свлачища се активизираха във Велико Търново и Русенско",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4995953_novo_svlachishte_se_aktivizira_prez_izminalata_nosht/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T07:37:00+00:00",
+          "summary": "Свлачище се активизира тази нощ от хълма Трапезица във Велико Търново и засегна пътя в подножието му. Отсечката е част от републиканския път Велико Търново - Арбанаси - Горна Оряховица. От Общината казват, че е изпратена техника и за около час..."
+        },
+        {
+          "title": "Русия поднови войната почти веднага след края на спирането на огъня",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4995948_rusiia_podnovi_voinata_pochti_vednaga_sled_kraia_na/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T07:32:00+00:00",
+          "summary": "По-голяма част от Киев е без вода, след като Русия поднови ударите. Един загина и поне 13 са ранените в столицата, където според руското командване е ударена ТЕЦ-4 \"Дарницка\", а в Черно море е поразен кораб, защото \"подпомагат военнопромишления..."
+        },
+        {
+          "title": "Един ден без социални мрежи: дигитален детокс или битка със зависимост",
+          "url": "https://www.dnevnik.bg/detski_dnevnik/2026/12/26/4991094_edin_den_bez_socialni_mreji_digitalen_detoks_ili_bitka/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T07:30:00+00:00",
+          "summary": "Без социални мрежи за 24 часа. Точно това предизвикателство приема преди две години София Санчес, тогава на 17 години. Сега тя е студентка трети курс в Американския университет в Благоевград. София разказва пред \"Дневник\", че по време на..."
+        },
+        {
+          "title": "Как живеят истинските калинки в България (отвъд политиката)",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/26/4995187_kak_jiveiat_istinskite_kalinki_v_bulgariia_otvud/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T06:30:00+00:00",
+          "summary": "За хората с повече политическа памет и знания думата \"калинка\" е нарицателно за некомпетентен човек, назначен на висок държавен пост заради лоялност и връзки. Понятието се налага в политическия речник след 2009 г., когато в първото правителство..."
+        },
+        {
+          "title": "От \"Ледена епоха\" до \"Властелинът на пръстените\" и \"Чамкория\": филмите, които очаквате през 2027",
+          "url": "https://www.dnevnik.bg/kultura/2026/12/26/4994446_ot_ledena_epoha_do_vlastelinut_na_prustenite_i/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T05:30:00+00:00",
+          "summary": "Тим Бъртън подготвя нов проект с носителя на Нобелова награда Казуо Ишигуро, Грета Гъруиг отвежда зрителите в магическия свят на Нарния, а тандемът Скорсезе - Ди Каприо се завръща с нов филм. Предстоят няколко дългоочаквани литературни..."
+        },
+        {
+          "title": "Четвърти европейски клубен турнир: какво би спечелил българският футбол",
+          "url": "https://www.dnevnik.bg/sport/2026/12/26/4995915_chetvurti_evropeiski_kluben_turnir_kakvo_bi_spechelil/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T05:14:00+00:00",
+          "summary": "Пет години след създаването на Лигата на конференциите в европейския футбол отново се заговори за разширяване на клубните турнири на УЕФА. Според информация на френското издание \"Фут Меркато\" през следващия президентски мандат на Александър Чеферин..."
+        },
+        {
+          "title": "2026: България смени управляващите, но дали е променила начина, по който се управлява",
+          "url": "https://www.dnevnik.bg/analizi/2026/12/26/4995422_2026_bulgariia_smeni_upravliavashtite_no_dali_e/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T05:00:00+00:00",
+          "summary": "Политическият регрес не означава непременно обществен регрес. Президентските избори очертаха много отчетливи поколенчески, образователни и териториални разделителни линии. Те не са нови, но стават все по-дълбоки. Думата на 2026 е \"разминаване\". ..."
+        },
+        {
+          "title": "Фотогалерия: От блокада на Ормузкия проток до \"Битка след битка\" - истории от март 2026",
+          "url": "https://www.dnevnik.bg/photos/2026/12/26/4981797_fotogaleriia_mart_2026_g_-_blokada_na_ormuzkiia_protok/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T04:45:00+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Остава облачно днес, но валежите в повечето места ще отслабнат",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4995908_ostava_oblachno_dnes_no_valejite_v_povecheto_mesta/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T04:31:00+00:00",
+          "summary": "Остава облачно днес, но валежите в повечето места ще отслабнат. Минималните температури ще бъдат между 0° и 5°, а максималните - между 3° и 8°. Минималната температура в района на София ще бъде около 1°, а максималната - около 4°. В..."
+        },
+        {
+          "title": "Какво има в здравното ви досие от 2009 г. насам: вече може да проверите в \"еЗдраве\"",
+          "url": "https://www.dnevnik.bg/zdrave/2026/12/26/4995444_kakvo_ima_v_zdravnoto_vi_dosie_ot_2009_g_nasam_veche/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T04:30:00+00:00",
+          "summary": "Всеки вече може да провери как е лекуван и какво е плащано за него от Националната здравноосигурителна каса (НЗОК) 17 години назад. Това е важна възможност на фона на разкритията за измами на онкоболни пациенти и съмненията за източване на..."
+        },
+        {
+          "title": "Храната, от която ставаш огнедишащ дракон",
+          "url": "https://www.dnevnik.bg/na_put/2026/12/26/4994705_hranata_ot_koiato_stavash_ognedishasht_drakon/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T04:20:00+00:00",
+          "summary": "Когато се говори за улична храна, някак несправедливо се прави обобщение за нещо, купено на улицата, което не е много изискано, но е традиционно за мястото, евтино е и го ядеш на крак. В смятаната доскоро за много евтина дестинация - Тайланд,..."
+        },
+        {
+          "title": "От София до \"Цинхуа\": висшето образование в Азия, която съперничи на Европа",
+          "url": "https://www.dnevnik.bg/obrazovanie/2026/12/26/4994127_ot_sofiia_do_cinhua_vissheto_obrazovanie_v_aziia/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T04:15:00+00:00",
+          "summary": "\"За първи път в историята Азия изпревари континентална Европа във висшето образование.\" Така авторите на една от трите най-авторитетни световни университетски класации - от британското специализирано издание Times Higher Education (THE) - анонсираха..."
+        },
+        {
+          "title": "Путин залага Украйна да бъде победена не от военни, а от избиратели",
+          "url": "https://www.dnevnik.bg/sviat/voinata_v_ukraina/2026/12/26/4995925_putin_zalaga_ukraina_da_bude_pobedena_ne_ot_voenni_a/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T04:13:00+00:00",
+          "summary": "Владимир Путин е абсолютно убеден, че пета година води на руска територия най-голямата война в Европа от 80 години. \"Не ни се налага никъде да оттегляме руски войски от украинска територия, защото там такива няма. Ще продължим освобождаването на..."
+        },
+        {
+          "title": "На деня на св. Йосиф Обручник се празнува и Денят на бащата",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/26/4982368_na_denia_na_sv_iosif_obruchnik_se_praznuva_i_deniat_na/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-26T04:00:00+00:00",
+          "summary": "На църковния празник Събор на Пресвета Богородица - денят след Рождество Христово, се чества паметта на Свети Йосиф Обручник, на цар Давид и на Яков. Според Библията, Йосиф Обручник е съпругът на св. Дева Мария и земният баща на Исус..."
+        },
+        {
+          "title": "Повечето обследвани сгради в Барич са негодни за живеене след експлозията",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/25/4995910_povecheto_obsledvani_sgradi_v_barich_sa_negodni_za/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-25T19:46:00+00:00",
+          "summary": "Над половината обследвани сгради в Барич са негодни за обитаване след взрива. По данни на белградския кмет Александър Шапич 583 постройки са напълно неизползваеми, 859 - временно, а 984 ще бъдат безопасни след ремонт, съобщи сръбската медия..."
+        },
+        {
+          "title": "Снимка с история: Един или два - въпрос за стотна от секундата",
+          "url": "https://www.dnevnik.bg/photos/2026/12/25/4991167_snimka_s_istoriia_edin_ili_dva_-_vupros_za_stotna_ot/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-25T19:00:00+00:00",
+          "summary": "Колко може да разкаже една снимка?! От много до всичко. А каква е историята зад исторически или просто забележителни кадри - това разказват фотографите на агенция \"Ройтерс\" за някои от кадрите, които са направили през тази година. И вече по традиция..."
+        },
+        {
+          "title": "Екипите на \"Ал Джазира\" не могат да работят в Пакистан",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/25/4995906_ekipite_na_al_djazira_ne_mogat_da_rabotiat_v_pakistan/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-25T18:55:00+00:00",
+          "summary": "Пакистан отне лицензите за дейност на \"Ал Джазира\" в страната. Решението е породено от недоволство в Исламабад заради начина, по който медията е отразила смъртоносната атака в мина по-рано през месеца, описвайки нападателите като \"бойци\" и..."
+        },
+        {
+          "title": "Малдивите забраниха коледните празненства за туристите",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/25/4995905_maldivite_zabraniha_kolednite_praznenstva_za_turistite/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-25T18:09:00+00:00",
+          "summary": "Туристите на Малдивите нямат право да празнуват Коледа. Според писмо от Министерството по въпросите на исляма конституцията определя страната като мюсюлманска, което прави практикуването на други религии строго забранено. Макар законът..."
+        },
+        {
+          "title": "Най-ефективното лекарство срещу стареенето и още четири книги, които Бил Гейтс препоръчва",
+          "url": "https://www.dnevnik.bg/knigi/2026/12/25/4993530_nai-efektivnoto_lekarstvo_sreshtu_stareeneto_i_oshte/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-25T18:00:00+00:00",
+          "summary": "Книгата на Бил Брайсън \"Тялото. Наръчник за употреба\" е сред петте заглавия, които Бил Гейтс препоръчва в края на годината. \"Физическата активност е едно от най-добрите неща, които можете да направите за здравето си - и най-ефективното съществуващо..."
+        }
+      ],
+      "failed_feeds": [
+        "https://www.bta.bg/bg/rss/free (HTTP 403)"
+      ],
+      "feeds": {
+        "https://www.bta.bg/bg/rss/free": {
+          "items": 0,
+          "status": "HTTP 403",
+          "secs": 0.2
+        },
+        "https://www.dnevnik.bg/rss/": {
+          "items": 30,
+          "status": "ok",
+          "secs": 0.7
+        },
+        "https://www.capital.bg/rss/": {
+          "items": 11,
+          "status": "ok",
+          "secs": 1.1
+        },
+        "https://www.mediapool.bg/rss": {
+          "items": 10,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.novinite.com/services/news_rdf.php": {
+          "items": 0,
+          "status": "κανένα νέο (4 παλιά, 0 ήδη)",
+          "secs": 0.7
+        },
+        "https://sofiaglobe.com/feed/": {
+          "items": 0,
+          "status": "κανένα νέο (30 παλιά, 0 ήδη)",
+          "secs": 0.9
+        }
+      }
+    }
+  }
+}
