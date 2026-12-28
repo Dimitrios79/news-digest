@@ -1,0 +1,1324 @@
+{
+  "date": "2026-12-28",
+  "generated": "2026-12-28T13:42:42.820555+00:00",
+  "categories": {
+    "security": {
+      "items": [
+        {
+          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+          "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T05:46:55+00:00",
+          "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw"
+        },
+        {
+          "title": "Microsoft Teams now lets admins block custom file extensions",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+          "source": "BleepingComputer",
+          "published": "2026-12-28T13:28:56+00:00",
+          "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]"
+        },
+        {
+          "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+          "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+          "source": "SecurityWeek",
+          "published": "2026-12-28T12:15:22+00:00",
+          "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek ."
+        },
+        {
+          "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+          "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+          "source": "Help Net Security",
+          "published": "2026-12-28T06:30:17+00:00",
+          "summary": "Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account’s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege change that would remove it. A role or user allowed to edit IAM policies can often grant itself…"
+        },
+        {
+          "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+          "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-12-27T14:28:00+00:00",
+          "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong"
+        },
+        {
+          "title": "INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects",
+          "url": "https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html",
+          "source": "Security Affairs",
+          "published": "2026-12-28T10:52:06+00:00",
+          "summary": "INTERPOL’s HAECHI VII operation identified 5,760 suspects and seized $142 million in assets across 48 countries in five months. INTERPOL just put a number on five months of global policing against online scams, and it’s a big one. Operation HAECHI VII ran from July through November across 48 countries, going after voice phishing, romance scams, […]"
+        },
+        {
+          "title": "Security teams need AI tools — but don’t trust them yet",
+          "url": "https://www.csoonline.com/article/4262234/security-teams-need-ai-tools-but-dont-trust-them-yet.html",
+          "source": "CSO Online",
+          "published": "2026-12-28T08:26:53+00:00",
+          "summary": "Agentic AI is making it easier for attackers to search for security holes, attack at pace, and build exploits for new vulnerabilities. Human defenders can’t keep up — but AI agents can. At least, that’s the vendor storyline. It’s true that security teams are looking to enhance their capabilities with AI. According to CSO’s Security Priorities survey released in November, 72% of security leaders…"
+        },
+        {
+          "title": "Backdoor in Debian Linux",
+          "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+          "source": "Schneier on Security",
+          "published": "2026-12-28T12:03:41+00:00",
+          "summary": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code. This backdoor was added in…"
+        },
+        {
+          "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+          "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+          "source": "The Record from Recorded Future News",
+          "published": "2026-12-28T13:00:00+00:00",
+          "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services."
+        },
+        {
+          "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T04:34:56+00:00",
+          "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,"
+        },
+        {
+          "title": "Academic publishing giant Springer Nature hit by cyberattack",
+          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+          "source": "BleepingComputer",
+          "published": "2026-12-28T12:23:41+00:00",
+          "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]"
+        },
+        {
+          "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+          "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+          "source": "SecurityWeek",
+          "published": "2026-12-28T09:57:23+00:00",
+          "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek ."
+        },
+        {
+          "title": "Companies give AI agents human-level access, often without a key security control",
+          "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+          "source": "Help Net Security",
+          "published": "2026-12-28T06:00:46+00:00",
+          "summary": "Organizations that let AI agents work with the same or broader permissions than their human colleagues are more than twice as likely to report missing at least one of the controls needed to trace and stop those agents, a new survey by identity company Ory shows. Of the participants whose agents hold human-level permissions or more, 51% answered “no” for at least one of five security capabilities.…"
+        },
+        {
+          "title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions",
+          "url": "https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html",
+          "source": "Security Affairs",
+          "published": "2026-12-28T09:51:00+00:00",
+          "summary": "AI-powered attacks raise risks for banks, exposing weaknesses in digital services, payment systems and customer data. The latest cybersecurity incidents involving Bank of Cyprus and India’s Axis Bank highlight the growing pressure on the financial sector. Banks face attacks that can disrupt digital services, expose customer information and threaten payment operations. The situation is becoming […]"
+        },
+        {
+          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T04:16:20+00:00",
+          "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as"
+        },
+        {
+          "title": "Vodafone data breach exposes banking details of some UK customers",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-27T16:40:59+00:00",
+          "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
+        },
+        {
+          "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+          "source": "SecurityWeek",
+          "published": "2026-12-28T09:04:53+00:00",
+          "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek ."
+        },
+        {
+          "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+          "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+          "source": "Help Net Security",
+          "published": "2026-12-28T05:30:31+00:00",
+          "summary": "In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding responsibilities of security leaders, AI governance, vulnerability prioritization, industrial cybersecurity, and the future of security operations. The interviews also explore how organizations can…"
+        },
+        {
+          "title": "EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware",
+          "url": "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html",
+          "source": "Security Affairs",
+          "published": "2026-12-28T08:19:09+00:00",
+          "summary": "Hackers compromised torrent site EZTV, replacing download links with Windows malware that’s barely detected by antivirus tools. If you use EZTV to download TV shows, you should check your downloads folder. The popular BitTorrent site, known to users for nearly 20 years, has been hacked. Attackers replaced working episode links with malicious files designed to […]"
+        },
+        {
+          "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T03:49:24+00:00",
+          "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can"
+        },
+        {
+          "title": "Rogers warns of data breach impacting internet and TV customers",
+          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+          "source": "BleepingComputer",
+          "published": "2026-12-27T15:37:46+00:00",
+          "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
+        },
+        {
+          "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+          "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+          "source": "SecurityWeek",
+          "published": "2026-12-28T07:50:08+00:00",
+          "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek ."
+        },
+        {
+          "title": "The old data you delete today could be what AI needs tomorrow",
+          "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+          "source": "Help Net Security",
+          "published": "2026-12-28T05:00:31+00:00",
+          "summary": "Companies are clearing out old data to save on storage, and many of them are finding out later that they needed it. That’s what technology leaders around the world told Seagate when the storage maker asked how they decide what stays and what goes. Some had to redo work. Others were left with a bill far bigger than they’d want to explain. It’s easy to see how this happens. Storage costs money,…"
+        },
+        {
+          "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack",
+          "url": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
+          "source": "Security Affairs",
+          "published": "2026-12-27T21:57:18+00:00",
+          "summary": "Vodafone says hackers accessed limited data from fewer than 25,000 UK customers, adding to a wave of cyberattacks hitting British companies. Vodafone is the latest British company to report a cyberattack this December. The telecom operator said hackers accessed parts of its systems on December 22 and obtained information about some of its UK customers. […]"
+        },
+        {
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T03:04:29+00:00",
+          "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the"
+        },
+        {
+          "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+          "source": "SecurityWeek",
+          "published": "2026-12-28T07:27:09+00:00",
+          "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek ."
+        },
+        {
+          "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14",
+          "url": "https://securityaffairs.com/206653/ai/security-affairs-ai-cybersecurity-newsletter-round-14.html",
+          "source": "Security Affairs",
+          "published": "2026-12-27T19:12:45+00:00",
+          "summary": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape I’m thrilled to announce the release of my new book! This is a project I’ve devoted a great deal of work and research to, driven by the desire to explore what lies behind cybercrime and how […]"
+        },
+        {
+          "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+          "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+          "source": "SecurityWeek",
+          "published": "2026-12-28T05:41:08+00:00",
+          "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek ."
+        },
+        {
+          "title": "Russia Suspected of GPS Spoofing Against Thousands of British Flights",
+          "url": "https://securityaffairs.com/206627/cyber-warfare-2/russia-suspected-of-gps-spoofing-against-thousands-of-british-flights.html",
+          "source": "Security Affairs",
+          "published": "2026-12-27T17:24:59+00:00",
+          "summary": "More than 2,300 UK airline flights faced GPS spoofing in a year, with suspected Russian interference raising concerns over aviation safety. Russia is suspected of GPS spoofing British passenger planes, and the activity has continued for a year without most passengers knowing. Aviation intelligence firm SkAI Data Services has collected the data, now reported by […]"
+        },
+        {
+          "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128",
+          "url": "https://securityaffairs.com/206609/breaking-news/security-affairs-malware-newsletter-round-128.html",
+          "source": "Security Affairs",
+          "published": "2026-12-27T16:17:04+00:00",
+          "summary": "Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter I’m thrilled to announce the release of my new book! This is a project I’ve devoted a great deal of work and research to, driven by the desire to explore what lies behind cybercrime […]"
+        },
+        {
+          "title": "Security Affairs newsletter Round 610 by Pierluigi Paganini – INTERNATIONAL EDITION",
+          "url": "https://securityaffairs.com/206578/breaking-news/security-affairs-newsletter-round-610-by-pierluigi-paganini-international-edition-2.html",
+          "source": "Security Affairs",
+          "published": "2026-12-27T14:51:56+00:00",
+          "summary": "A new round of the weekly Security Affairs newsletter has arrived! Every week, the best security articles from Security Affairs are free in your email box. Enjoy a new round of the weekly SecurityAffairs newsletter, including international press. I’m thrilled to announce the release of my new book! This is a project I’ve devoted a […]"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://feeds.feedburner.com/TheHackersNews": {
+          "items": 5,
+          "status": "ok",
+          "secs": 0.3
+        },
+        "https://www.bleepingcomputer.com/feed/": {
+          "items": 4,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.securityweek.com/feed/": {
+          "items": 6,
+          "status": "ok",
+          "secs": 0.1
+        },
+        "https://www.helpnetsecurity.com/feed/": {
+          "items": 4,
+          "status": "ok",
+          "secs": 0.1
+        },
+        "https://www.theregister.com/security/headlines.atom": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.6
+        },
+        "https://securityaffairs.com/feed": {
+          "items": 8,
+          "status": "ok",
+          "secs": 1.0
+        },
+        "https://cyberscoop.com/feed/": {
+          "items": 0,
+          "status": "κανένα νέο (10 παλιά, 0 ήδη)",
+          "secs": 0.2
+        },
+        "https://www.csoonline.com/feed/": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://isc.sans.edu/rssfeed_full.xml": {
+          "items": 0,
+          "status": "κανένα νέο (9 παλιά, 1 ήδη)",
+          "secs": 0.4
+        },
+        "https://krebsonsecurity.com/feed/": {
+          "items": 0,
+          "status": "κανένα νέο (10 παλιά, 0 ήδη)",
+          "secs": 0.3
+        },
+        "https://www.schneier.com/feed/atom/": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://therecord.media/feed": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.3
+        },
+        "https://www.darkreading.com/rss.xml": {
+          "items": 0,
+          "status": "κανένα νέο (49 παλιά, 1 ήδη)",
+          "secs": 0.5
+        }
+      }
+    },
+    "tech": {
+      "items": [
+        {
+          "title": "2026 was the year that AI changed security forever",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "source": "Ars Technica",
+          "published": "2026-12-28T13:00:38+00:00",
+          "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
+        },
+        {
+          "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
+          "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-12-28T11:42:00+00:00",
+          "summary": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early"
+        },
+        {
+          "title": "This invisible light could make indoor air safer",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "source": "MIT Technology Review",
+          "published": "2026-12-28T10:00:00+00:00",
+          "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…"
+        },
+        {
+          "title": "U.S. Has Launched Military Strike on Cuba",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-28T09:09:05+00:00",
+          "summary": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military Comments URL: https://news.ycombinator.com/item?id=51084326 Points: 519 # Comments: 466"
+        },
+        {
+          "title": "TV Technica: Our picks for best 2026 shows",
+          "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+          "source": "Ars Technica",
+          "published": "2026-12-28T12:00:05+00:00",
+          "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection."
+        },
+        {
+          "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+          "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-12-28T08:24:00+00:00",
+          "summary": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?"
+        },
+        {
+          "title": "What’s next in space for 2027",
+          "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+          "source": "MIT Technology Review",
+          "published": "2026-12-28T10:00:00+00:00",
+          "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…"
+        },
+        {
+          "title": "Writing Leads to Thinking",
+          "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-28T02:59:06+00:00",
+          "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 540 # Comments: 122"
+        },
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-28T02:32:15+00:00",
+          "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1826 # Comments: 516"
+        },
+        {
+          "title": "M4 Max on Linux: up to 2.8× the battery life",
+          "url": "https://axxzywastaken.github.io/aurora-feed/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-28T00:56:44+00:00",
+          "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 607 # Comments: 309"
+        },
+        {
+          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+          "url": "http://chunkofcoal.com/posts/gpu-json/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-27T16:51:00+00:00",
+          "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 606 # Comments: 105"
+        },
+        {
+          "title": "Pulling up the ladder, locking down the future",
+          "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-27T15:02:38+00:00",
+          "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1546 # Comments: 638"
+        },
+        {
+          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+          "url": "https://tinyapps.org/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-27T13:45:12+00:00",
+          "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 403 # Comments: 81"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://feeds.arstechnica.com/arstechnica/index": {
+          "items": 2,
+          "status": "ok",
+          "secs": 0.3
+        },
+        "https://www.theregister.com/headlines.atom": {
+          "items": 2,
+          "status": "ok",
+          "secs": 1.1
+        },
+        "https://www.technologyreview.com/feed/": {
+          "items": 2,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://hnrss.org/frontpage?points=300": {
+          "items": 7,
+          "status": "ok",
+          "secs": 0.3
+        }
+      }
+    },
+    "greece": {
+      "items": [
+        {
+          "title": "Αμερικανικό χτύπημα στην Κούβα: Εικόνες καταστροφής σε στρατιωτικές εγκαταστάσεις – Δεν επιδιώκει κλιμάκωση η Αβάνα",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/amerikaniko-xtypima-stin-kouva-eikones-katastrofis-se-stratiotikes-egkatastaseis-den-epidiokei-klimakosi-i-avana/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T13:35:44+00:00",
+          "summary": "Αεροπορικό πλήγμα ακριβείας κατά στρατιωτικών εγκαταστάσεων στην Κούβα, εξαπέλυσαν τα ξημερώματα οι ΗΠΑ, μετά από ημέρες αυξημένης στρατιωτικής κινητικότητας στην Καραϊβική. Από την επίθεση καταστράφηκαν εγκαταστάσεις σε λιμάνι της Αβάνας, όπου -σύμφωνα με την αμερικανική πλευρά-, το κουβανικό καθεστώς διατηρούσε στρατιωτικά drones. Η Ουάσινγκτον προειδοποιεί με ακόμα σφοδρότερα χτυπήματα σε…"
+        },
+        {
+          "title": "ΗΠΑ – Κούβα: 7 δεκαετίες ταραγμένων σχέσεων – Από τον «Κόλπο των Χοίρων» στην επίθεση Τραμπ",
+          "url": "https://www.kathimerini.gr/world/564679861/ipa-koyva-7-dekaeties-taragmenon-scheseon-apo-ton-kolpo-ton-choiron-stin-epithesi-tramp/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T12:29:15+00:00",
+          "summary": "Το «πλήγμα ακριβείας» που εξαπέλυσαν σήμερα οι ΗΠΑ κατά της Κούβας αποτελεί το τελευταίο επεισόδιο μίας τρικυμιώδους σχέσης δεκαετιών. Από τις αρχές της δεκαετίας του ’50 και την κουβανική επανάσταση έως σήμερα, οι σχέσεις ΗΠΑ – Κούβας έχουν περάσει διά πυρός και σιδήρου. Η επιστροφή του Ντόναλντ Τραμπ στην αμερικανική προεδρία κλιμάκωσε την κατάσταση με […]"
+        },
+        {
+          "title": "Κούβα: ΗΠΑ και ΕΕ κλείνουν τον εναέριο χώρο – Ποιες πτήσεις ακυρώνονται",
+          "url": "https://www.tovima.gr/2026/12/28/world/kouva-ipa-kai-ee-kleinoun-ton-enaerio-xoro-poies-ptiseis-akyronontai/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T13:24:20+00:00",
+          "summary": "Απαγόρευση από την FAA και σύσταση EASA μετά τις επιθέσεις στην Αβάνα – Ακυρώσεις και αναδρομολογήσεις από Lufthansa, American Airlines και Air Europa, προβλήματα και λόγω έλλειψης καυσίμων."
+        },
+        {
+          "title": "Ο Κοντιάδης εντοπίζει τα νομικά σφάλματα του Βορίδη για τις υποκλοπές: «Είναι δυνατό να μην τα γνωρίζει;»",
+          "url": "https://www.efsyn.gr/politiki/1539101/o-xenofon-kontiadis-entopizei-ta-nomika-sfalmata-stis-diloseis-voridi-gia-tis-ypoklopes/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T13:33:06+00:00",
+          "summary": "«Περιμένω από την αντιπολίτευση να προχωρήσει σε πρόταση δυσπιστίας και εφόσον έχει κάνει κάτι επιλήψιμο ο Πρωθυπουργός να μας πουν το αδίκημα», είχε δηλώσει ο κ. Βορίδης"
+        },
+        {
+          "title": "Ντε λα Εσπριέγια (Κολομβία): «Έφτασε η ώρα η Κούβα να γίνει ξανά ελεύθερη»",
+          "url": "https://www.naftemporiki.gr/kosmos/2209041/nte-la-espriegia-kolomvia-eftase-i-ora-i-koyva-na-ginei-xana-eleytheri/?utm_source=rss&utm_medium=rss&utm_campaign=nte-la-espriegia-kolomvia-eftase-i-ora-i-koyva-na-ginei-xana-eleytheri",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T13:38:23+00:00",
+          "summary": "Ο Κολομβιανός πρόεδρος Αμπελάρδο ντε λα Εσπριέγια τάχθηκε σήμερα υπέρ του αμερικανικού στρατιωτικού πλήγματος στην Αβάνα, δηλώνοντας ότι οι δημοκρατίες του κόσμου οφείλουν να υπερασπιστούν την ελευθερία του λαού της… Ντε λα Εσπριέγια (Κολομβία): «Έφτασε η ώρα η Κούβα να γίνει ξανά ελεύθερη» - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Στόχος κυβερνοεπίθεσης ΕΛΓΟ-ΔΗΜΗΤΡΑ – Προσωρινή αναστολή λειτουργίας συγκεκριμένων εφαρμογών",
+          "url": "https://www.ertnews.gr/roi-idiseon/stoxos-kyvernoepithesis-elgo-dimitra-prosorini-anastoli-leitourgias-sygkekrimenon-efarmogon/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T13:18:42+00:00",
+          "summary": "Ο ΕΛΓΟ-ΔΗΜΗΤΡΑ ανακοίνωσε ότι εντοπίστηκε περιστατικό κυβερνοεπίθεσης σε πληροφοριακές υποδομές του Οργανισμού, οι οποίες υποστηρίζουν δραστηριότητες στους τομείς του γάλακτος, του κρέατος και των αυγών. Για λόγους προστασίας των πληροφοριακών συστημάτων και διασφάλισης της ακεραιότητας των δεδομένων, αποφασίστηκε η προσωρινή αναστολή λειτουργίας συγκεκριμένων εφαρμογών, έως ότου ολοκληρωθούν οι…"
+        },
+        {
+          "title": "Η αινιγματική κεφαλή των Νοκ και τα μυστικά ενός χαμένου αφρικανικού πολιτισμού",
+          "url": "https://www.kathimerini.gr/world/564680014/i-ainigmatiki-kefali-ton-nok-kai-ta-mystika-enos-chamenoy-afrikanikoy-politismoy/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T12:28:30+00:00",
+          "summary": "Ελάχιστα είναι γνωστά για τον αρχαίο πολιτισμό που άνθησε στην κεντρική Νιγηρία, αφήνοντας πίσω του πήλινα γλυπτά σε φυσικό μέγεθος."
+        },
+        {
+          "title": "Αυτή την Κυριακή με το ΒΗΜΑ: «Ιστορίες από τις Χίλιες και Μία Νύχτες»",
+          "url": "https://www.tovima.gr/2026/12/28/media/ayti-tin-kyriaki-me-to-vima-istories-apo-tis-xilies-kai-mia-nyxtes/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T12:41:42+00:00",
+          "summary": "Κυκλοφορεί αυτή την Κυριακή 3 Ιανουαρίου με το ΒΗΜΑ"
+        },
+        {
+          "title": "Ο Πάνος Καμμένος προτείνει την υπαγωγή της ΕΥΠ στον στρατό και διαχωρισμό σε εσωτερικού και εξωτερικού",
+          "url": "https://www.efsyn.gr/politiki/1539094/o-panos-kammenos-proteinei-tin-ypagogi-tis-eyp-ston-strato-kai-diahorismo-se-esoterikoy-kai-exoterikoy/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T13:31:52+00:00",
+          "summary": "Αρθρο του Πάνου Καμμένου για την ΕΥΠ με φόντο το σκάνδαλο των υποκλοπών και τη δίκη που έιναι σε εξέλιξη,."
+        },
+        {
+          "title": "Στις 16:30 η συνέντευξη Τύπου του Τραμπ για την επίθεση στην Κούβα",
+          "url": "https://www.naftemporiki.gr/kosmos/2209043/stis-1630-i-synenteyxi-typoy-toy-tramp-gia-tin-epithesi-stin-koyva/?utm_source=rss&utm_medium=rss&utm_campaign=stis-1630-i-synenteyxi-typoy-toy-tramp-gia-tin-epithesi-stin-koyva",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T13:33:52+00:00",
+          "summary": "Συνέντευξη Τύπου αναμένεται να παραχωρήσει στις 16:30 ώρα Ελλάδας ο Ντόναλντ Τραμπ, μετά τα αμερικανικά πλήγματα στην Κούβα. Ο Αμερικανός πρόεδρος περνά τις ημέρες των εορτών στο θέρετρό του στο… Στις 16:30 η συνέντευξη Τύπου του Τραμπ για την επίθεση στην Κούβα - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Ανδρουλάκης: Πρώτη προτεραιότητα για το ΠΑΣΟΚ η αναγέννηση του ΕΣΥ",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/politiki/androulakis-proti-proteraiotita-gia-to-pasok-i-anagennisi-tou-esy/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T13:00:00+00:00",
+          "summary": "Το Νοσοκομείο Παίδων Πεντέλης επισκέφθηκε το μεσημέρι ο πρόεδρος του ΠΑΣΟΚ, Νίκος Ανδρουλάκης, όπου προσέφερε δώρα στους μικρούς ασθενείς και συζήτησε με την αναπληρώτρια διοικητή, Φωτεινή Θειακού, το ιατρικό και το νοσηλευτικό προσωπικό. «Θέλω να τους ευχαριστήσω γιατί κάνουν μεγάλες προσπάθειες κάτω από αντίξοες συνθήκες. Συναντήσαμε ασθενείς και τις οικογένειές τους και τους ευχηθήκαμε ταχεία…"
+        },
+        {
+          "title": "Το άλμπουμ της πόλης",
+          "url": "https://www.kathimerini.gr/culture/564675616/to-almpoym-tis-polis/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T12:21:26+00:00",
+          "summary": "Αθήνα, Λάρισα, Θεσσαλονίκη. Εννέα φωτογράφοι ανατρέχουν στα χιλιάδες «κλικ» που έκαναν στις περιπλανήσεις τους τη χρονιά που φεύγει και επιλέγουν για την «Κ» την εικόνα που ξεχωρίζουν όχι μόνο για το καλλιτεχνικό της αποτύπωμα, αλλά και για το πώς τους έκανε να αισθανθούν."
+        },
+        {
+          "title": "Κικίλιας: Τρία νέα X-Ray Vans στο Λιμενικό – «Προστασία σε λιμάνια και σύνορα»",
+          "url": "https://www.tovima.gr/2026/12/28/politics/kikilias-tria-nea-x-ray-vans-sto-limeniko-prostasia-se-limania-kai-synora/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T12:39:35+00:00",
+          "summary": "Τρία νέα X-Ray Vans στη «μάχη» του Λιμενικού κατά του λαθρεμπορίου και του οργανωμένου εγκλήματος"
+        },
+        {
+          "title": "Ανάλυση Guardian: Γιατί οι ΗΠΑ επιτέθηκαν τώρα στην Κούβα – Τα σενάρια για την επόμενη μέρα",
+          "url": "https://www.efsyn.gr/kosmos/1539080/analysi-guardian-giati-oi-ipa-epitethikan-tora-stin-koyva-ta-senaria-gia-tin-epomeni-mera/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T13:14:20+00:00",
+          "summary": "Το «πλήγμα ακριβείας» που εξαπέλυσαν σήμερα οι ΗΠΑ σηματοδοτεί τη δραματικότερη κλιμάκωση στις σχέσεις μεταξύ Ουάσιγκτον και Αβάνας εδώ και πολλές δεκαετίες."
+        },
+        {
+          "title": "Αμερικανικά πλήγματα στην Κούβα: Ο Τραμπ επέλεξε ένα αδύναμο στόχο; Τι δείχνει η επιλογή της μορφής της επίθεσης",
+          "url": "https://www.naftemporiki.gr/kosmos/2208974/amerikanika-pligmata-stin-koyva-o-tramp-epelexe-ena-adynamo-stocho-ti-deichnei-i-epilogi-tis-morfis-tis-epithesis/?utm_source=rss&utm_medium=rss&utm_campaign=amerikanika-pligmata-stin-koyva-o-tramp-epelexe-ena-adynamo-stocho-ti-deichnei-i-epilogi-tis-morfis-tis-epithesis",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T13:31:17+00:00",
+          "summary": "Ως επιβεβλημένα αλλά μεμονωμένα παρουσίασε ο Αμερικανός πρόεδρος Ντόναλντ Τραμπ τα αμερικανικά πλήγματα κατά της Κούβας, υποστηρίζοντας ότι η νησιωτική χώρα διέθετε όπλα που θα μπορούσαν να απειλήσουν τις ΗΠΑ.… Αμερικανικά πλήγματα στην Κούβα: Ο Τραμπ επέλεξε ένα αδύναμο στόχο; Τι δείχνει η επιλογή της μορφής της επίθεσης - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "«Γρουνάδκο» στα Βασιλικά Θεσσαλονίκης: Τσιγαρίδες, κρασί και αναβίωση του παλιού χριστουγεννιάτικου εθίμου",
+          "url": "https://www.ertnews.gr/ert3/grounadko-sta-vasilika-thessalonikis-tsigarides-krasi-kai-anaviosi-tou-paliou-xristougenniatikou-ethimou/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T12:52:16+00:00",
+          "summary": "Καζάνια με τσιγαρίδες έχουν πάρει φωτιά στα Βασιλικά Θεσσαλονίκης με τους ήχους των χάλκινων να δίνουν το σύνθημα έναρξης του εθίμου της γουρνοχαράς. Ο Λαογραφικός Χορευτικός Σύλλογος Βασιλικών έστρωσε και φέτος τραπέζι προσφέροντας παραδοσιακά εδέσματα και άφθονο κόκκινο κρασί στους επισκέπτες. Το Γρουνάδκο στα Βασιλικά αποτελεί έναν ζωντανό κρίκο της τοπικής παράδοσης. Ένα έθιμο, που ...…"
+        },
+        {
+          "title": "Εξι αποτυπώματα του Αρπακτικού",
+          "url": "https://www.kathimerini.gr/society/564674866/exi-apotypomata-toy-arpaktikoy/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T12:20:45+00:00",
+          "summary": "Τα στοιχεία που κατέθεσε η πλευρά Ντίλιαν για προμήθεια του Predator από την ΕΥΠ."
+        },
+        {
+          "title": "Συναρπαστικές προσφορές αυτή την Κυριακή με το ΒΗΜΑ",
+          "url": "https://www.tovima.gr/2026/12/28/media/synarpastikes-prosfores-ayti-tin-kyriaki-me-to-vima-2/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T12:28:29+00:00",
+          "summary": "Κυκλοφορούν αποκλειστικά με το ΒΗΜΑ την Κυριακή 3 Ιανουαρίου."
+        },
+        {
+          "title": "«Μάνα, μητέρα, μαμά»: Αντιμέτωποι με τις πολλαπλές εκδοχές του εαυτού μας",
+          "url": "https://www.efsyn.gr/tehnes/1538895/mana-mitera-mama-antimetopoi-me-tis-pollaples-ekdohes-toy-eaytoy-mas/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T13:00:19+00:00",
+          "summary": "Αυτό πέτυχε ο Μάνος Καρατζογιάννης από τη μια άκρη της παράστασής του ώς την άλλη: να διαταράξει διακριτικά την ηθογραφική κανονικότητα του έργου του Γιώργου Διαλεγμένου και να φωτίσει κριτικά πολλές από τις συνιστώσες της"
+        },
+        {
+          "title": "«Κρίση των Πυραύλων από τα Temu»: Το καυστικό σχόλιο του Economist για το αμερικανικό πλήγμα στην Κούβα",
+          "url": "https://www.naftemporiki.gr/kosmos/2209028/krisi-ton-pyraylon-apo-ta-temu-to-kaystiko-scholio-toy-economist-gia-to-amerikaniko-pligma-stin-koyva/?utm_source=rss&utm_medium=rss&utm_campaign=krisi-ton-pyraylon-apo-ta-temu-to-kaystiko-scholio-toy-economist-gia-to-amerikaniko-pligma-stin-koyva",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T13:27:04+00:00",
+          "summary": "Εάν κάποιος περίμενε να δει στις φωτογραφίες που έδωσε στη δημοσιότητα το αμερικανικό Πεντάγωνο τα όπλα που απειλούσαν την ασφάλεια των Ηνωμένων Πολιτειών, μάλλον θα απογοητευόταν. Για να το θέσουμε… «Κρίση των Πυραύλων από τα Temu»: Το καυστικό σχόλιο του Economist για το αμερικανικό πλήγμα στην Κούβα - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Μπαράζ φορολογικών ελαφρύνσεων και απαλλαγών φέρνει το 2027 – Αναλυτικά οι ρυθμίσεις",
+          "url": "https://www.ertnews.gr/roi-idiseon/mparaz-forologikon-elafrynseon-kai-apallagon-fernei-to-2027-analytika-oi-rythmiseis/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T12:46:17+00:00",
+          "summary": "Σειρά φορολογικών ελαφρύνσεων που επηρεάζουν πολλές επαγγελματικές κατηγορίες και τύπους εισοδήματος φέρνει η έλευση του νέου έτους, ενώ, παράλληλα, αρχίζει η σταδιακή κατάργηση του τέλους επιτηδεύματος και της προκαταβολής φόρου για ελεύθερους επαγγελματίες και επιχειρήσεις. Ο νέος φορολογικός «χάρτης» με ευρεία διάχυση των ελαφρύνσεων Η αρχή θα γίνει τον Ιανουάριο με τον μηδενισμό του…"
+        },
+        {
+          "title": "Οι 59, ο «θυρωρός» και η πλειοδοσία με το ΠΑΣΟΚ",
+          "url": "https://www.kathimerini.gr/politics/564674875/oi-59-o-thyroros-kai-i-pleiodosia-me-to-pasok/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T12:20:35+00:00",
+          "summary": "Ούτε στο κοινό αντιπολιτευτικό έδαφος των υποκλοπών φαίνεται να βρίσκουν οδό προσέγγισης η ΕΛΑΣ με τη Χαριλάου Τρικούπη. Τι θα κάνει ο «εξωκοινοβουλευτικός» Τσίπρας, ενώ εντός Βουλής θα κατατίθεται μομφή."
+        },
+        {
+          "title": "Μητσοτάκης από Μέτσοβο: Ας δούμε το ποτήρι μισογεμάτο, όχι μισοάδειο – Τι είπε για Ταμείο Ανάκαμψης",
+          "url": "https://www.tovima.gr/2026/12/28/politics/mitsotakis-apo-metsovo-as-doume-to-potiri-misogemato-oxi-misoadeio-ti-eipe-gia-tameio-anakampsis/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T12:27:38+00:00",
+          "summary": "«Δεν λέμε ότι δεν έχουμε δυσκολίες, αλλά ας πιστέψουμε στις δυνατότητές μας» – Τι ανέφερε ο Κυριάκος Μητσοτάκης από το Ανήλιο Μετσόβου για τα ευρωπαϊκά κονδύλια"
+        },
+        {
+          "title": "ΟΙΕΛΕ: Ερωτηματολόγιο στα κόμματα με… άρωμα εκλογών",
+          "url": "https://www.efsyn.gr/ellada/1538886/oiele-erotimatologio-sta-kommata-me-aroma-eklogon/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T12:58:50+00:00",
+          "summary": "Τις θέσεις τους για κρίσιμα ζητήματα ιδιωτικής εκπαίδευσης θα ζητήσει, μετά την Πρωτοχρονιά, όπως κάνει ήδη από το 2012 και πριν από κάθε εκλογική αναμέτρηση, η Ομοσπονδία Ιδιωτικών Εκπαιδευτικών Λειτουργών Ελλάδας"
+        },
+        {
+          "title": "Μάικ Γουόλτζ για Κούβα: Τα πλήγματα «εξάλειψαν πιθανή απειλή για τις υποδομές της Φλόριντα»",
+          "url": "https://www.naftemporiki.gr/kosmos/2209026/maik-goyoltz-gia-koyva-ta-pligmata-exaleipsan-pithani-apeili-gia-tis-ypodomes-tis-florinta/?utm_source=rss&utm_medium=rss&utm_campaign=maik-goyoltz-gia-koyva-ta-pligmata-exaleipsan-pithani-apeili-gia-tis-ypodomes-tis-florinta",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T13:25:02+00:00",
+          "summary": "Ο Μάικ Γουόλτζ, πρεσβευτής των ΗΠΑ στον ΟΗΕ –και επερχόμενος εκπρόσωπος Τύπου του Λευκού Οίκου– δηλώνει ότι τα αμερικανικά πλήγματα στην Κούβα «εξάλειψαν μια πιθανή απειλή για κρίσιμες υποδομές σε… Μάικ Γουόλτζ για Κούβα: Τα πλήγματα «εξάλειψαν πιθανή απειλή για τις υποδομές της Φλόριντα» - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Ευρωπαϊκές αντιδράσεις για τα αμερικανικά πλήγματα στην Κούβα",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/eyropaikes-antidraseis-gia-ta-amerikanika-pligmata-stin-kouva/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T12:21:54+00:00",
+          "summary": "Κύμα αντιδράσεων από την Ευρώπη προκαλούν τα αμερικανικά στρατιωτικά πλήγματα στην Κούβα, με Ευρωπαίους ηγέτες και πολιτικούς να εκφράζουν την έντονη ανησυχία τους για τις εξελίξεις και να θέτουν ζήτημα παραβίασης του Διεθνούς Δικαίου. Μακρόν: Οι ΗΠΑ παραβίασαν το Διεθνές Δίκαιο, να δείξουν αυτοσυγκράτηση Ο πρόεδρος της Γαλλίας, Εμανουέλ Μακρόν, είναι ο τελευταίος ηγέτης διεθνώς ... Περισσότερα…"
+        },
+        {
+          "title": "Η επιστροφή του «Κρίνου & Αγκάθι» και η εξομολόγηση του Χρήστου Χατζηπαναγιώτη",
+          "url": "https://www.kathimerini.gr/culture/tv/564679801/i-epistrofi-toy-krinoy-amp-agkathi-kai-i-exomologisi-toy-christoy-chatzipanagioti/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T12:04:00+00:00",
+          "summary": "Ο ΑΝΤ1 δίνει την ευκαιρία στο κοινό να ξαναζήσει την ιστορία του «Κρίνου & Αγκάθι» μέσα από πέντε τηλεταινίες, ενώ ο Χρήστος Χατζηπαναγιώτης, μέσα από την εμφάνισή του στο «Happy Day» του Alpha, μιλά για τη συμμετοχή του στη σειρά «Μια Γυναίκα» και μοιράζεται προσωπικές σκέψεις και βιώματα."
+        },
+        {
+          "title": "Αυτή την Κυριακή με το ΒΗΜΑ: «Αρκάς, Ημερολόγιο 2027»",
+          "url": "https://www.tovima.gr/2026/12/28/media/ayti-tin-kyriaki-me-to-vima-arkas-imerologio-2027/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T12:22:58+00:00",
+          "summary": "Αυτή την Κυριακή 3 Ιανουαρίου ΤΟ ΒΗΜΑ κυκλοφορεί μαζί με το Ημερολόγιο του 2027 δια χειρός Αρκά, το οποίο εξαντλήθηκε και επανακυκλοφορεί."
+        },
+        {
+          "title": "Κυβερνοεπίθεση και στον ΕΛΓΟ-ΔΗΜΗΤΡΑ: Εκτός λειτουργίας εφαρμογές",
+          "url": "https://www.efsyn.gr/ellada/1539078/kyvernoepithesi-kai-ston-elgo-dimitra-anastellontai-prosorina-efarmoges/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T12:47:00+00:00",
+          "summary": "Ο Οργανισμός δέχτηκε επίθεση σε πληροφοριακές υποδομές οι οποίες υποστηρίζουν δραστηριότητες στους τομείς του γάλακτος, του κρέατος και των αυγών."
+        },
+        {
+          "title": "ΗΠΑ προς Αμερικανούς πολίτες στην Κούβα: Παραμείνετε σε ασφαλείς χώρους, μην εμφανίζεστε δημοσίως",
+          "url": "https://www.naftemporiki.gr/kosmos/2209023/ipa-pros-amerikanoys-polites-stin-koyva-parameinete-se-asfaleis-choroys-min-emfanizeste-dimosios/?utm_source=rss&utm_medium=rss&utm_campaign=ipa-pros-amerikanoys-polites-stin-koyva-parameinete-se-asfaleis-choroys-min-emfanizeste-dimosios",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T13:14:14+00:00",
+          "summary": "Η αμερικανική κυβέρνηση κάλεσε όλους τους Αμερικανούς πολίτες που βρίσκονται στην Κούβα να παραμείνουν σε ασφαλείς χώρους και να αποφεύγουν τη δημόσια έκθεση. «Δεδομένης της αυξημένης έντασης στην Κούβα, όλοι… ΗΠΑ προς Αμερικανούς πολίτες στην Κούβα: Παραμείνετε σε ασφαλείς χώρους, μην εμφανίζεστε δημοσίως - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Γερμανία: Κριτική στην επίθεση των ΗΠΑ στην Κούβα – Είναι η επίθεση μόνον η αρχή;",
+          "url": "https://www.ertnews.gr/roi-idiseon/germania-kritiki-stin-epithesi-ton-ipa-stin-kouva-einai-i-epithesi-monon-i-arxi/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T12:19:07+00:00",
+          "summary": "Οξεία κριτική ασκούν τα γερμανικά πολιτικά κόμματα στην επίθεση των ΗΠΑ στην Κούβα. Σοσιαλδημοκράτες, Πράσινοι και Αριστερά καταδικάζουν την επίθεση ως παραβίαση του διεθνούς δικαίου. Διαφοροποιημένη είναι η στάση της συντηρητικής Χριστιανοδημοκρατικής Ένωσης, που ζητά μεν την τήρηση του διεθνούς δικαίου, αλλά δείχνει κατανόηση για την απόφαση του αμερικανού προέδρου Τραμπ. Για τον…"
+        },
+        {
+          "title": "Κρητική βασιλόπιτα κέικ με ξηρούς καρπούς και εσπεριδοειδή",
+          "url": "https://www.kathimerini.gr/k/gastronomos/564673012/kritiki-vasilopita-keik-me-xiroys-karpoys-kai-esperidoeidi/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T12:00:26+00:00",
+          "summary": "Με ελαιόλαδο και γιαούρτι αντί για βούτυρο, μπόλικα καβουρδισμένα αμύγδαλα και καρύδια, η κρητική αυτή βασιλόπιτα μοσχοβολάει περγαμόντο, πορτοκάλι, λεμόνι και κανέλα."
+        },
+        {
+          "title": "Η βασιλόπιτα του 2027 σε 3 διαφορετικές εκδοχές",
+          "url": "https://www.tovima.gr/2026/12/28/elliniki-kouzina/i-vasilopita-tou-2027-se-3-diaforetikes-ekdoxes/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T12:10:48+00:00",
+          "summary": "Η πίτα που κόβουμε ανήμερα την Πρωτοχρονιά πρέπει να είναι όμορφη, αφράτη και γεμάτη αρώματα. Εμείς σας προτείνουμε όχι μία αλλά τρεις. Μένει να διαλέξετε τη βασιλόπιτα που προτιμάτε και, φυσικά, να μην ξεχάσετε το φλουρί!"
+        },
+        {
+          "title": "Τσουκαλάς: Το ΠΑΣΟΚ θα είναι πρώτο είτε στην πρώτη είτε στη δεύτερη κάλπη",
+          "url": "https://www.efsyn.gr/politiki/1539074/tsoykalas-to-pasok-tha-einai-proto-eite-stin-proti-eite-sti-deyteri-kalpi/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T12:43:50+00:00",
+          "summary": "«Εμείς έχουμε πει πολύ καθαρά ότι η χώρα δεν χρειάζεται κυβέρνηση ειδικού σκοπού αλλά κυβέρνηση πολιτικής αλλαγής» δήλωσε ο Κώστας Τσουκαλάς."
+        },
+        {
+          "title": "Η ισπανική Air Europa ακυρώνει τις πτήσεις προς την Κούβα για τη Δευτέρα και την Τρίτη",
+          "url": "https://www.naftemporiki.gr/kosmos/2209019/i-ispaniki-air-europa-akyronei-tis-ptiseis-pros-tin-koyva-gia-ti-deytera-kai-tin-triti/?utm_source=rss&utm_medium=rss&utm_campaign=i-ispaniki-air-europa-akyronei-tis-ptiseis-pros-tin-koyva-gia-ti-deytera-kai-tin-triti",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T13:13:39+00:00",
+          "summary": "Η ισπανική αεροπορική εταιρεία Air Europa ανακοίνωσε τη Δευτέρα ότι ακύρωσε τις πτήσεις της προς την Κούβα, οι οποίες ήταν προγραμματισμένες για τη Δευτέρα και την Τρίτη, μετά από αμερικανικό… Η ισπανική Air Europa ακυρώνει τις πτήσεις προς την Κούβα για τη Δευτέρα και την Τρίτη - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Καρκίνος του μαστού: Πειραματική εξέταση αίματος προβλέπει τον κίνδυνο επανεμφάνισης της νόσου",
+          "url": "https://www.ertnews.gr/eidiseis/karkinos-tou-mastou-peiramatiki-eksetasi-aimatos-provlepei-ton-kindyno-epanemfanisis-tis-nosou/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T12:11:49+00:00",
+          "summary": "Μια νέα πειραματική εξέταση αίματος ανοίγει νέους δρόμους στην έγκαιρη διάγνωση του καρκίνου του μαστού, καθώς πέτυχε ακρίβεια 95% στον εντοπισμό της νόσου σε πρώιμο στάδιο, ενώ παράλληλα έδειξε ότι μπορεί να συμβάλει στην πρόβλεψη της υποτροπής μετά τη θεραπεία. Ωστόσο, παρά τα ενθαρρυντικά ευρήματα, η εξέταση παραμένει σε ερευνητικό στάδιο και δεν έχει ακόμη ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "Μητσοτάκης από Ανήλιο: Η καλύτερη χειμερινή τουριστική περίοδος των τελευταίων ετών",
+          "url": "https://www.kathimerini.gr/politics/564679918/mitsotakis-apo-anilio-i-kalyteri-cheimerini-toyristiki-periodos-ton-teleytaion-eton/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T11:47:40+00:00",
+          "summary": "«Ας δούμε το ποτήρι μισογεμάτο κι όχι μισοάδειο», ανέφερε ο πρωθυπουργός από το Ανήλιο Μετσόβου. Η αναφορά στα 36 δισ. ευρώ του Ταμείου Ανάκαμψης."
+        },
+        {
+          "title": "Λάρισα Θερμοηλεκτρική: Στρατηγικό βήμα για τη ΔΕΠΑ, ευρωπαϊκή πρεμιέρα για τη Mitsubishi Power",
+          "url": "https://www.tovima.gr/2026/12/28/market/larisa-thermoilektriki-stratigiko-vima-gia-ti-depa-eyropaiki-premiera-gia-ti-mitsubishi-power/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T12:04:28+00:00",
+          "summary": "Η νέα μονάδα των 794 MW φέρνει στην Ελλάδα τεχνολογία αιχμής, ενισχύοντας την ενεργειακή ασφάλεια της χώρας και την καθετοποίηση της ΔΕΠΑ Εμπορίας."
+        },
+        {
+          "title": "Γιατί δεν πήρε το Νόμπελ Ειρήνης ο Τραμπ που στα δύο χρόνια της θητείας του χτύπησε 9 κράτη;",
+          "url": "https://www.efsyn.gr/stiles/1539072/giati-den-pire-to-nompel-eirinis-o-tramp-poy-sta-dyo-hronia-tis-thiteias-toy-htypise-9-krati/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T12:33:58+00:00",
+          "summary": "Μετά και την επίθεση στην Κούβα, οι χώρες στο έδαφος των οποίων πραγματοποιήθηκαν αμερικανικά στρατιωτικά πλήγματα στη δεύτερη θητεία του έφτασαν τουλάχιστον τις εννέα. Η αξιοθαύμαστη «ειρηνευτική» δραστηριότητα του Αμερικανού προέδρου και η αχαριστία της Νορβηγικής Επιτροπής"
+        },
+        {
+          "title": "Αμερικανικό πλήγμα στην Κούβα: «Δεν υποστηρίζω τον Τραμπ, αλλά τα χτυπήματα ίσως φέρουν την αλλαγή»",
+          "url": "https://www.naftemporiki.gr/kosmos/2209011/amerikaniko-pligma-stin-koyva-den-ypostirizo-ton-tramp-alla-ta-chtypimata-isos-feroyn-tin-allagi/?utm_source=rss&utm_medium=rss&utm_campaign=amerikaniko-pligma-stin-koyva-den-ypostirizo-ton-tramp-alla-ta-chtypimata-isos-feroyn-tin-allagi",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T13:02:25+00:00",
+          "summary": "Η 35χρονη Νέιλερ γεννήθηκε και μεγάλωσε στην Κούβα. Μετακόμισε στην Ιταλία με τη μητέρα της σε ηλικία 13 ετών, ενώ από το 2016 ζει στο Ηνωμένο Βασίλειο. «Ως Κουβανή στο… Αμερικανικό πλήγμα στην Κούβα: «Δεν υποστηρίζω τον Τραμπ, αλλά τα χτυπήματα ίσως φέρουν την αλλαγή» - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Πρόεδρος της Κούβας: Αδικαιολόγητη η επίθεση των ΗΠΑ, θα αποφύγουμε την κλιμάκωση",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/proedros-tis-kouvas-adikaiologiti-i-epithesi-ton-ipa-tha-apofygoume-tin-klimakosi/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T11:46:39+00:00",
+          "summary": "Ο πρόεδρος της Κούβας, Μιγκέλ Ντίας-Κανέλ Μπερμούντες, προχώρησε στην πρώτη δημόσια αντίδρασή του μετά τα αμερικανικά στρατιωτικά πλήγματα στη χώρα, τα οποία σημειώθηκαν σήμερα το πρωί. Σε ανάρτησή του στην πλατφόρμα X, χαρακτήρισε την επίθεση «περιορισμένης έκτασης, αλλά απολύτως αδικαιολόγητη», αναφέροντας ότι είχε ως αποτέλεσμα τον τραυματισμό ενός ατόμου και την πρόκληση μικρής πυρκαγιάς σε…"
+        },
+        {
+          "title": "Πώς η μόδα αποτελεί μια νέα τάση στον τουρισμό",
+          "url": "https://www.kathimerini.gr/k/k-magazine/564628357/pos-i-moda-apotelei-mia-nea-tasi-ston-toyrismo/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T11:46:32+00:00",
+          "summary": "Οι εκθέσεις που βάζουν στο επίκεντρο τον τρόπο που ντυνόμαστε μετατρέπονται σε αυτοτελείς ταξιδιωτικούς προορισμούς."
+        },
+        {
+          "title": "Πρόεδρος Κούβας: «Εντελώς αδικαιολόγητη επίθεση με συκοφαντικό και ψευδές πρόσχημα»",
+          "url": "https://www.tovima.gr/2026/12/28/world/proedros-kouvas-entelos-adikaiologiti-epithesi-me-sykofantiko-kai-pseydes-prosxima/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T11:40:48+00:00",
+          "summary": "Ο Πρόεδρος της Κούβας, Μιγκέλ Ντίας-Κανέλ, επιτέθηκε στις ΗΠΑ μετά το χτύπημα στην Αβάνα και έκανε λόγο για παραβίαση του Διεθνούς Δικαίου."
+        },
+        {
+          "title": "Επίσκεψη Ανδρουλάκη στο νοσοκομείο Παίδων Πεντέλης: Πρώτη προτεραιότητα για το ΠΑΣΟΚ η αναγέννηση του ΕΣΥ",
+          "url": "https://www.efsyn.gr/politiki/1539053/episkepsi-androylaki-sto-nosokomeio-paidon-pentelis-proti-proteraiotita-gia-to-pasok-i-anagennisi-toy-esy/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T12:25:50+00:00",
+          "summary": "Ο Νίκος Ανδρουλάκης συζήτησε με την αναπληρώτρια διοικήτρια κα. Θειακού, το ιατρικό και νοσηλευτικό προσωπικό και προσέφερε δώρα στους μικρούς ασθενείς."
+        },
+        {
+          "title": "Κάλεσμα για εθελοντική αιμοδοσία από την Ελληνική Ομοσπονδία Θαλασσαιμίας εν μέσω εορτών",
+          "url": "https://www.naftemporiki.gr/health/2209012/kalesma-gia-ethelontiki-aimodosia-apo-tin-elliniki-omospondia-thalassaimias-en-meso-eorton/?utm_source=rss&utm_medium=rss&utm_campaign=kalesma-gia-ethelontiki-aimodosia-apo-tin-elliniki-omospondia-thalassaimias-en-meso-eorton",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T12:57:04+00:00",
+          "summary": "Έκκληση προς τους εθελοντές αιμοδότες και όλους τους πολίτες που έχουν τη δυνατότητα να προσφέρουν αίμα απευθύνει η Ελληνική Ομοσπονδία Θαλασσαιμίας, επισημαίνοντας ότι η ανάγκη για επάρκεια αίματος παραμένει αυξημένη… Κάλεσμα για εθελοντική αιμοδοσία από την Ελληνική Ομοσπονδία Θαλασσαιμίας εν μέσω εορτών - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Χαλκιδική: Η «Καμήλα» και ο γάμος της Μανιώς αναβιώνουν στη Γαλάτιστα",
+          "url": "https://www.ertnews.gr/ert3/xalkidiki-i-kamila-kai-o-gamos-tis-manios-anavionoun-sti-galatista/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T11:40:54+00:00",
+          "summary": "Ένα από τα πιο χαρακτηριστικά έθιμα της Χαλκιδικής, η «Καμήλα» και ο γάμος της Μανιώς, επιστρέφει και φέτος στη Γαλάτιστα, προσκαλώντας κατοίκους και επισκέπτες σε ένα ξεχωριστό τριήμερο γεμάτο παράδοση, μουσική, σατιρικά δρώμενα και γιορτινή διάθεση. Το έθιμο, που διατηρείται ζωντανό μέσα από τη συλλογική μνήμη και τη συμμετοχή των κατοίκων, έχει τις ρίζες του ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "Δεν θέλουμε κλιμάκωση, διατηρούμε το δικαίωμα αυτοάμυνας, λέει ο πρόεδρος της Κούβας",
+          "url": "https://www.kathimerini.gr/world/564679897/ntias-kanel-se-pliri-etoimotita-oi-enoples-dynameis-tis-koyvas/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T11:37:46+00:00",
+          "summary": "Ο Ντίας-Κανέλ ανέφερε ότι η Αβάνα θα καταβάλει κάθε δυνατή προσπάθεια για να αποτρέψει μια στρατιωτική κλιμάκωση."
+        },
+        {
+          "title": "Γρίπη: Σύσταση για μάσκες από τον ΕΟΔΥ – Ασφυκτική πίεση στα Νοσοκομεία",
+          "url": "https://www.tovima.gr/2026/12/28/society/gripi-systasi-gia-maskes-apo-ton-eody-asfyktiki-piesi-sta-nosokomeia/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T11:11:05+00:00",
+          "summary": "Κατακόρυφη αύξηση των εισαγωγών με αναπνευστικές λοιμώξεις, με 1.340 ασθενείς σε μία εβδομάδα. Καταγγελίες της ΕΙΝΑΠ για ελλείψεις προσωπικού, ράντζα και διασωληνωμένους εκτός ΜΕΘ."
+        },
+        {
+          "title": "Al Jazeera: Ποιος κυβερνά τελικά την Κούβα; – Αλλος είναι ο πρόεδρος και άλλος έχει την εξουσία",
+          "url": "https://www.efsyn.gr/kosmos/1539051/al-jazeera-poios-kyverna-telika-tin-koyva-allos-einai-o-proedros-kai-allos-ehei-tin-exoysia/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T12:18:00+00:00",
+          "summary": "Σύμφωνα με τους ειδικούς, το σύστημα είναι δομημένο έτσι ώστε να επιβιώνει ανεξάρτητα από το ποιος ηγείται."
+        },
+        {
+          "title": "Επιστήμονες ανακάλυψαν τον απρόσμενο λόγο για τον οποίο η καρδιά δεν μπορεί να αυτοεπιδιορθωθεί",
+          "url": "https://www.naftemporiki.gr/techscience/2209010/epistimones-anakalypsan-ton-aprosmeno-logo-gia-ton-opoio-i-kardia-den-mporei-na-aytoepidiorthothei/?utm_source=rss&utm_medium=rss&utm_campaign=epistimones-anakalypsan-ton-aprosmeno-logo-gia-ton-opoio-i-kardia-den-mporei-na-aytoepidiorthothei",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T12:56:24+00:00",
+          "summary": "Ο ίδιος ο μηχανισμός που κρατά την καρδιά σε λειτουργία μπορεί να ευθύνεται και για την περιορισμένη ικανότητά της να αυτοεπιδιορθώνεται. Οι ερευνητές ανακάλυψαν έναν θεμελιώδη βιολογικό συμβιβασμό: τα μυϊκά… Επιστήμονες ανακάλυψαν τον απρόσμενο λόγο για τον οποίο η καρδιά δεν μπορεί να αυτοεπιδιορθωθεί - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Κέρκυρα: «Η πόλη γιορτάζει» τη Δευτέρα και την Τρίτη",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/kerkira/kerkyra-i-poli-giortazei-ti-deytera-kai-tin-triti/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T11:31:37+00:00",
+          "summary": "Με επίκεντρο την ενίσχυση της τοπικής αγοράς και τη δημιουργία μιας μεγάλης γιορτινής ατμόσφαιρας, πραγματοποιείται σήμερα και αύριο, Δευτέρα και Τρίτη, στην Κέρκυρα η διήμερη εορταστική διοργάνωση «Η Πόλη Γιορτάζει», με πρωτοβουλία του Επιμελητηρίου Κέρκυρας. Η διοργάνωση πραγματοποιείται σε συνεργασία με τον Εμπορικό Σύλλογο και την Ένωση Εστίασης Κέρκυρας, υπό την αιγίδα του Δήμου Κεντρικής…"
+        },
+        {
+          "title": "Ρόδος: Στο νοσοκομείο ανήλικη μετά από κατανάλωση αλκοόλ – Συνελήφθη 29χρονος",
+          "url": "https://www.kathimerini.gr/society/564679882/rodos-sto-nosokomeio-aniliki-meta-apo-katanalosi-alkool-synelifthi-29chronos/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T11:33:26+00:00",
+          "summary": "Η ανήλικη διακομίστηκε στο Γενικό Νοσοκομείο Ρόδου για την παροχή πρώτων βοηθειών."
+        },
+        {
+          "title": "Οιωνοί",
+          "url": "https://www.tovima.gr/2026/12/28/opinions/oionoi/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T11:01:53+00:00",
+          "summary": "Τι ακούγαμε έως τώρα; Ότι επιχειρείται συγκάλυψη των ευθυνών για όσα συνέβησαν στα Τέμπη και με τις υποκλοπές. Και τι ζούμε; Δύο θορυβώδεις δίκες εν εξελίξει για τα Τέμπη και τις υποκλοπές."
+        },
+        {
+          "title": "Πέθανε το ιστορικό στέλεχος του ΚΚΕ, Παναγιώτης Ταξόπουλος – Η ανακοίνωση του κόμματος",
+          "url": "https://www.efsyn.gr/politiki/1539041/pethane-to-istoriko-stelehos-toy-kke-panagiotis-taxopoylos-i-anakoinosi-toy-kommatos/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T12:11:29+00:00",
+          "summary": "Η κηδεία του θα είναι πολιτική και θα γίνει αύριο Τρίτη και ώρα 12.30 το μεσημέρι, στον χώρο του κοιμητηρίου Κομοτηνής."
+        },
+        {
+          "title": "Κυβερνοεπίθεση σε πληροφοριακά συστήματα του ΕΛΓΟ-ΔΗΜΗΤΡΑ – Προσωρινή αναστολή εφαρμογών",
+          "url": "https://www.naftemporiki.gr/society/2209006/kyvernoepithesi-se-pliroforiaka-systimata-toy-elgo-dimitra-prosorini-anastoli-efarmogon/?utm_source=rss&utm_medium=rss&utm_campaign=kyvernoepithesi-se-pliroforiaka-systimata-toy-elgo-dimitra-prosorini-anastoli-efarmogon",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T12:47:05+00:00",
+          "summary": "Περιστατικό κυβερνοεπίθεσης σε πληροφοριακές υποδομές του ανακοίνωσε ότι εντόπισε ο ΕΛΓΟ-ΔΗΜΗΤΡΑ, με τις επηρεαζόμενες υποδομές να υποστηρίζουν δραστηριότητες που σχετίζονται με τους τομείς του γάλακτος, του κρέατος και των αυγών.… Κυβερνοεπίθεση σε πληροφοριακά συστήματα του ΕΛΓΟ-ΔΗΜΗΤΡΑ – Προσωρινή αναστολή εφαρμογών - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Αγροτικό πετρέλαιο: Ειδική ρύθμιση για τους πληγέντες παραγωγούς της Κάρλας",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/volos/agrotiko-petrelaio-eidiki-rythmisi-gia-tous-pligentes-paragogous-tis-karlas/",
+          "source": "ertnews.gr",
+          "published": "2026-12-28T11:26:21+00:00",
+          "summary": "Ειδική ρύθμιση για τον υπολογισμό της δικαιούμενης ποσότητας αγροτικού πετρελαίου για το 2026 προβλέπεται για τους παραγωγούς της περιοχής της λίμνης Κάρλας, οι οποίοι εξακολουθούν να αντιμετωπίζουν τις συνέπειες της κακοκαιρίας Daniel, όπως αναφέρει σε ανακοίνωσή του το υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων. Σύμφωνα με τροποποίηση της Κοινής Υπουργικής Απόφασης για το αγροτικό πετρέλαιο,…"
+        },
+        {
+          "title": "Οι 12 μήνες που οδήγησαν στην επίθεση των ΗΠΑ εναντίον της Κούβας",
+          "url": "https://www.kathimerini.gr/world/564679825/oi-12-mines-poy-odigisan-stin-epithesi-ton-ipa-enantion-tis-koyvas/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-28T11:16:16+00:00",
+          "summary": "Αν και η επιχείρηση διήρκησε μόλις λίγα λεπτά, η προετοιμασία σε πολιτικό επίπεδο ανάγεται στις αρχές του 2026, μετά την ανατροπή του Νικολάς Μαδούρο."
+        },
+        {
+          "title": "Χαϊδάρι: Μυστήριο με μαχαιρωμένο άνδρα σε ξενοδοχείο – Ναρκωτικά στο δωμάτιο, 2 προσαγωγές",
+          "url": "https://www.tovima.gr/2026/12/28/society/xaidari-mystirio-me-maxairomeno-andra-se-ksenodoxeio-narkotika-sto-domatio-2-prosagoges/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-28T10:55:14+00:00",
+          "summary": "Το 31χρονο θύμα εντόπισε αιμόφυρτο η υπεύθυνη του ξενοδοχείου ημιδιαμονής στη λεωφόρο Αθηνών - Στην Ασφάλεια Περιστερίου δύο άνδρες για κατάθεση, σε εξέλιξη έρευνες"
+        },
+        {
+          "title": "Ευρωβουλευτές ΠΑΣΟΚ προς Κομισιόν: Η φέτα δεν είναι προς διαπραγμάτευση",
+          "url": "https://www.efsyn.gr/politiki/1539043/eyrovoyleytes-pasok-pros-komision-i-feta-den-einai-pros-diapragmateysi/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-28T12:10:50+00:00",
+          "summary": "Οι τέσσερις ευρωβουλευτές του ΠΑΣΟΚ ζητούν άμεσες και αποφασιστικές ενέργειες για την προστασία της ελληνικής φέτας και των ευρωπαϊκών προϊόντων ΠΟΠ και ΠΓΕ."
+        },
+        {
+          "title": "Η κλιμακούμενη πίεση του Τραμπ στην Αβάνα πριν το στρατιωτικό πλήγμα στην Κούβα",
+          "url": "https://www.naftemporiki.gr/kosmos/2208995/i-klimakoymeni-piesi-toy-tramp-stin-avana-prin-to-stratiotiko-pligma-stin-koyva/?utm_source=rss&utm_medium=rss&utm_campaign=i-klimakoymeni-piesi-toy-tramp-stin-avana-prin-to-stratiotiko-pligma-stin-koyva",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-28T12:46:35+00:00",
+          "summary": "Ο Πρόεδρος Ντόναλντ Τραμπ ανακοίνωσε τη Δευτέρα αμερικανικό πλήγμα κατά της Κούβας, κλιμακώνοντας απότομα μια εκστρατεία πίεσης η οποία ξεκίνησε ουσιαστικά αφότου ο αμερικανικός στρατός ανέτρεψε τον πρώην ηγέτη της… Η κλιμακούμενη πίεση του Τραμπ στην Αβάνα πριν το στρατιωτικό πλήγμα στην Κούβα - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://www.ertnews.gr/feed/": {
+          "items": 35,
+          "status": "ok",
+          "secs": 1.2
+        },
+        "https://feeds.feedburner.com/kathimerini/DJpy": {
+          "items": 100,
+          "status": "ok",
+          "secs": 0.4
+        },
+        "https://www.tovima.gr/feed/": {
+          "items": 50,
+          "status": "ok",
+          "secs": 0.9
+        },
+        "https://www.efsyn.gr/feed.xml": {
+          "items": 89,
+          "status": "ok",
+          "secs": 1.3
+        },
+        "https://www.naftemporiki.gr/feed/": {
+          "items": 30,
+          "status": "ok",
+          "secs": 0.8
+        }
+      }
+    },
+    "bulgaria": {
+      "items": [
+        {
+          "title": "ЕС сложи точката на програмата си за възстановяване от COVID-19",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/28/4996330_es_sloji_tochkata_na_programata_si_za_vuzstanoviavane/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T13:39:00+00:00",
+          "summary": "Европейската комисия разплати последните суми по плановете за възстановяване. В понеделник Италия, Румъния и Словакия получиха финалните си плащания, с което механизмът, създаден да възстанови ЕС от пандемията от COVID-19, приключи. ..."
+        },
+        {
+          "title": "Професорът по химия Радомир Саичич е наследникът на Александър Вучич",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/28/4996280_profesorut_po_himiia_radomir_saichich_e_naslednikut_na/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T13:41:00+00:00",
+          "summary": "Кандидатът на \"Студентската листа\" печели още на първи тур с близо 85% от гласовете. До урните отидоха едва една трета от избирателите спрямо близо 70% на парламентарните избори през октомври. Студентите повериха съставянето на новото правителство на бившия управител на сръбската централна банка Деян Шошкич. Само два месеца след победата на \"Студентска листа\" на предсрочните парламентарни избори…"
+        },
+        {
+          "title": "Расте международното недоволството от американските удари по Куба",
+          "url": "https://www.mediapool.bg/svyat/raste-mezhdunarodnoto-nedovolstvoto-ot-amerikanskite-udari-po-kuba/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-28T13:06:24+00:00",
+          "summary": "Критиките и недоволството срещу американската атака над Куба продължават да растат, часове след ударите над военни цели в Хавана. Иран и Русия бяха сред първите държави осъдили атака, а срещу нападението се обявиха и редица политически сили и фигури, сред които и част от българските формации. Бразилия и Китай също осъдиха американските удари по Куба като нарушение на международното право и…"
+        },
+        {
+          "title": "Новият сръбски президент отбеляза победата си с разходка из Белград",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/28/4996326_noviiat_srubski_prezident_otbeliaza_pobedata_si_s/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T12:45:00+00:00",
+          "summary": "Новоизбраният президент на Сърбия Радомир Саичич из Белград, приветстван от привържениците си. Спонтанната разходка се случи след обявяването на първите неофициални резултати от изборите в неделя, които той спечели с над 83%. Докато..."
+        },
+        {
+          "title": "AI ще продължава да изсмуква компютърната памет от пазара",
+          "url": "https://www.capital.bg/biznes/tehnologii_i_nauka/2026/12/28/4993800_ai_shte_produljava_da_izsmukva_kompjuturnata_pamet_ot/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T11:45:00+00:00",
+          "summary": "Глобалният пазар на компютърна памет вече не функционира като обикновен цикличен бизнес - той се превръща в арена на структурно разпределение, в която изкуственият интелект (AI) и сървърите имат приоритет, а потребителската електроника остава с остатъците. Според последните оценки на анализаторската компания IDC пазарът на смартфони и компютри е изправен пред двоен удар: по-високи цени и рязък…"
+        },
+        {
+          "title": "САЩ и ЕС забраниха на авиокомпаниите си да летят над Куба след американските удари",
+          "url": "https://www.mediapool.bg/svyat/sasht-i-es-zabraniha-na-aviokompaniite-si-da-letyat-nad-kuba-sled-amerikanskite-udari/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-28T12:31:08+00:00",
+          "summary": "САЩ и Европейският съюз забраниха на авиокомпаниите си да прелитат над Куба след американските въздушни удари срещу острова, предаде БГНЕС. Ограниченията бяха обявени заради продължаващата военна дейност и опасността за гражданската авиация. Американската Федерална авиационна администрация (FAA) съобщи в понеделник, че забраната за американските превозвачи е в сила до 21:00 ч…"
+        },
+        {
+          "title": "Полицията е задържала 18 водачи за алкохол през празниците",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/28/4996333_policiiata_e_zadurjala_18_vodachi_za_alkohol_prez/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T12:19:00+00:00",
+          "summary": "Полицията е проверила над 7000 превозни средства в София от 23 до 28 декември. Това съобщи инспектор Иво Биков от \"Пътна полиция\". Задържани са 18 водачи след употреба на алкохол, срещу които са образувани досъдебни производства. Осем са..."
+        },
+        {
+          "title": "2026 е \"последната нормална година\" в ерата на автономния AI",
+          "url": "https://www.capital.bg/biznes/ai/2026/12/28/4991708_2026_e_poslednata_normalna_godina_v_erata_na/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T10:37:00+00:00",
+          "summary": "Визитка Нина Шик е глобално признат стратег по суверенен изкуствен интелект, автор, предприемач и геополитически анализатор. Тя съветва държавни лидери, включително администрациите на САЩ, НАТО и ООН, както и водещи технологични компании относно пресечната точка между AI, националната сигурност и глобалната икономика. Завършва история и европейски езици (испански) в University College London,…"
+        },
+        {
+          "title": "Президентът на Куба oбвини САЩ в неоправдана атака под фалшив предог",
+          "url": "https://www.mediapool.bg/svyat/prezidentat-na-kuba-obvini-sasht-v-neopravdana-ataka-pod-falshiv-predog/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-28T12:17:28+00:00",
+          "summary": "Кубинският президент Мигел Диас-Канел заяви в първата си реакция след американският удар над Куба, че американското правителство се опитва да въвлече собствения си народ в поредната война, която ще доведе до огромен брой човешки жертви. Той обяви, че кубинските въоръжени сили са в пълна бойна готовност и ще отговорят със сила на всяка агресия. В първата си реакция в социалната мрежа X след…"
+        },
+        {
+          "title": "Фотогалерия: Политическата история на 2026 г. в снимки",
+          "url": "https://www.dnevnik.bg/photos/2026/12/28/4987337_fotogaleriia_politicheskata_istoriia_na_2026_godina_v/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T12:00:00+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Тръмп увеличава натиска върху Хавана",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/28/4996293_sasht_udariha_voenni_obekti_v_havana/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T10:28:00+00:00",
+          "summary": "На Бъдни вечер американският президент Доналд Тръмп каза пред NBC News, че през следващите няколко седмици ще прецени дали се налага да атакува Куба. Тогава, по собствените му думи, той още не знаеше дали на острова се произвеждат оръжия. Четири дни по-късно Тръмп обяви, че по негова заповед американските военни са атакували корабостроителница и военен обект в пристанището на Хавана. Целта е била…"
+        },
+        {
+          "title": "Външното министерство призова българите да не пътуват до Куба",
+          "url": "https://www.mediapool.bg/bulgaria/vanshnoto-ministerstvo-prizova-balgarite-da-ne-patuvat-do-kuba/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-28T11:41:56+00:00",
+          "summary": "Министерството на външните работи на България предупреди българските граждани да преустановят пътуванията си към Куба, след като в понеделник Съединените щати нанесоха въздушен удар срещу Хавана. По данни на министерството въоръжените сили на САЩ са нанесли удара в ранните часове на 28 декември, като към момента няма потвърдена информация за пострадали. Предупреждава се, че обстановката е…"
+        },
+        {
+          "title": "Собственици на къщи за гости сигнализираха за измама с резервации за Нова година",
+          "url": "https://www.dnevnik.bg/biznes/2026/12/28/4996322_sobstvenici_na_kushti_za_gosti_signaliziraha_za_izmama/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T11:32:00+00:00",
+          "summary": "Собственици на къщи за гости сигнализираха за предлагане на имоти без знанието им. Къщата на Пенчо Трухчев от Елена се предлага без негово знание в сайта bulgarianvillas.com под името \"Жасмин\". Той заяви в ефира на \"Нова телевизия\", че имотът..."
+        },
+        {
+          "title": "Идеите, които превръщат града в сцена",
+          "url": "https://www.capital.bg/biznes/media_i_reklama/2026/12/28/4971718_ideite_koito_prevrushtat_grada_v_scena/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T09:00:00+00:00",
+          "summary": "Как се организират толкова мащабни и масови събития като Giro d'Italia, Red Bull Showrun, Red Bull Kart Fight, Red Bull Soapbox Race? Траяна: Мащабните открити събития изискват прецизно планиране, ясна структура и опит в управлението на сложна логистика. The Kontakt е глобална агенция с богата експертиза в организацията на големи международни събития. Знанията и практиките, които натрупахме от…"
+        },
+        {
+          "title": "За \"Да, България\" ударите срещу Куба връщат света към логиката на сферите на влияние",
+          "url": "https://www.mediapool.bg/bulgaria/za-da-bulgaria-udarite-sreshtu-kuba-vrashtat-sveta-kam-logikata-na-sferite-na-vliyanie/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-28T11:07:24+00:00",
+          "summary": "Според “Да, България” американските удари срещу Куба са поредна опасна стъпка към международен ред, в който „правото на силния измества силата на правото“ и се легитимира употребата на военна сила извън правилата на международното право.Това става ясно от позиция на формацията по повод американската атака срещу военен обект в Карибската държава. От “Да, България” осъждат “комунистическата…"
+        },
+        {
+          "title": "Русия осъди американската операция в Куба, Европа мълчи засега",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/28/4996319_rusiia_osudi_amerikanskata_operaciia_v_kuba_evropa/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T11:21:00+00:00",
+          "summary": "Русия осъди използването на сила срещу Куба. Москва призовава международната общност да даде \"обективна и безкомпромисна оценка\" на действията на Вашингтон. Това се казва в изявление на външното министерство в Москва - в една от първите официални..."
+        },
+        {
+          "title": "Топ 10 на най-четените статии за международна политика и глобален бизнес в \"Капитал\" за 2026 г.",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/28/4995260_top_10_na_nai-chetenite_statii_za_mejdunarodna/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T08:57:00+00:00",
+          "summary": "Сред най-четените международни теми в \"Капитал\" за отиващата си 2026 г. се откроява интересът към свят, в който геополитиката все по-пряко определя икономиката, бизнеса и политическите решения. Войната на САЩ и Израел срещу Иран, ролята на Доналд Тръмп в ескалацията на конфликта и последиците от американската намеса в Мексико заемат значително място в читателското внимание. Не по-малък интерес…"
+        },
+        {
+          "title": "Русия и Иран осъдиха американските удари по Куба",
+          "url": "https://www.mediapool.bg/svyat/rusiya-i-iran-osadiha-amerikanskite-udari-po-kuba/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-28T10:14:48+00:00",
+          "summary": "Русия и Иран осъдиха ударите над Съединените щати над военен обект в Куба в понеделник. Говорителят на иранското външно министерство Есмаил Багаеи определи операцията като нарушение на Устава на ООН и основните принципи на международното право. „Осъждаме американската агресия срещу Куба във възможно най-категорични изрази“, заяви Багаеи, цитиран от световните агенции…"
+        },
+        {
+          "title": "Външното министерство предупреди българите да не пътуват до Куба",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/28/4996318_vunshnoto_ministerstvo_predupredi_bulgarite_da_ne/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T11:04:00+00:00",
+          "summary": "Външното министерство обяви ниво 4 на риск за Куба след американския въздушен удар. Това означава предупреждение за преустановяване на пътуванията в цялата страна, освен при крайна необходимост, включително с цел туризъм. Асоциацията на..."
+        },
+        {
+          "title": "Каква 2027 г. очакват абонатите на \"Капитал\"",
+          "url": "https://www.capital.bg/politika_i_ikonomika/bulgaria/2026/12/28/4996132_kakva_2027_g_ochakvat_abonatite_na_kapital/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T08:35:00+00:00",
+          "summary": "Само 10% от участвалите в анкетата на \"Капитал\", смятат, че през 2027 г. заплатите в България ще растат по-бързо от инфлацията. А от тези, които са отговорили и на въпроса за личната си покупателна способност, 27% очакват догодина да могат да си позволят повече с доходите си. В дните преди Коледа \"Капитал\" проведе анкетата \"2027 през вашия поглед\" със сутрешния нюзлетър \"Бизнес закуска\", който…"
+        },
+        {
+          "title": "Очаквания за интензивен трафик в последния почивен ден от коледните празници",
+          "url": "https://www.mediapool.bg/bulgaria/ochakvaniya-za-intenziven-trafik-v-posledniya-pochiven-den-ot-kolednite-praznitsi/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-28T09:50:12+00:00",
+          "summary": "През последния почивен ден от коледните празници се очаква интензивен трафик по основните пътища в страната. За да се облекчи движението към София, временно ще бъде забранено преминаването на камиони с тегло над 12 тона, съобщават от Агенция „Пътна инфраструктура“ (АПИ). Ограничението ще бъде в сила от 12 до 20 ч…"
+        },
+        {
+          "title": "Да станеш астронавт за седмица: историята на българските медалисти от Space Camp",
+          "url": "https://www.dnevnik.bg/detski_dnevnik/2026/12/28/4980546_da_stanesh_astronavt_za_sedmica_istoriiata_na/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T11:00:00+00:00",
+          "summary": "Какво е усещането да си част от космическа мисия? Елица Тенева, Мартина Дуйкова, Калоян Стефанов и Кристиян Димитров откриват отговора на този въпрос не в класната стая, а по време на международните космически лагери Space Camp в Турция и САЩ...."
+        },
+        {
+          "title": "Добре дошли в Йордания",
+          "url": "https://www.capital.bg/biznes/predpriemach/2026/12/28/4993450_dobre_doshli_v_iordaniia/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T08:30:00+00:00",
+          "summary": "Рекламистът Йордан Жечев стои зад цяла екосистема от места под бул. \"Дондуков\", от джаз бар до пекарна, книжарница и хранителен магазин. Жечев няма стремеж бизнесите му да растат главоломно, а да поддържат качество и да не разочароват клиентите си. Следващите му планове включват, но не се ограничават до: събития за храна и култура, сценарий за филм, а защо не и миниатюрно кино. Срещаме се с…"
+        },
+        {
+          "title": "БСП осъди американската атака в Куба",
+          "url": "https://www.mediapool.bg/bulgaria/bsp-osadi-amerikanskata-ataka-v-kuba/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-28T09:15:21+00:00",
+          "summary": "БСП се обяви срещу американските удари по Куба и призова за незабавна отмяна на санкциите и икономическата блокада на острова. Според партията военните действия на САЩ са пореден етап от “продължаващите повече от шест десетилетия опити за насилствена промяна на политическото и държавното устройство на Куба”. \"Кубинският народ има право на суверенен избор на своето политическо и социално…"
+        },
+        {
+          "title": "Трима полицаи пострадаха на синдикален протест в Белгия",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/28/4996310_trima_policai_postradaha_na_sindikalen_protest_v/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T10:54:00+00:00",
+          "summary": "Стачкуващи полицаи са били блъснати от шофьор край белгийското летище \"Шарлероа\" в неделя, съобщава БНР. Полицаите раздавали листовки, с които настояват за увеличаване на персонала на нискотарифното летище заради увеличения пътнически трафик...."
+        },
+        {
+          "title": "Работниците, които учат изкуствения интелект как да управлява фабрика",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/28/4993185_rabotnicite_koito_uchat_izkustveniia_intelekt_kak_da/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T08:07:00+00:00",
+          "summary": "Марк Робъртсън стои пред фалцова машина, подготвяйки се да превърне стоманени ламели в компонент за въздуховод. Той закрепва камера на челото си и закача микрофон на яката си. \"Хиляда и едно, хиляда и две, хиляда и три\", брои той, докато съединява детайлите. \"Натискам \"освобождаване\" и го удрям от другата страна за здравина, за да стане по-здраво и да не се разпадне.\" Като производствен работник…"
+        },
+        {
+          "title": "11 души са в неизвестност след рухване на жилищна сграда в Германия",
+          "url": "https://www.mediapool.bg/svyat/11-dushi-sa-v-neizvestnost-sled-ruhvane-na-zhilishtna-sgrada-v-germaniya/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-28T08:46:54+00:00",
+          "summary": "Единадесет души са в неизвестност, след срутване на жилищна сграда в германския град Леверкузен, а пожарникари продължават да претърсват развалините в търсене на блокирани хора. Пожарната призова гражданите да избягват района на местопроизшествието и да не запушват подстъпите към мястото, за да не пречат на пристигането на колите на спешните служби. Обществеността е призована да спазва указанията…"
+        },
+        {
+          "title": "Проект за 886 хил. евро предвижда ремонт на маршрути и кътове за отдих на Витоша",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/28/4996299_proekt_za_886_hil_evro_predvijda_remont_na_marshruti_i/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T10:44:00+00:00",
+          "summary": "Регионалното министерство обяви проект за ремонт на туристически маршрути и кътове за отдих в планината Витоша. Институцията съобщава, че обновяването е предвидено за шест алеи (с обща дължина над 12 км) и кътове за отдих (общо над 22 декара)...."
+        },
+        {
+          "title": "Как Черно море се превърна в ключова геополитическа арена",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/28/4986571_kak_cherno_more_se_prevurna_v_kljuchova/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T08:00:00+00:00",
+          "summary": "Чести удари с въздушни и морски дронове по търговски кораби, растяща несигурност на корабоплаването и доставките на зърно към Близкия изток и Африка, разполагане на допълнителни военни способности на НАТО в Румъния и България, спешни финансови трансфери от ЕС. Дълги години Черно море не беше център на внимание в европейската политика. Кризата, на която сме свидетели от септември насам, показва,…"
+        },
+        {
+          "title": "Русия не е съгласна на постоянно примирие с Украйна",
+          "url": "https://www.mediapool.bg/voina-v-ukraina/rusiya-ne-e-saglasna-na-postoyanno-primirie-s-ukraina/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-28T08:18:43+00:00",
+          "summary": "Руският външен министър Сергей Лавров обяви, че страната му няма да се съгласи на постоянно примирие с Украйна. “Русия няма да се съгласи на постоянно примирие с Украйна, тъй като Киев ще го използва”, за да прегрупира силите си”, заяви той пред държавната новинарска агенция ТАСС, цитиран от Ройтерс. Изказването му идва на фона на подготовката за второто от трите двудневни примирия за коледните и…"
+        },
+        {
+          "title": "Започна пускането на турската АЕЦ \"Аккую\"",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/28/4996271_zapochna_puskaneto_na_turskata_aec_akkuju/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T10:41:00+00:00",
+          "summary": "Започнало е физическото пускане на турската АЕЦ \"Аккую\", съобщи \"Россатом\". Руската държавна ядрена корпорация изгражда първата руска атомна централа в южната провинция Мерсин. Президентът на \"Росатом\" Алексей Лихачов заяви, че се очаква..."
+        },
+        {
+          "title": "Сериалите, които влязоха в битката за дистанционното",
+          "url": "https://www.capital.bg/moiat_capital/svobodno_vreme/2026/12/28/4993191_serialite_koito_vliazoha_v_bitkata_za_distancionnoto/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T08:00:00+00:00",
+          "summary": "През 2026-а се завърнаха някои от най-обичаните сериали от последните години, класически литературни произведения получиха нов прочит, а немалко оригинални продукции успяха да ни изненадат приятно. Обръщаме поглед назад към заглавията, които според нас заслужават внимание - от криминални и шпионски трилъри, през мащабни литературни адаптации, медицински и тийнейджърски драми до комедии, научна…"
+        },
+        {
+          "title": "Митрофанова подкани Радев и Йотова да направят България мост към Русия и Евразия",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/28/4996254_mitrofanova_podkani_radev_i_iotova_da_napraviat/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T10:39:00+00:00",
+          "summary": "България може да бъде мост към Русия, макар че може и да е мишена на руски удари, докато е член на НАТО. Няма значение на кого са дроновете в Черно море, а войната ще спре, когато се изясни световният ред за сигурност. С \"Лукойл\" се получи добре, но..."
+        },
+        {
+          "title": "Моделът на Пловдив: \"Тракия икономическа зона\" подготвя първи въглеродно неутрален парк",
+          "url": "https://www.capital.bg/biznes/promishlenost/2026/12/28/4969740_modelut_na_plovdiv_trakiia_ikonomicheska_zona/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T07:35:00+00:00",
+          "summary": "\"Тракия икономическа зона\" (ТИЗ) отдавна има амбицията да се превърне в първия въглеродно неутрален парк в Европа. Годините целенасочена работа в тази посока включват изграждане на една от първите фотоволтаични централи в България още през 2012 г. и развиване на цялостна стратегия за трансформация на зоната. Днес ТИЗ е на крачка от целта. Изграждането на въглеродно неутрален индустриален парк…"
+        },
+        {
+          "title": "Костадинов нарече САЩ \"империя на злото\" и подкрепи Куба",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/28/4996298_kostadinov_nareche_sasht_imperiia_na_zloto_i_podkrepi/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T10:24:00+00:00",
+          "summary": "Лидерът на \"Възраждане\" Костадин Костадинов изрази \"пълна\" подкрепа за Куба. Това заяви той във \"Фейсбук\" след атаките на САЩ срещу Хавана. \"САЩ нападнаха поредната независима държава, чиято единствена вина е, че е независима и сама..."
+        },
+        {
+          "title": "Класацията К100 | \"Нестле\" и софийският шоколадов свят",
+          "url": "https://www.capital.bg/biznes/kompanii/2026/12/28/4955235_klasaciiata_k100_nestle_i_sofiiskiiat_shokoladov_sviat/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T07:30:00+00:00",
+          "summary": "[[img:4967034]]Статията е част от класацията на \"Капитал\" \"К100: Най-големите компании в България\". Достъп до пълната класация имат читателите с абонамент \"Kpro Принт Premium\" и \"Капитал Про\". Вижте още за бизнес доклада. Класацията К100 може да бъде закупена в хартиен формат тук. През ноември очаквайте Bulgaria Top 500 Companies. Бизнес докладът на английски ще съдържа анализи и база от данни с…"
+        },
+        {
+          "title": "За \"Да, България\" използването на военна сила е неприемливо",
+          "url": "https://www.dnevnik.bg/politika/2026/12/28/4996290_za_da_bulgariia_izpolzvaneto_na_voenna_sila_e/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T10:02:00+00:00",
+          "summary": "За \"Да, България\" е неприемливо да се използва военна сила без доказателства за заплаха и основание. Партията на Ивайло Мирчев и Божидар Божанов разпространи позиция за атаките на САЩ срещу Куба, в която посочва, че осъжда \"комунистическата..."
+        },
+        {
+          "title": "Забравете златото и медта. Най-новият бум в Африка е при плодовете",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/28/4975285_zabravete_zlatoto_i_medta_nai-noviiat_bum_v_afrika_e/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T07:27:00+00:00",
+          "summary": "\"Тук кипи усилена дейност\", казва Алистър Кембъл, докато наблюдава случващото се в своята ферма за боровинки на 40 км от Хараре, столицата на Зимбабве. Стотици работници берат плодовете от храстите, след което превозват реколтата до хладилна база. След сортирането боровинките се транспортират със самолет до Източна Азия, където търсенето на най-едрите плодове е високо, или се изпращат към Европа.…"
+        },
+        {
+          "title": "Хавана поиска уважение, Тръмп обеща да не удря повече",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/28/4996277_havana_poiska_uvajenie_kum_suveriniteta_si_trump/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T09:59:00+00:00",
+          "summary": "Американският президент Доналд Тръмп заяви, че засега не се планират нови удари срещу Куба. В интервю з в. \"Уолстрийт джърнъл\" от имението си във Флорида той съобщи, че американските военни са пуснали общо 32 управляеми авиационни бомби над Куба...."
+        },
+        {
+          "title": "Трудният зелен път пред транспорта",
+          "url": "https://www.capital.bg/biznes/transport/2026/12/28/4969751_trudniiat_zelen_put_pred_transporta/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T07:03:00+00:00",
+          "summary": "През първите осем месеца на 2026 г. изцяло електрическите автомобили са 21.7% от новите регистрации в Европейския съюз при 15.8% година по-рано. Плъгин хибридите заемат 10%, а традиционните хибриди - 36.6%. Въпреки впечатляващите числа и отстъплението на чисто бензиновите и дизеловите модели електрификацията на целия автомобилен парк остава дългосрочна мечта. През 2025 г. електромобилите са все…"
+        },
+        {
+          "title": "\"Величие\" съди парламента и Централната избирателна комисия",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/28/4996289_velichie_sudi_parlamenta_i_centralnata_izbiratelna/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T09:57:00+00:00",
+          "summary": "Бившите депутати от \"Величие\" заведоха дело срещу Централната избирателна комисия (ЦИК) и парламента. Искът е по Закона за отговорността на държавата, съобщи \"Сега\". Причината е късното им влизане в 51-ото Народно събрание (НС), след..."
+        },
+        {
+          "title": "Пазарите през 2026 г. (в графики)",
+          "url": "https://www.capital.bg/moiat_capital/investments/2026/12/28/4995692_pazarite_prez_2026_g_v_grafiki/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T07:01:00+00:00",
+          "summary": "До края на годината остават броени дни. За инвеститорите обаче това едва ли е повод за успокоение, предвид волатилността, през която преминаха пазарите през последните седмици. По всичко изглежда, че те все пак ще приключат годината в нюансите на зеленото, макар усещането да е, че представянето можеше да бъде и по-добро. Ако трябва да обобщим случилото се на пазарите през годината, може би…"
+        },
+        {
+          "title": "Взрив е предизвикал срутването на сградата в Леверкузен",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/28/4996275_vzriv_e_predizvikal_srutvaneto_na_sgradata_v_leverkuzen/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T09:32:00+00:00",
+          "summary": "Един човек е загинал, а четирима са ранени в западния германски град Леверкузен, където в понеделник се срути сграда. Според вътрешния министър на провинцията Херберт Ройл четириетажната сграда се е разрушила след експлозия на горните етажи.<br..."
+        },
+        {
+          "title": "Достигна ли популизмът своя пик?",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/28/4989280_dostigna_li_populizmut_svoia_pik/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T05:49:00+00:00",
+          "summary": "Популизмът понесе удари през 2026 г. Гласоподавателите в Унгария изгониха обвиняващото мюсюлманите, подчиняващо институциите и безсрамно корумпирано правителство на Виктор Орбан. Сърбите свалиха също толкова отвратителен, прегръщащ се с Путин режим. Бразилците неочаквано отхвърлиха Флавио Болсонаро, сина ултранационалист на заговорник за преврат, и си останаха с обичащия да харчи ляв президент.…"
+        },
+        {
+          "title": "Почти 50 хил. пътници са преминали през \"Капитан Андреево\" през празниците",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/28/4996269_pochti_50_hil_putnici_sa_preminali_prez_kapitan/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T09:05:00+00:00",
+          "summary": "Трафикът на граничен пункт \"Капитан Андреево\" беше интензивен за празниците. От 24 декември до 06 ч. тази сутрин в посока Турция са излезли 48 хил. пътници и близо 12 500 превозни средства, съобщи началникът на пункта Яни Пейчев, цитиран от БНТ...."
+        },
+        {
+          "title": "Наука и технологии | Нагоре, нагоре и напред",
+          "url": "https://www.capital.bg/biznes/tehnologii_i_nauka/2026/12/28/4982862_nauka_i_tehnologii_nagore_nagore_i_napred/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T05:47:00+00:00",
+          "summary": "След като през 2026 г. успешно изпрати четирима астронавти около Луната, NASA се подготвя за следващата стъпка в лунната си програма - не толкова далечно, но въпреки това сложно пътуване до ниска околоземна орбита. През 2027 г. четиричленният екипаж на мисията Artemis III ще провери дали различните технологии и компоненти, необходими за кацане на Луната - всички те осигурени от различни…"
+        },
+        {
+          "title": "Дим на пристанището и тишина в Хавана след американския удар",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/28/4996264_dim_na_pristanishteto_i_tishina_v_havana_sled/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T08:58:00+00:00",
+          "summary": "Дим се издига от склад в база на кубинските военноморски сили в столицата Хавана. Би Би Си публикува снимки след американския удар срещу Куба. Според репортер в града след ударите в района на пристанището на Хавана \"не се чуват сирени\" и \"изглежда,..."
+        },
+        {
+          "title": "Лондонското сити с нов най-висок небостъргач за 1 млрд. паунда",
+          "url": "https://www.capital.bg/biznes/imoti/2026/12/27/4996142_london_s_nov_nai-visok_nebosturgach_za_1_mlrd_paunda/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-27T15:25:00+00:00",
+          "summary": "Новата офис кула на инвеститора Aroland Holdings ще e висока над 300 метра, на 74 етажа. Строителството на проекта трябва да започне през 2028 г. и да завърши до 2033 г. Сградата ще осигури около 111 хил. кв.м площи, като на последния етаж ще има панорамна галерия и класни стаи за ученици. Лондон сити ще има нова най-висока сграда, след като бъде реализиран проектът за офис кулата One London.…"
+        },
+        {
+          "title": "Българският олимпийски комитет отличи най-успешните спортисти за 2026 г.",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/28/4996259_bulgarskiiat_olimpiiski_komitet_otlichi_nai-uspeshnite/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T08:41:00+00:00",
+          "summary": "Седем спортисти получиха призовете на Българския олимпийски комитет (БОК) за 2026 г. На галавечерта бяха отличени Стилияна Николова (художествена гимнастика), Божидар Саръбоюков (лека атлетика), Александър Везенков (баскетбол), Семен..."
+        },
+        {
+          "title": "НСИ: Сделките с жилища са с 24% по-малко при 11.8% ръст на цените",
+          "url": "https://www.capital.bg/politika_i_ikonomika/ikonomika/2026/12/27/4996165_nsi_sdelkite_s_jilishta_sa_s_24_po-malko_pri_118_rust/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-27T15:11:00+00:00",
+          "summary": "В София отливът при сделките е колкото за страната, а ръстът в цените пада до едноцифрен. Само в морските градове Варна и Бургас ръстовете в цените остават двуцифрени. Спрямо предишното тримесечие намаляват цените в Пловдив, Русе и Стара Загора. Спадът в продажбите на жилища през третото тримесечие на 2026 г. се задълбочава. Те са с 23.9% по-малко в сравнение със същия период на \"горещата\" 2025…"
+        },
+        {
+          "title": "Атакувани са четири склада в Хавана в \"еднократна операция\"",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/28/4996250_atakuvani_sa_chetiri_sklada_v_havana_v_ednokratna/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T08:15:00+00:00",
+          "summary": "Американски удари са поразили четири склада в Хавана. Това съобщава тв канал \"Си Би Ес нюз\", като се позовавава на американски официални източници. Отбелязва, че това е била еднократна операция; не се планират последващи удари срещу..."
+        },
+        {
+          "title": "Инфографика | Попкултурата 3/4: Какво се слушаше през 2026",
+          "url": "https://www.capital.bg/light/neshta/2026/12/27/4996085_infografika_popkulturata_34_kakvo_se_slushashe_prez/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-27T14:00:00+00:00",
+          "summary": "[[embed:4996083]]..."
+        },
+        {
+          "title": "БСП осъди нападението на САЩ в Куба",
+          "url": "https://www.dnevnik.bg/politika/2026/12/28/4996252_bsp_osudi_napadenieto_na_sasht_v_kuba/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T08:15:00+00:00",
+          "summary": "БСП осъди нападението на САЩ в Куба. В позиция до медиите тясното ръководство на партията, изпълнителното бюро, призовава за \"незабавна отмяна на санкциите и блокадата\". \"Кубинският народ има право на суверенен избор на своето..."
+        },
+        {
+          "title": "Фотогалерия: Светът 2026, част III",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/29/4994959_fotogaleriia_svetut_2026_chast_iii/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-27T13:15:00+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Тръмп: Ударихме обекти в Куба, където се правеха дронове",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/28/4996244_trump_udarihme_obekti_kudeto_se_praveha_dronove/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T07:54:00+00:00",
+          "summary": "Доналд Тръмп съобщи в социалния си канал Truth Social, че е наредил на армията да нанесат удар по обекти в Хавана във вторник. \"По мое нареждане въоръжените сили на САЩ и Южното командване на САЩ нанесоха прецизен удар по Куба, за да..."
+        },
+        {
+          "title": "Как да избегнем нова световна война",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/27/4983838_kak_da_izbegnem_nova_svetovna_voina/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-27T11:51:00+00:00",
+          "summary": "Живеем в период на необичайна и нарастваща нестабилност. Светът преминава от американска хегемония към многополярност, от глобализация към икономически национализъм, от вяра в прогреса към страх от бъдещето. Всичко се случва с такава бързина, че начинът, по който нещата бяха преди, изглежда почти забравен. Днешният свят не прилича на нищо, което сме виждали от края на Втората световна война…"
+        },
+        {
+          "title": "Близо 9 хил. души край Нова Загора готвят протест заради безводие",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/28/4996245_blizo_9_hil_dushi_krai_nova_zagora_gotviat_protest/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T07:53:00+00:00",
+          "summary": "Близо 9 хил. души край Нова Загора готвят протест. В осем села има проблеми с водоподаването след поредица аварии, съобщи \"Нова телевизия\". В Любенец събират дъждовна вода за хигиена. По думите на местна жителка вода няма от 8 дни, а..."
+        },
+        {
+          "title": "Русия и Украйна се обстрелваха през нощта",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/28/4996236_rusiia_i_ukraina_se_obstrelvaha_prez_noshtta/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T07:43:00+00:00",
+          "summary": "Русия и Украйна продължиха размяната на удари през нощта. В резултат в Киев е загинал един човек и още осем в страната. Основна цел са били енергийни обекти. Руските военни съобщиха за три ударени подстанции в Николаевск и в областта, както и в..."
+        },
+        {
+          "title": "\"Това е брутална диктатура\": САЩ удариха Куба",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/28/4996241_sasht_udariha_kuba/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T07:40:00+00:00",
+          "summary": "Американският президент Доналд Тръмп заяви, че САЩ са нанесли военен удар по Куба. Цел на \"прецизния удар\" е бил военен обект и корабостроителница в Хавана, които са унищожени."
+        },
+        {
+          "title": "Последният понеделник от годината ще е облачен, но без валежи",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/28/4996234_posledniiat_ponedelnik_ot_godinata_shte_e_oblachen_no/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-28T07:19:00+00:00",
+          "summary": "Днес облачността ще е значителна, но почти без валежи. Минималните температури ще са от минус 3° до 2°, в София около минус 1°, а дневните от 4 до 9°, в столицата - около 5°. Ще духа слаб до умерен западен вятър. По Черноморието ще е..."
+        }
+      ],
+      "failed_feeds": [
+        "https://www.bta.bg/bg/rss/free (HTTP 403)"
+      ],
+      "feeds": {
+        "https://www.bta.bg/bg/rss/free": {
+          "items": 0,
+          "status": "HTTP 403",
+          "secs": 0.2
+        },
+        "https://www.dnevnik.bg/rss/": {
+          "items": 30,
+          "status": "ok",
+          "secs": 0.7
+        },
+        "https://www.capital.bg/rss/": {
+          "items": 23,
+          "status": "ok",
+          "secs": 0.8
+        },
+        "https://www.mediapool.bg/rss": {
+          "items": 10,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.novinite.com/services/news_rdf.php": {
+          "items": 0,
+          "status": "κανένα νέο (4 παλιά, 0 ήδη)",
+          "secs": 0.7
+        },
+        "https://sofiaglobe.com/feed/": {
+          "items": 0,
+          "status": "κανένα νέο (30 παλιά, 0 ήδη)",
+          "secs": 0.9
+        }
+      }
+    }
+  }
+}
