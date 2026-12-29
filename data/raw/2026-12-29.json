@@ -1,0 +1,1555 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29T13:06:02.811739+00:00",
+  "categories": {
+    "security": {
+      "items": [
+        {
+          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T12:46:39+00:00",
+          "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's"
+        },
+        {
+          "title": "Red Hat takes Ansible Galaxy offline following security breach",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-29T12:28:42+00:00",
+          "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]"
+        },
+        {
+          "title": "Red Hat Investigating Ansible Galaxy Hack",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+          "source": "SecurityWeek",
+          "published": "2026-12-29T13:00:19+00:00",
+          "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek ."
+        },
+        {
+          "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+          "url": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+          "source": "Help Net Security",
+          "published": "2026-12-29T07:00:55+00:00",
+          "summary": "In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can mislead defenders. Kohonen describes what makes a decoy easy for an agent to spot, what a company should do in the first…"
+        },
+        {
+          "title": "Anthropic under fire for hoovering up metadata on Claude users",
+          "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-12-28T22:03:09+00:00",
+          "summary": "The Claudefather is watching"
+        },
+        {
+          "title": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog",
+          "url": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+          "source": "Security Affairs",
+          "published": "2026-12-29T10:17:24+00:00",
+          "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability…"
+        },
+        {
+          "title": "In 2027, the hardest part of remediation will be the fix itself",
+          "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
+          "source": "CyberScoop",
+          "published": "2026-12-29T11:00:00+00:00",
+          "summary": "AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the real challenge for security teams in 2027. The post In 2027, the hardest part of remediation will be the fix itself appeared first on CyberScoop ."
+        },
+        {
+          "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
+          "url": "https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html",
+          "source": "CSO Online",
+          "published": "2026-12-28T14:01:20+00:00",
+          "summary": "AI is helping security researchers uncover vulnerabilities that might otherwise have remained hidden for years. But finding flaws faster doesn’t necessarily mean fixing them before attackers strike. In 2026, several AI-assisted discoveries were followed by real-world exploitation, sometimes within days of disclosure. Here are 12 cases that show how quickly a security breakthrough can become an…"
+        },
+        {
+          "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+          "url": "https://isc.sans.edu/diary/rss/33658",
+          "source": "SANS Internet Storm Center, InfoCON: green",
+          "published": "2026-12-29T11:22:43+00:00",
+          "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]"
+        },
+        {
+          "title": "On the AI Cryptography “Crisis”",
+          "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+          "source": "Schneier on Security",
+          "published": "2026-12-29T12:04:28+00:00",
+          "summary": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let’s go back in time a bit. In 2012 a number of researchers independently discovered that the keys that a great many…"
+        },
+        {
+          "title": "University of Arizona delays classes after cyberattack",
+          "url": "https://therecord.media/arizona-cyberattack-university-ai",
+          "source": "The Record from Recorded Future News",
+          "published": "2026-12-28T19:15:00+00:00",
+          "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes."
+        },
+        {
+          "title": "A Tour of Hacktivism in the United States",
+          "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+          "source": "darkreading",
+          "published": "2026-12-28T14:30:00+00:00",
+          "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it."
+        },
+        {
+          "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T12:31:15+00:00",
+          "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external"
+        },
+        {
+          "title": "Microsoft Defender fails to block malicious sites on iPhones",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+          "source": "BleepingComputer",
+          "published": "2026-12-29T10:56:50+00:00",
+          "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]"
+        },
+        {
+          "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+          "source": "SecurityWeek",
+          "published": "2026-12-29T10:50:00+00:00",
+          "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek ."
+        },
+        {
+          "title": "AI is changing cybersecurity from the codebase to the factory floor",
+          "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+          "source": "Help Net Security",
+          "published": "2026-12-29T06:30:18+00:00",
+          "summary": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance,…"
+        },
+        {
+          "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+          "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-12-28T20:40:38+00:00",
+          "summary": "Researchers gained full control of the device without needing physical access"
+        },
+        {
+          "title": "Vim Flaw Allows Command Execution When Opening Text Files",
+          "url": "https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html",
+          "source": "Security Affairs",
+          "published": "2026-12-29T09:54:14+00:00",
+          "summary": "Vim flaw CVE-2026-160591 lets attackers execute commands through malicious text files. Update to version 9.2.1608 or later. Vim (Vi Improved) is a free, open-source text editor widely used by developers and system administrators. It is an enhanced version of the older Unix editor Vi and is available on Linux, Unix, macOS and Windows. A Vim […]"
+        },
+        {
+          "title": "Google is putting crypto-cracking guardrails on Gemini",
+          "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+          "source": "CyberScoop",
+          "published": "2026-12-28T16:59:13+00:00",
+          "summary": "Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet. The post Google is putting crypto-cracking guardrails on Gemini appeared first on CyberScoop ."
+        },
+        {
+          "title": "Cyberattack disrupts access to hundreds of scientific journals",
+          "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+          "source": "The Record from Recorded Future News",
+          "published": "2026-12-28T18:59:00+00:00",
+          "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach."
+        },
+        {
+          "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+          "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+          "source": "darkreading",
+          "published": "2026-12-28T14:00:00+00:00",
+          "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals."
+        },
+        {
+          "title": "A Defensive Framework to Mitigate Agentic Attacks",
+          "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T12:15:11+00:00",
+          "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and"
+        },
+        {
+          "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-29T09:16:32+00:00",
+          "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]"
+        },
+        {
+          "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+          "source": "SecurityWeek",
+          "published": "2026-12-29T10:25:43+00:00",
+          "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek ."
+        },
+        {
+          "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+          "url": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
+          "source": "Help Net Security",
+          "published": "2026-12-29T06:00:41+00:00",
+          "summary": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist for running a first security check, enabling notifications, and checking an email address for data exposure. My security…"
+        },
+        {
+          "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+          "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-12-28T14:01:00+00:00",
+          "summary": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg"
+        },
+        {
+          "title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says",
+          "url": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
+          "source": "Security Affairs",
+          "published": "2026-12-29T08:09:52+00:00",
+          "summary": "Hackers reportedly breached Samsung through a compromised vendor certificate, exposing 1,600+ phone numbers and 145 employee names. A South Korean lawmaker just confirmed what cybersecurity people have been warning about for years: even a company with the biggest security budget in the country can get hit through the back door. Member of Parliament Kim Hyung-yun […]"
+        },
+        {
+          "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+          "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+          "source": "The Record from Recorded Future News",
+          "published": "2026-12-28T17:15:00+00:00",
+          "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees."
+        },
+        {
+          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T12:03:05+00:00",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -"
+        },
+        {
+          "title": "Citrix discloses breach, urges customers to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-29T08:14:58+00:00",
+          "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]"
+        },
+        {
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "source": "SecurityWeek",
+          "published": "2026-12-29T08:42:00+00:00",
+          "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek ."
+        },
+        {
+          "title": "Automation overtakes humans in responding to high-impact security incidents",
+          "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+          "source": "Help Net Security",
+          "published": "2026-12-29T05:30:17+00:00",
+          "summary": "The share of organizations where systems act automatically under human oversight during high-impact security incidents grew from 9% to 40% in a year, a survey of 302 U.S. cybersecurity leaders by threat intelligence company Anomali shows. Over the same period, humans went from holding primary decision authority at nearly three quarters of organizations to 47%, respondents said. Another 10% let…"
+        },
+        {
+          "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find",
+          "url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
+          "source": "Security Affairs",
+          "published": "2026-12-28T19:18:30+00:00",
+          "summary": "Anthropic removed a hidden Claude Desktop scanner that collected 136 device data fields after researchers exposed the undisclosed feature. Anthropic included a hidden scanner in Claude Desktop, and outside researchers had to examine the app’s code to discover how much information it collected. The company has now removed the feature from its latest releases, but […]"
+        },
+        {
+          "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+          "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+          "source": "The Record from Recorded Future News",
+          "published": "2026-12-28T16:45:00+00:00",
+          "summary": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency."
+        },
+        {
+          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T07:50:25+00:00",
+          "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,"
+        },
+        {
+          "title": "Japan suspends some online services after My Number Portal breach",
+          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-28T22:51:08+00:00",
+          "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]"
+        },
+        {
+          "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+          "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+          "source": "SecurityWeek",
+          "published": "2026-12-29T08:22:46+00:00",
+          "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek ."
+        },
+        {
+          "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+          "url": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+          "source": "Help Net Security",
+          "published": "2026-12-29T05:00:33+00:00",
+          "summary": "Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field’s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked ransomware. The records at stake cover victims, witnesses and suspects. An outside attacker has to break in to…"
+        },
+        {
+          "title": "The Hidden Links Between Dataflow Security, Mossad Veterans and Israel’s Cyber Industry",
+          "url": "https://securityaffairs.com/206739/intelligence/the-hidden-links-between-dataflow-mossad-veterans-and-israels-cyber-industry.html",
+          "source": "Security Affairs",
+          "published": "2026-12-28T15:07:53+00:00",
+          "summary": "Italian-founded hacking firm Dataflow Security has built close ties to Israeli intelligence, raising questions about exploit sales and oversight. Dataflow Security, an Italian cyberweapons company founded by Luca Todesco in 2019, has become an important player in Israel’s offensive cyber industry. Todesco was just 22 when he founded the company, which develops exploits used to […]"
+        },
+        {
+          "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+          "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+          "source": "The Record from Recorded Future News",
+          "published": "2026-12-28T14:45:00+00:00",
+          "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident."
+        },
+        {
+          "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+          "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T04:18:04+00:00",
+          "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of"
+        },
+        {
+          "title": "Blackboard confirms security breach behind global LMS outage",
+          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+          "source": "BleepingComputer",
+          "published": "2026-12-28T21:37:41+00:00",
+          "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]"
+        },
+        {
+          "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+          "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T04:07:44+00:00",
+          "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on"
+        },
+        {
+          "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+          "source": "BleepingComputer",
+          "published": "2026-12-28T19:59:35+00:00",
+          "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]"
+        },
+        {
+          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T03:48:40+00:00",
+          "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that"
+        },
+        {
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "source": "BleepingComputer",
+          "published": "2026-12-28T15:45:22+00:00",
+          "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]"
+        },
+        {
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T03:36:54+00:00",
+          "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not"
+        },
+        {
+          "title": "Anthropic removes Claude app system scanner after privacy backlash",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+          "source": "BleepingComputer",
+          "published": "2026-12-28T15:23:54+00:00",
+          "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]"
+        },
+        {
+          "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+          "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T03:18:00+00:00",
+          "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash"
+        },
+        {
+          "title": "Microsoft to disable Exchange Online basic auth by default in January",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+          "source": "BleepingComputer",
+          "published": "2026-12-28T14:39:18+00:00",
+          "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]"
+        },
+        {
+          "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T03:17:05+00:00",
+          "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account."
+        },
+        {
+          "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+          "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+          "source": "The Hacker News",
+          "published": "2026-12-29T03:01:25+00:00",
+          "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with"
+        },
+        {
+          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T17:00:39+00:00",
+          "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too."
+        },
+        {
+          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T16:27:40+00:00",
+          "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's"
+        },
+        {
+          "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+          "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T16:09:24+00:00",
+          "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH"
+        },
+        {
+          "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+          "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T16:04:50+00:00",
+          "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are"
+        },
+        {
+          "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+          "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+          "source": "The Hacker News",
+          "published": "2026-12-28T15:47:05+00:00",
+          "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://feeds.feedburner.com/TheHackersNews": {
+          "items": 17,
+          "status": "ok",
+          "secs": 0.4
+        },
+        "https://www.bleepingcomputer.com/feed/": {
+          "items": 10,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.securityweek.com/feed/": {
+          "items": 5,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.helpnetsecurity.com/feed/": {
+          "items": 5,
+          "status": "ok",
+          "secs": 0.1
+        },
+        "https://www.theregister.com/security/headlines.atom": {
+          "items": 3,
+          "status": "ok",
+          "secs": 0.7
+        },
+        "https://securityaffairs.com/feed": {
+          "items": 5,
+          "status": "ok",
+          "secs": 0.6
+        },
+        "https://cyberscoop.com/feed/": {
+          "items": 2,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.csoonline.com/feed/": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://isc.sans.edu/rssfeed_full.xml": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.4
+        },
+        "https://krebsonsecurity.com/feed/": {
+          "items": 0,
+          "status": "κανένα νέο (10 παλιά, 0 ήδη)",
+          "secs": 0.2
+        },
+        "https://www.schneier.com/feed/atom/": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.1
+        },
+        "https://therecord.media/feed": {
+          "items": 5,
+          "status": "ok",
+          "secs": 0.1
+        },
+        "https://www.darkreading.com/rss.xml": {
+          "items": 2,
+          "status": "ok",
+          "secs": 1.5
+        }
+      }
+    },
+    "tech": {
+      "items": [
+        {
+          "title": "Film Technica: Our top picks for the best films of 2026",
+          "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+          "source": "Ars Technica",
+          "published": "2026-12-29T12:00:15+00:00",
+          "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything."
+        },
+        {
+          "title": "How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-12-29T12:24:00+00:00",
+          "summary": "Don't think SaaSpocalypse. Think Excel macros, on steroids, for every conceivable workflow"
+        },
+        {
+          "title": "How will we know when we’ve found life beyond Earth?",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+          "source": "MIT Technology Review",
+          "published": "2026-12-29T10:00:00+00:00",
+          "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…"
+        },
+        {
+          "title": "OpenRouter for Uncensored Models",
+          "url": "https://openuncensored.com",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-29T01:30:04+00:00",
+          "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 450 # Comments: 159"
+        },
+        {
+          "title": "Trump's attempts to prop up coal aren't working",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "source": "Ars Technica",
+          "published": "2026-12-28T21:06:04+00:00",
+          "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding."
+        },
+        {
+          "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+          "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-12-29T09:28:00+00:00",
+          "summary": "Supply chains and vendors need plentiful standards and flexible access to several technologies"
+        },
+        {
+          "title": "Four predictions for cybersecurity in 2027",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "source": "MIT Technology Review",
+          "published": "2026-12-29T10:00:00+00:00",
+          "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…"
+        },
+        {
+          "title": "Removing a fraud prevention test from Claude",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-29T01:18:53+00:00",
+          "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 819 # Comments: 588"
+        },
+        {
+          "title": "Scientists turned fish cells into lasers",
+          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "source": "Ars Technica",
+          "published": "2026-12-28T19:35:02+00:00",
+          "summary": "No word on whether the fish were ill-tempered, before or after the lasers."
+        },
+        {
+          "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+          "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+          "source": "www.theregister.com - Articles",
+          "published": "2026-12-29T01:28:51+00:00",
+          "summary": "How many ineligible services fit on the head of a pin?"
+        },
+        {
+          "title": "Check if Claude Desktop's hidden device check ran on your computer",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-28T20:36:56+00:00",
+          "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 1019 # Comments: 342"
+        },
+        {
+          "title": "Why zombie-ant corpses linger longer",
+          "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+          "source": "Ars Technica",
+          "published": "2026-12-28T17:05:07+00:00",
+          "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains."
+        },
+        {
+          "title": "Time to DeClaude",
+          "url": "https://de-claude.net/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-28T20:36:07+00:00",
+          "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1835 # Comments: 439"
+        },
+        {
+          "title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "source": "Ars Technica",
+          "published": "2026-12-28T15:13:05+00:00",
+          "summary": "So far, no details on what's gone wrong, or schedule for restoring access."
+        },
+        {
+          "title": "Linux man-pages are no longer maintained due to lack of funding",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-28T20:16:25+00:00",
+          "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 880 # Comments: 397"
+        },
+        {
+          "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+          "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+          "source": "Ars Technica",
+          "published": "2026-12-28T14:00:34+00:00",
+          "summary": "Awareness of predators seems to spread like a contagion through gaze networks."
+        },
+        {
+          "title": "The Mind of a DeepSeek Engineer",
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-28T19:51:59+00:00",
+          "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 718 # Comments: 329"
+        },
+        {
+          "title": "What will enter the public domain in 2027?",
+          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-28T19:39:32+00:00",
+          "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 506 # Comments: 179"
+        },
+        {
+          "title": "Major breach of Ansible's official registry",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-28T17:00:54+00:00",
+          "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 606 # Comments: 167"
+        },
+        {
+          "title": "Claymation with Three.js",
+          "url": "https://github.com/fournarin/claymation",
+          "source": "Hacker News: Front Page",
+          "published": "2026-12-28T16:52:49+00:00",
+          "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 886 # Comments: 149"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://feeds.arstechnica.com/arstechnica/index": {
+          "items": 6,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://www.theregister.com/headlines.atom": {
+          "items": 3,
+          "status": "ok",
+          "secs": 1.0
+        },
+        "https://www.technologyreview.com/feed/": {
+          "items": 2,
+          "status": "ok",
+          "secs": 0.2
+        },
+        "https://hnrss.org/frontpage?points=300": {
+          "items": 9,
+          "status": "ok",
+          "secs": 2.2
+        }
+      }
+    },
+    "greece": {
+      "items": [
+        {
+          "title": "Βατικανό: Επιβεβαιώνεται ότι ο Πάπας πήρε δώρο ένα κουτάβι – Οι πρώτες εικόνες και η ανακοίνωση ότι «δεν ανήκει στον Άγιο Πατέρα»",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/vatikano-epivevaionetai-oti-o-papas-pire-doro-ena-koutavi-oi-protes-eikones-kai-i-anakoinosi-oti-den-anikei-ston-agio-patera/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T12:59:38+00:00",
+          "summary": "Ο Πάπας Λέων ΙΔ΄ καλωσόρισε ένα χνουδωτό λευκό κουτάβι τσόου τσόου ονόματι Μαξ στο σπίτι του στο Βατικανό και για του λόγου το αληθές, το ιταλικό τηλεοπτικό ειδησεογραφικό πρόγραμμα TG5 δημοσίευσε αποκλειστικά πλάνα. Ο Μαξ φαίνεται ήδη να νιώθει σαν στο σπίτι του στα παπικά διαμερίσματα στο Αποστολικό Παλάτι, ωστόσο παραμένει ασαφές αν θα επιτραπεί ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "Ρωσία: Σε φυλάκιση 13,5 ετών καταδικάστηκε πρώην αναπληρωτής υπουργός Αμυνας",
+          "url": "https://www.kathimerini.gr/world/564682336/rosia-se-fylakisi-13-5-eton-katadikastike-proin-anaplirotis-ypoyrgos-amynas/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T12:32:37+00:00",
+          "summary": "Ρωσικό δικαστήριο καταδίκασε σήμερα, Τρίτη τον πρώην αναπληρωτή υπουργό Αμυνας Τιμούρ Ιβάνοφ σε ποινή φυλάκισης 13 ετών και έξι μηνών, για αδικήματα διαφθοράς."
+        },
+        {
+          "title": "Υποκλοπές: Εισαγγελική έρευνα για την κατάθεση του Γρηγόρη Δημητριάδη",
+          "url": "https://www.tovima.gr/2026/12/29/dikaiosyni/ypoklopes-eisaggeliki-ereyna-gia-tin-katathesi-tou-grigori-dimitriadi/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T13:04:16+00:00",
+          "summary": "Προκαταρκτική εξέταση διενεργεί η Εισαγγελία Πρωτοδικών Αθηνών για την άρνηση του Γρηγόρη Δημητριάδη να απαντήσει στις ερωτήσεις του δικαστηρίου για την υπόθεση των υποκλοπών."
+        },
+        {
+          "title": "«Ασπιρίνες» 1,6 δισ. ευρώ από την κυβέρνηση στην ενεργειακή λαίλαπα",
+          "url": "https://www.efsyn.gr/oikonomia/1539720/aspirines-16-dis-eyro-apo-tin-kyvernisi-stin-energeiaki-lailapa/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T13:01:52+00:00",
+          "summary": "Μια εφιαλτική χρονιά από άποψη κόστους ενέργειας -άρα και κόστους ζωής- φτάνει στο τέλος της και, ενώ η κυβέρνηση αυτοσυγχαίρεται για τις παρεμβάσεις της, τα στοιχεία δείχνουν ότι η ακρίβεια δεν καταπολεμήθηκε"
+        },
+        {
+          "title": "Τέσσερα χρόνια χωρίς τον «Βασιλιά» Πελέ, έζησε μία ζωή σαν να ήταν χίλιες",
+          "url": "https://www.naftemporiki.gr/sports/2209555/tessera-chronia-choris-ton-vasilia-pele-ezise-mia-zoi-san-na-itan-chilies/?utm_source=rss&utm_medium=rss&utm_campaign=tessera-chronia-choris-ton-vasilia-pele-ezise-mia-zoi-san-na-itan-chilies",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T13:05:13+00:00",
+          "summary": "Τέσσερα χρόνια συμπληρώνονται σήμερα (29/12) χωρίς τον «Βασιλιά» Πελέ. Ο Έντσον Αράντες ντο Νασιμέντο (Edson Arantes do Nascimento) ή απλά Πελέ, μοναδικός ποδοσφαιριστής που έχει κατακτήσει τρία Παγκόσμια Κύπελλα (1958,… Τέσσερα χρόνια χωρίς τον «Βασιλιά» Πελέ, έζησε μία ζωή σαν να ήταν χίλιες - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Πέλλα: Μία σύλληψη για κατοχή ναρκωτικών – Κατασχέθηκε ποσότητα περίπου 600 γραμμαρίων κάνναβης",
+          "url": "https://www.ertnews.gr/roi-idiseon/pella-mia-syllipsi-gia-katoxi-narkotikon-katasxethike-posotita-peripou-600-grammarion-kannavis/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T12:57:35+00:00",
+          "summary": "Ένας άνδρας συνελήφθη χθες 28/12 το πρωί σε περιοχή της Πέλλας, από αστυνομικούς του τμήματος Δίωξης και Εξιχνίασης Εγκλημάτων Πέλλας, για κατοχή ναρκωτικών. Σε έρευνα που πραγματοποιήθηκε στην οικία του βρέθηκαν και κατασχέθηκαν επτά γυάλινα βάζα με ακατέργαστη κάνναβη, συνολικού βάρους 585,8 γραμμαρίων, και μία συσκευασία με ακατέργαστη κάνναβη βάρους 11,4 γραμμαρίων. www.ertnews.gr"
+        },
+        {
+          "title": "Τρεις ολλανδικές τράπεζες περιορίζουν τις υπηρεσίες τους λόγω απειλών κυβερνοασφάλειας",
+          "url": "https://www.kathimerini.gr/world/564682306/treis-ollandikes-trapezes-periorizoyn-tis-ypiresies-toys-logo-apeilon-kyvernoasfaleias/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T12:24:18+00:00",
+          "summary": "Τρεις μεσαίου μεγέθους ολλανδικές τράπεζες ανακοίνωσαν σήμερα, Τρίτη ότι περιόρισαν την πρόσβαση σε διαδικτυακές υπηρεσίες τους, λόγω απειλών στον τομέα της κυβερνοασφάλειας."
+        },
+        {
+          "title": "Παπαστράτος: 95 χρόνια ελληνικής βιομηχανικής ιστορίας με το βλέμμα στο 2031",
+          "url": "https://www.tovima.gr/2026/12/29/market/papastratos-95-xronia-ellinikis-viomixanikis-istorias-me-to-vlemma-sto-2031/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T13:03:27+00:00",
+          "summary": "Από την αποτίμηση του οικονομικού και κοινωνικού της αποτυπώματος μέχρι την ανάδειξη της ιστορίας των ανθρώπων της, οι σημαντικότεροι σταθμοί μιας επετειακής χρονιάς και οι προτεραιότητες για την επόμενη πενταετία."
+        },
+        {
+          "title": "ΚΚΕ: «Καταρρέει το αφήγημα για το καλύτερο ΕΣΥ» – Πυρά κατά Γεωργιάδη για την κατάσταση στα νοσοκομεία",
+          "url": "https://www.efsyn.gr/politiki/1539961/kke-katarreei-to-afigima-gia-to-kalytero-esy-pyra-kata-georgiadi-gia-tin-katastasi-sta-nosokomeia/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T12:55:55+00:00",
+          "summary": "Επίθεση στην κυβέρνηση και στον υπουργό Υγείας, Άδωνι Γεωργιάδη, με αφορμή την αυξημένη πίεση στα νοσοκομεία λόγω της εποχικής έξαρσης της γρίπης και του κορωνοϊού εξαπολύει το ΚΚΕ, κάνοντας λόγο για κατάρρευση του κυβερνητικού αφηγήματος περί «καλύτερου ΕΣΥ όλων των εποχών». Σε σχόλιό του, το Γραφείο Τύπου του κόμματος υποστηρίζει ότι η αναμενόμενη έξαρση των […]"
+        },
+        {
+          "title": "Υποκλοπές: Προκαταρκτική εξέταση από την Εισαγγελία για την άρνηση κατάθεσης του Γρηγόρη Δημητριάδη",
+          "url": "https://www.naftemporiki.gr/society/2209554/ypoklopes-prokatarktiki-exetasi-apo-tin-eisaggelia-gia-tin-arnisi-katathesis-toy-grigori-dimitriadi/?utm_source=rss&utm_medium=rss&utm_campaign=ypoklopes-prokatarktiki-exetasi-apo-tin-eisaggelia-gia-tin-arnisi-katathesis-toy-grigori-dimitriadi",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T13:01:51+00:00",
+          "summary": "Υπό εισαγγελικό έλεγχο έχουν τεθεί τα πρακτικά της κατάθεσης του Γρηγόρη Δημητριάδη, τα οποία διαβίβασε στην Εισαγγελία το Τριμελές Πλημμελειοδικείο που δικάζει την υπόθεση των υποκλοπών. Η Εισαγγελία Πρωτοδικών διενεργεί… Υποκλοπές: Προκαταρκτική εξέταση από την Εισαγγελία για την άρνηση κατάθεσης του Γρηγόρη Δημητριάδη - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Φωτιά σε μονοκατοικία στο Μαρκόπουλο Αττικής – Επιχειρεί η Πυροσβεστική",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/fotia-se-monokatoikia-sto-markopoulo-attikis-epixeirei-i-pyrosvestiki/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T12:50:32+00:00",
+          "summary": "Πυρκαγιά ξέσπασε σε ισόγεια μονοκατοικία επί της οδού Ευάγγελου Πίντζου, στο Μαρκόπουλο Αττικής. Σύμφωνα με την Πυροσβεστική, η φωτιά εκδηλώθηκε περίπου στις 14:00, ενώ δεν υπάρχουν αναφορές για εγκλωβισμένα άτομα. Για την κατάσβεσή της κινητοποιήθηκαν 10 πυροσβέστες με τέσσερα οχήματα. Σημειώνεται ότι για τη διερεύνηση των αιτιών εκδήλωσης της πυρκαγιάς κινητοποιήθηκε το Ανακριτικό Κλιμάκιο…"
+        },
+        {
+          "title": "Claude: Το κρυφό εργαλείο της Anthropic που μπορούσε να παρακολουθεί τους χρήστες",
+          "url": "https://www.kathimerini.gr/life/technology/564682270/claude-to-kryfo-ergaleio-tis-anthropic-poy-mporoyse-na-parakoloythei-toys-christes/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T12:20:24+00:00",
+          "summary": "Το λογισμικό μπορούσε να ελέγχει τις ρυθμίσεις ασφαλείας των υπολογιστών και να καταγράφει ακόμη και τις κινήσεις του ποντικιού μέσα στην εφαρμογή."
+        },
+        {
+          "title": "Συνεργασία More.com και Vodafone: Φέτος τα Χριστούγεννα, τα καλύτερα τα ζεις 1+1",
+          "url": "https://www.tovima.gr/2026/12/29/market/synergasia-more-com-kai-vodafone-fetos-ta-xristougenna-ta-kalytera-ta-zeis-11/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T12:59:26+00:00",
+          "summary": "Οι συνδρομητές της Vodafone απολαμβάνουν 2 εισιτήρια στην τιμή του 1 σε επιλεγμένες χριστουγεννιάτικες παραστάσεις, συναυλίες και παιδικά θεάματα, αποκλειστικά στο More.com."
+        },
+        {
+          "title": "Φωτιά σε μονοκατοικία στο Μαρκόπουλο",
+          "url": "https://www.efsyn.gr/ellada/1539956/fotia-se-monokatoikia-sto-markopoylo/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T12:46:52+00:00",
+          "summary": "Σύμφωνα με την Πυροσβεστική η φωτιά εκδηλώθηκε περίπου στις 14:00 και δεν υπάρχουν αναφορές για εγκλωβισμένους."
+        },
+        {
+          "title": "Όλο το Βατικανό ασχολείται με τον «Μαξ», το αξιαγάπητο κουτάβι που προσφέρθηκε στον πάπα Λέοντα",
+          "url": "https://www.naftemporiki.gr/kosmos/2209552/olo-to-vatikano-ascholeitai-me-ton-max-to-axiagapito-koytavi-poy-prosferthike-ston-papa-leonta/?utm_source=rss&utm_medium=rss&utm_campaign=olo-to-vatikano-ascholeitai-me-ton-max-to-axiagapito-koytavi-poy-prosferthike-ston-papa-leonta",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T12:56:17+00:00",
+          "summary": "Το Βατικανό έδωσε στη δημοσιότητα φωτογραφίες του Μαξ, του κουταβιού ράτσας Τσόου Τσόου που προσφέρθηκε στον πάπα Λέοντα ΙΔ’, να κάνει βόλτες στους γραφικούς κήπους της πόλης-κράτους. Το επίσημο μέσο… Όλο το Βατικανό ασχολείται με τον «Μαξ», το αξιαγάπητο κουτάβι που προσφέρθηκε στον πάπα Λέοντα - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Γέφυρα Ρίου – Αντιρρίου: «Παγώνουν» τα διόδια για τα ΙΧ την Πρωτοχρονιά – Καθοριστικό το πρώτο τρίμηνο του 2027",
+          "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/patra/gefyra-riou-antirriou-pagonoun-ta-diodia-gia-ta-ix-tin-protoxronia-kathoristiko-to-proto-trimino-tou-2027/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T12:36:16+00:00",
+          "summary": "Σε αντίθεση με τις αυξήσεις που έρχονται στα διόδια των αυτοκινητοδρόμων σε όλη τη χώρα από την 1η Ιανουαρίου 2027, αμετάβλητο παραμένει το κόστος διέλευσης για τα επιβατικά Ι.Χ. στη γέφυρα Ρίου – Αντιρρίου. Η απόφαση αφορά τη συντριπτική πλειονότητα των διερχόμενων οχημάτων, καθώς, σύμφωνα με την ετήσια έκθεση λειτουργίας της Γέφυρας για το 2025, ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "Ράδιο «Κ»: Από το Aουσβιτς στο μέτωπο του εμφυλίου",
+          "url": "https://www.kathimerini.gr/visual/podcasts/564682282/apo-to-aoysvits-sto-metopo-toy-emfylioy/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T12:19:14+00:00",
+          "summary": "Ο Ηλίας Μαγκλίνης μιλάει στον Νότη Παπαδόπουλο για το τελευταίο βιβλίο του."
+        },
+        {
+          "title": "Θεσσαλονίκη: Συλλήψεις για παράνομα «φρουτάκια» – Έρευνες σε όλη τη χώρα",
+          "url": "https://www.tovima.gr/2026/12/29/society/thessaloniki-syllipseis-gia-paranoma-froutakia-ereynes-se-oli-ti-xora/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T12:57:15+00:00",
+          "summary": "Οι συλληφθέντες για τα παράνομα «φρουτάκια» στη Θεσσαλονίκη αντιμετωπίζουν ποινή κάθειρξης 10 ετών και χρηματικό πρόστιμο από 50.000 έως 700.000 ευρώ."
+        },
+        {
+          "title": "Τσουκαλάς σε Κυρανάκη για το Predator: «Είναι τρομοκράτες οι υπουργοί και οι σύζυγοί τους;»",
+          "url": "https://www.efsyn.gr/politiki/1539949/tsoykalas-se-kyranaki-gia-to-predator-einai-tromokrates-oi-ypoyrgoi-kai-oi-syzygoi-toys/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T12:44:09+00:00",
+          "summary": "Σφοδρή επίθεση στον γραμματέα της Νέας Δημοκρατίας, Κωνσταντίνο Κυρανάκη, εξαπολύει ο εκπρόσωπος Τύπου του ΠΑΣΟΚ, Κώστας Τσουκαλάς, με αφορμή τις δηλώσεις του στον ΣΚΑΪ για τις παρακολουθήσεις, αντιπαραβάλλοντας την αναφορά του στην αντιμετώπιση της τρομοκρατίας με την υπόθεση των παρακολουθήσεων κυβερνητικών στελεχών και συγγενικών τους προσώπων με το Predator. «Ο γραμματέας της Νέας…"
+        },
+        {
+          "title": "Τσουκαλάς κατά Κυρανάκη: Το τερμάτισε – Ταύτισε τους υπουργούς της Νέας Δημοκρατίας με …τρομοκράτες",
+          "url": "https://www.naftemporiki.gr/politics/2209544/tsoykalas-kata-kyranaki-to-termatise-taytise-toys-ypoyrgoys-tis-neas-dimokratias-me-tromokrates/?utm_source=rss&utm_medium=rss&utm_campaign=tsoykalas-kata-kyranaki-to-termatise-taytise-toys-ypoyrgoys-tis-neas-dimokratias-me-tromokrates",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T12:44:33+00:00",
+          "summary": "«Ο γραμματέας της Νέας Δημοκρατίας, Κώστας Κυρανάκης σήμερα το τερμάτισε. Ταύτισε τους υπουργούς της Νέας Δημοκρατίας με …τρομοκράτες», σημειώνει σε δήλωσή του ο εκπρόσωπος Τύπου του ΠΑΣΟΚ-Κινήματος Αλλαγής, Κώστας Τσουκαλάς.… Τσουκαλάς κατά Κυρανάκη: Το τερμάτισε – Ταύτισε τους υπουργούς της Νέας Δημοκρατίας με …τρομοκράτες - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Ολλανδία: Τρεις τράπεζες αναστέλλουν διαδικτυακές υπηρεσίες λόγω κυβερνοαπειλών",
+          "url": "https://www.ertnews.gr/eidiseis/diethni/ollandia-treis-trapezes-anastelloun-diadiktyakes-ypiresies-logo-kyvernoapeilon/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T12:25:00+00:00",
+          "summary": "Τρεις μεσαίου μεγέθους ολλανδικές τράπεζες ανακοίνωσαν σήμερα ότι ανέστειλαν την πρόσβαση σε ορισμένες από τις διαδικτυακές τους υπηρεσίες λόγω απειλών στον τομέα της κυβερνοασφάλειας. Οι τράπεζες NIBC και Ayvens Bank ανακοίνωσαν ότι απέκλεισαν την πρόσβαση στις πλατφόρμες αποταμιευτικών λογαριασμών, σε μια προσπάθεια να αποτρέψουν ενδεχόμενα προβλήματα ασφαλείας, εν μέσω αυξημένης, όπως τη…"
+        },
+        {
+          "title": "Κούβα: Τουλάχιστον δύο κτίρια καταστράφηκαν από το πλήγμα των ΗΠΑ στην Αβάνα",
+          "url": "https://www.kathimerini.gr/world/564682288/koyva-toylachston-dyo-ktiria-katastrafikan-apo-to-pligma-ton-ipa-stin-avana/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T12:17:41+00:00",
+          "summary": "Δύο κτίρια μοιάζουν να έχουν ισοπεδωθεί σε εικόνα που ελήφθη στις 28 Δεκεμβρίου λίγο μετά τις 18:00 ώρα Ελλάδας, σε σύγκριση με πιο πρόσφατη λήψη υψηλής ευκρίνειας του Planet Labs PBC με ημερομηνία 24 Αυγούστου."
+        },
+        {
+          "title": "Βουλή: Τροπολογίες της νύχτας και του «ποδαριού» – Ασχετες με τον νόμο οι 3 στις 4",
+          "url": "https://www.tovima.gr/2026/12/29/politics/vouli-tropologies-tis-nyxtas-kai-tou-podariou-asxetes-me-ton-nomo-oi-3-stis-4/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T12:41:11+00:00",
+          "summary": "Σύμφωνα με το ΚΕΦΙΜ μειώθηκαν, μεν, οι τροπολογίες το 2026 αλλά οι παθογένειες επιμένουν - Τι αποκαλύπτουν τα γραφήματα"
+        },
+        {
+          "title": "Η Κούβα ήταν και θα είναι παράδειγμα αξιοπρέπειας των λαών",
+          "url": "https://www.efsyn.gr/stiles/1539683/i-koyva-itan-kai-tha-einai-paradeigma-axioprepeias-ton-laon/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T12:41:44+00:00",
+          "summary": "Είναι εκπληκτική η σιωπή-συνενοχή της ελληνικής κυβέρνησης και της ηγεσίας της Ε.Ε. που ανέχονται και έμμεσα και στηρίζουν τέτοια εγκλήματα σε βάρος κυρίαρχων χωρών και λαών, ενώ ταυτόχρονα συνεχώς επικαλούνται την τήρηση του διεθνούς δικαίου"
+        },
+        {
+          "title": "NYT: Το Ιράν δημιούργησε νέες διαδρομές μέσω Ιράκ και Συρίας για τη μεταφορά όπλων προς τη Χεζμπολάχ",
+          "url": "https://www.naftemporiki.gr/kosmos/2209538/nyt-to-iran-dimioyrgise-nees-diadromes-meso-irak-kai-syrias-gia-ti-metafora-oplon-pros-ti-chezmpolach/?utm_source=rss&utm_medium=rss&utm_campaign=nyt-to-iran-dimioyrgise-nees-diadromes-meso-irak-kai-syrias-gia-ti-metafora-oplon-pros-ti-chezmpolach",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T12:38:34+00:00",
+          "summary": "Το Ιράν δημιούργησε νέες χερσαίες οδούς για τη διακίνηση όπλων προς τη Χεζμπολάχ, μετά την πτώση του Μπασάρ αλ Άσαντ στη Συρία τον Δεκέμβριο του 2024, σύμφωνα με τους New… NYT: Το Ιράν δημιούργησε νέες διαδρομές μέσω Ιράκ και Συρίας για τη μεταφορά όπλων προς τη Χεζμπολάχ - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "ΚΚΕ: Αδιανόητο η κυβέρνηση να επικαλείται την «ατομική ευθύνη» για να κρύψει τις ελλείψεις στο δημόσιο σύστημα υγείας",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/politiki/kke-adianoito-i-kyvernisi-na-epikaleitai-tin-atomiki-eythyni-gia-na-krypsei-tis-elleipseis-sto-dimosio-systima-ygeias/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T12:11:14+00:00",
+          "summary": "Στο θέμα τη έξαρσης της γρίπης και του κορονοϊού, σχολιάζοντας και τις δηλώσεις που έκανε ο υπουργός Υγείας Άδωνις Γεωργιάδης, αναφέρεται το ΚΚΕ με ανακοίνωσή του. Όπως αναφέρει χαρακτηριστικά: «Η αναμενόμενη εποχική έξαρση της γρίπης και του κορονοϊού ήταν αρκετή για να καταρρεύσει το κυβερνητικό αφήγημα για το “καλύτερο ΕΣΥ όλων των εποχών”. Όσο “αδιανόητη”, ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "Πέθανε ο Γουέιντ Μόροου του «Yellowstone», Μάρλιν «Μπουτς» Σάδερλαντ",
+          "url": "https://www.kathimerini.gr/culture/cinema/564682285/pethane-o-goyeint-morooy-toy-yellowstone-marlin-mpoyts-saderlant/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T12:17:28+00:00",
+          "summary": "Ο ηθοποιός έφυγε από τη ζωή σε ηλικία 80 ετών, ανήμερα των Χριστουγέννων."
+        },
+        {
+          "title": "ΗΠΑ: Μετά την Κούβα, ποιος; Τι κρύβει το «Δόγμα Ντονρόε», ο ρόλος Ρωσίας, Κίνας",
+          "url": "https://www.tovima.gr/2026/12/29/world/ipa-meta-tin-kouva-poios-ti-kryvei-to-dogma-ntonroe-o-rolos-rosias-kinas/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T12:05:31+00:00",
+          "summary": "Το κρίσιμο ερώτημα για την επόμενη ημέρα στην Καραϊβική, οι διεθνείς αλλά και οι πιέσεις εκ των έσω, ο ρόλος Ρωσίας - Κίνας"
+        },
+        {
+          "title": "Οι κουβανικές αρχές συνέλαβαν τον αντιφρονούντα Μανουέλ Κουέστα Μορούα λίγες ώρες μετά την επίθεση των ΗΠΑ",
+          "url": "https://www.efsyn.gr/kosmos/1539818/oi-koyvanikes-arhes-synelavan-ton-antifronoynta-manoyel-koyesta-moroya-liges-ores-meta-tin-epithesi-ton-ipa/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T12:22:03+00:00",
+          "summary": "Συνελήφθη από πράκτορες ασφαλείας στην κατοικία του στο Αλαμάρ."
+        },
+        {
+          "title": "Pernod Ricard: Σε επιφυλακή ο παραγωγός του Havana Club μετά τα αμερικανικά πλήγματα",
+          "url": "https://www.naftemporiki.gr/finance/world/2209542/pernod-ricard-se-epifylaki-o-paragogos-toy-havana-club-meta-ta-amerikanika-pligmata/?utm_source=rss&utm_medium=rss&utm_campaign=pernod-ricard-se-epifylaki-o-paragogos-toy-havana-club-meta-ta-amerikanika-pligmata",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T12:35:51+00:00",
+          "summary": "Η Pernod Ricard, παρασκευάστρια εταιρία του Havana Club, ανακοίνωσε σήμερα ότι «παρακολουθεί στενά» την κατάσταση στην Κούβα μετά τα αμερικανικά πλήγματα κατά του νησιού. Η Pernod Ricard από τη δεκαετία… Pernod Ricard: Σε επιφυλακή ο παραγωγός του Havana Club μετά τα αμερικανικά πλήγματα - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Μητσοτάκης: Η Ελλάδα πρωταγωνιστεί στο να υπάρξει ενιαίο ευρωπαϊκό πλαίσιο κανόνων για την πρόσβαση ανηλίκων στα μέσα κοινωνικής δικτύωσης",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/politiki/mitsotakis-i-ellada-protagonistei-sto-na-yparksei-eniaio-eyropaiko-plaisio-kanonon-gia-tin-prosvasi-anilikon-sta-mesa-koinonikis-diktyosis/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T11:53:33+00:00",
+          "summary": "Συμμετοχή σε πάνελ είχε ο πρωθυπουργός Κυριάκος Μητσοτάκης, στα πλαίσια της παρουσίασης της φιλοσοφίας της εκστρατείας ενημέρωσης «Gen-Free-Greece», με αντικείμενο την εφαρμογή του ορίου ηλικίας των 15 ετών για τα μέσα κοινωνικής δικτύωσης από την 1η Ιανουαρίου του 2027. Ο πρωθυπουργός Κυριάκος Μητσοτάκης ανέφερε μεταξύ άλλων ότι «η προσπάθεια των γονέων να βάζουν όρια στα ... Περισσότερα…"
+        },
+        {
+          "title": "Εκρηξη βλήματος κοντά σε τάνκερ στα ανοικτά του Ιράκ",
+          "url": "https://www.kathimerini.gr/world/564682255/ekrixi-vlimatos-konta-se-tanker-sta-anoikta-toy-irak/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T12:04:40+00:00",
+          "summary": "Εκρηξη βλήματος σημειώθηκε κοντά στη δεξιά πλευρά δεξαμενόπλοιου, σε απόσταση 42 ναυτικών μιλίων νότια της περιοχής Αλ Φάου του Ιράκ, σύμφωνα με ανακοίνωση της υπηρεσίας Ναυτιλιακών Εμπορικών Επιχειρήσεων του Ηνωμένου Βασιλείου (UKMTO)."
+        },
+        {
+          "title": "Στάθμιση",
+          "url": "https://www.tovima.gr/2026/12/29/opinions/stathmisi/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T12:00:01+00:00",
+          "summary": "Αυτή η συνεχής κι επαναλαμβανόμενη ενασχόληση με τον εκλογικό νόμο θα πρέπει κάποτε να τελειώσει. Δεν γίνεται οι κανόνες του παιχνιδιού να μεταβάλλονται κατά τη διάρκεια του παιχνιδιού. Ούτε φυσικά να μετατρέπουμε τους κανόνες του παιχνιδιού σε παιχνίδι."
+        },
+        {
+          "title": "Τα σημερινά κινήματα και ο Μάης του ’68",
+          "url": "https://www.efsyn.gr/stiles/1539716/ta-simerina-kinimata-kai-o-mais-toy-68/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T12:16:56+00:00",
+          "summary": "Στις σημερινές δυστοπικές συνθήκες τα παλιά συνθήματα των αναρχικών και οι θεωρητικές ακροβασίες των καταστασιακών δεν έχουν τόπο"
+        },
+        {
+          "title": "Κούβα: Συνελήφθη ο Μανουέλ Κουέστα Μορούα, εμβληματική προσωπικότητα της αντιπολίτευσης",
+          "url": "https://www.naftemporiki.gr/kosmos/2209540/koyva-synelifthi-o-manoyel-koyesta-moroya-emvlimatiki-prosopikotita-tis-antipoliteysis/?utm_source=rss&utm_medium=rss&utm_campaign=koyva-synelifthi-o-manoyel-koyesta-moroya-emvlimatiki-prosopikotita-tis-antipoliteysis",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T12:30:46+00:00",
+          "summary": "Οι αρχές της Κούβας συνέλαβαν στην Αβάνα τον ιστορικό Μανουέλ Κουέστα Μορούα, εμβληματική προσωπικότητα της κουβανικής αντιπολίτευσης, λίγο μετά τη χθεσινή αμερικανική επίθεση κατά στρατιωτικών εγκαταστάσεων στο λιμάνι της πρωτεύουσας,… Κούβα: Συνελήφθη ο Μανουέλ Κουέστα Μορούα, εμβληματική προσωπικότητα της αντιπολίτευσης - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Αποκαταστάθηκε η κυκλοφορία στη Γραμμή 1 του ΗΣΑΠ μετά την πτώση ηλικιωμένου στις γραμμές στον σταθμό Άγιος Ελευθέριος",
+          "url": "https://www.ertnews.gr/roi-idiseon/apokatastathike-i-kykloforia-sti-grammi-1-tou-isap-meta-tin-ptosi-ilikiomenou-stis-grammes-ston-stathmo-agios-eleytherios/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T11:51:13+00:00",
+          "summary": "Προσωρινή τροποποίηση στην κυκλοφορία της Γραμμής 1 του Μετρό (ΗΣΑΠ), σημειώθηκε το μεσημέρι της Τρίτης, 29 Δεκεμβρίου 2026, έπειτα από πτώση ηλικιωμένου άνδρα στις γραμμές του σταθμού Άγιος Ελευθέριος. Σύμφωνα με τις πρώτες πληροφορίες, ο 96χρονος ημεδαπός αισθάνθηκε αδιαθεσία, με αποτέλεσμα να χάσει την ισορροπία του και να πέσει στις γραμμές. Το Κέντρο Επιχειρήσεων του ... Περισσότερα…"
+        },
+        {
+          "title": "Ο Τραμπ «είχε όρεξη για αίμα»: Το παρασκήνιο πίσω από την επίθεση στην Κούβα",
+          "url": "https://www.kathimerini.gr/world/564682022/o-tramp-eiche-orexi-gia-aima-to-paraskinio-piso-apo-tin-epithesi-stin-koyva/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T12:02:36+00:00",
+          "summary": "Ο Ντόναλντ Τραμπ διέταξε την πρώτη στην ιστορία πυραυλική επίθεση κατά της Κούβας για πολλούς λόγους, αλλά ένας φαίνεται να υπερισχύει όλων των άλλων: επειδή μπορούσε, σχολιάζει το Axios. Τι ανέφεραν συνομιλητές του Αμερικανού προέδρου στο αμερικανικό μέσο."
+        },
+        {
+          "title": "Κουβανός πρέσβης στην Αθήνα: Απαράδεκτη επίθεση ενάντια στην εθνική κυριαρχία",
+          "url": "https://www.tovima.gr/2026/12/29/diplomatia/kouvanos-presvis-stin-athina-aparadekti-epithesi-enantia-stin-ethniki-kyriarxia/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T11:46:02+00:00",
+          "summary": "Η επίθεση των ΗΠΑ κατά της Κούβας συνιστά κατάφωρη παραβίαση του διεθνούς δικαίου δήλωσε ο πρέσβης της Κούβας στην Αθήνα"
+        },
+        {
+          "title": "Μέγαρο Μουσικής και Εθνική Λυρική Σκηνή: Ο Καραγκιόζης συναντά το ρεμπέτικο ή και τον Βέρντι!",
+          "url": "https://www.efsyn.gr/tehnes/1539704/megaro-moysikis-kai-ethniki-lyriki-skini-o-karagkiozis-synanta-to-rempetiko-i-kai-ton-vernti/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T12:16:32+00:00",
+          "summary": "Δύο χριστουγεννιάτικες παραστάσεις κατάλληλες για μικρούς και μεγάλους φέρνουν τον διαχρονικό ήρωα του θεάτρου σκιών στη σύγχρονη εποχή, με το ταλέντο του καραγκιοζοπαίχτη Ηλία Καρελλά στη μία περίπτωση και μ’ αυτό του ομοτέχνου του, Αλέξανδρου Μελισσηνού, και του κωμικού, σκηνοθέτη και λιμπρετίστα Δημήτρη Δημόπουλου στην άλλη"
+        },
+        {
+          "title": "Υδρογονάνθρακες: Τα νέα δεδομένα – Τι σημαίνει η έξοδος της ExxonMobil από την παραχώρηση «Νοτιοδυτικά Κρήτης»",
+          "url": "https://www.naftemporiki.gr/finance/economy/2209451/ydrogonanthrakes-ta-nea-dedomena-ti-simainei-i-exodos-tis-exxonmobil-apo-tin-parachorisi-notiodytika-kritis/?utm_source=rss&utm_medium=rss&utm_campaign=ydrogonanthrakes-ta-nea-dedomena-ti-simainei-i-exodos-tis-exxonmobil-apo-tin-parachorisi-notiodytika-kritis",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T12:27:27+00:00",
+          "summary": "Τα βλέμματα στο Μπλοκ 2 του βορειοδυτικού Ιονίου και την προγραμματισμένη για τον Απρίλιο ερευνητική γεώτρηση στρέφει με ακόμα μεγαλύτερη ένταση η αποχώρηση της ExxonMobil από την παραχώρηση «Νοτιοδυτικά Κρήτης»,… Υδρογονάνθρακες: Τα νέα δεδομένα – Τι σημαίνει η έξοδος της ExxonMobil από την παραχώρηση «Νοτιοδυτικά Κρήτης» - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Παπαστεργίου: Πώς θα γίνεται το μπλόκο στα social media για τους κάτω των 15 – Από 1η Ιανουαρίου η ευθύνη στις πλατφόρμες",
+          "url": "https://www.ertnews.gr/eidiseis/ellada/politiki/papastergiou-pos-tha-ginetai-to-mploko-sta-social-media-gia-tous-kato-ton-15-apo-1i-ianouariou-i-eythyni-stis-platformes/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T11:44:23+00:00",
+          "summary": "Τον τρόπο με τον οποίο θα εφαρμοστεί από την 1η Ιανουαρίου η απαγόρευση πρόσβασης στα μέσα κοινωνικής δικτύωσης για παιδιά κάτω των 15 ετών παρουσίασε ο υπουργός Ψηφιακής Διακυβέρνησης, Δημήτρης Παπαστεργίου, ξεκαθαρίζοντας ότι την ευθύνη για την τήρηση της νέας νομοθεσίας αναλαμβάνουν οι ίδιες οι ψηφιακές πλατφόρμες και όχι οι γονείς. «Από την 1η Ιανουαρίου ... Περισσότερα www.ertnews.gr"
+        },
+        {
+          "title": "Σκίτσο του Ανδρέα Πετρουλάκη (29/12/26)",
+          "url": "https://www.kathimerini.gr/opinion/sketches/564681995/skitso-toy-andrea-petroylaki-29-12-26/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T12:00:00+00:00",
+          "summary": ""
+        },
+        {
+          "title": "To cocktail party του Αθηναγόρα Κωστάκου",
+          "url": "https://www.tovima.gr/2026/12/29/elliniki-kouzina/to-cocktail-party-tou-athinagora-kostakou/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T11:43:45+00:00",
+          "summary": "Ένα cocktail party με μικρά πιάτα και μεγάλες γεύσεις. Ο σεφ Αθηναγόρας Κωστάκος μας προτείνει το δικό του ιδανικό μενού."
+        },
+        {
+          "title": "Μητσοτάκης: Οι άγριοι καβγάδες με τον γιο του για το PlayStation – «Η σύζυγός μου το πέταξε από το παράθυρο»",
+          "url": "https://www.efsyn.gr/politiki/1539802/mitsotakis-oi-agrioi-kavgades-me-ton-gio-toy-gia-to-playstation-i-syzygos-moy-to-petaxe-apo-to-parathyro/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T12:14:26+00:00",
+          "summary": "Ο πρωθυπουργός μοιράστηκε αυτή την οικογενειακή ιστορία, κατά την παρουσίαση της εκστρατείας Gen-Free Greece για το ηλικιακό όριο των 15 ετών στα social media."
+        },
+        {
+          "title": "Κούβα: Τρία κρίσιμα ερωτήματα μετά τα αμερικανικά πλήγματα",
+          "url": "https://www.naftemporiki.gr/kosmos/2209489/koyva-tria-krisima-erotimata-meta-ta-amerikanika-pligmata/?utm_source=rss&utm_medium=rss&utm_campaign=koyva-tria-krisima-erotimata-meta-ta-amerikanika-pligmata",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T12:24:46+00:00",
+          "summary": "Τρία μεγάλα ερωτήματα ανακύπτουν μετά τη στρατιωτική επιχείρηση των ΗΠΑ κατά της Κούβας, καθώς παραμένει ασαφές τόσο το εύρος των επόμενων κινήσεων της Ουάσιγκτον όσο και ο τελικός στόχος της… Κούβα: Τρία κρίσιμα ερωτήματα μετά τα αμερικανικά πλήγματα - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Ξενάκης στο ΕΡΤnews Radio 105,8: Πρόληψη και θωράκιση των συστημάτων οι πιο αποτελεσματικές λύσεις για την κυβερνοασφάλεια",
+          "url": "https://www.ertnews.gr/roi-idiseon/ksenakis-sto-ertnews-radio-105-8-prolipsi-kai-thorakisi-ton-systimaton-oi-pio-apotelesmatikes-lyseis-gia-tin-kyvernoasfaleia/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T11:43:49+00:00",
+          "summary": "Τους κινδύνους που κρύβονται πίσω από τις αλλεπάλληλες κυβερνοεπιθέσεις σε επιχειρήσεις, τράπεζες και δημόσιους οργανισμούς, αλλά και τον τρόπο με τον οποίο τα προσωπικά δεδομένα των πολιτών μπορούν να αξιοποιηθούν από κακόβουλους χρήστες, ανέλυσε ο Χρήστος Ξενάκης, καθηγητής στο Τμήμα Ψηφιακών Συστημάτων του Πανεπιστημίου Πειραιά μιλώντας για την έξαρση του κυβερνοεγκλήματος στην εκπομπή «Ναι,…"
+        },
+        {
+          "title": "Στο τραπέζι με τον Χάρι Πότερ: 8 συνταγές που μπορούν να φτιάξουν ακόμη και οι Μαγκλ",
+          "url": "https://www.kathimerini.gr/k/gastronomos/564679750/sto-trapezi-me-ton-chari-poter-8-syntages-poy-mporoyn-na-ftiaxoyn-akomi-kai-oi-magkl/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T12:00:00+00:00",
+          "summary": "Βουτυρόμπιρα στα «Τρία Σκουπόξυλα», παγωτό στη Διαγώνιο Αλέα και μια θέση στο τραπέζι της μαμάς του Ρον. Θυμόμαστε όλα όσα λιγουρευτήκαμε στα βιβλία και στις ταινίες του Χάρι Πότερ και φτιάχνουμε μερικά από αυτά στην κουζίνα μας."
+        },
+        {
+          "title": "Ευανθία Ρεμπούτσικα: «Η μουσική χρειάζεται την έκπληξη, όχι τον αλγόριθμο»",
+          "url": "https://www.tovima.gr/2026/12/29/culture/eyanthia-rempoutsika-i-mousiki-xreiazetai-tin-ekpliksi-oxi-ton-algorithmo/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T11:26:50+00:00",
+          "summary": "Από τον κινηματογράφο του πατέρα της στην Κάτω Αχαΐα μέχρι τον Μουσικό Αύγουστο του Χατζιδάκι, η Ευανθία Ρεμπούτσικα μιλά στο «Βήμα» για τις μουσικές της ρίζες, την παράδοση που αναπνέει, τον κοσμοπολιτισμό χωρίς βάθος και τον αλγόριθμο που αποφασίζει τι θα ακούσουμε. Λίγο πριν από τις συναυλίες «Μια Γιορτή, Μια Ευχή» στον Ελληνικό Κόσμο."
+        },
+        {
+          "title": "Τσουκαλάς: Το Predator ήταν το εργαλείο του «επιτελικού κράτους» και της «Μαξίμου Α.Ε.»",
+          "url": "https://www.efsyn.gr/politiki/1539800/tsoykalas-to-predator-itan-to-ergaleio-toy-epitelikoy-kratoys-kai-tis-maximoy-a-e/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T12:13:17+00:00",
+          "summary": "«Ας συνεννοηθούν στην κυβέρνηση για το σκάνδαλο των παράνομων παρακολουθήσεων, γιατί ο ένας διαψεύδει τον άλλον και εκτίθενται»."
+        },
+        {
+          "title": "Μπέρναμ: Δεν έχουμε δει στοιχεία που να δικαιολογούν δράση των ΗΠΑ στην Κούβα",
+          "url": "https://www.naftemporiki.gr/kosmos/2209536/mpernam-den-echoyme-dei-stoicheia-poy-na-dikaiologoyn-drasi-ton-ipa-stin-koyva/?utm_source=rss&utm_medium=rss&utm_campaign=mpernam-den-echoyme-dei-stoicheia-poy-na-dikaiologoyn-drasi-ton-ipa-stin-koyva",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T12:20:48+00:00",
+          "summary": "«Δεν έχουμε δει στοιχεία που να δικαιολογούν δράση των ΗΠΑ στην Κούβα και δεν μπορούμε να τη στηρίξουμε», αναφέρει ο Βρετανός πρωθυπουργός Άντι Μπέρναμ. «Εστιάζουμε στην αποκλιμάκωση και τη διπλωματία,… Μπέρναμ: Δεν έχουμε δει στοιχεία που να δικαιολογούν δράση των ΗΠΑ στην Κούβα - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Τουσκ: Ερευνητές επιβεβαίωσαν ότι ο drone που κατέπεσε στην Πολωνία ήταν ρωσικό",
+          "url": "https://www.ertnews.gr/eidiseis/tousk-ereynites-epivevaiosan-oti-o-drone-pou-katepese-stin-polonia-itan-rosiko/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T11:42:30+00:00",
+          "summary": "Πολωνοί ερευνητές επιβεβαίωσαν ότι ένα μη επανδρωμένο αεροσκάφος (drone) που κατέπεσε στην Πολωνία την περίοδο των Χριστουγέννων ήταν ρωσικό, δήλωσε την Τρίτη (29/12), ο πρωθυπουργός Ντόναλντ Τουσκ, κάτι που η Ρωσία έχει αρνηθεί. Ένα drone παραβίασε τον πολωνικό εναέριο χώρο το Σάββατο, δήλωσε ο πολωνικός στρατός, εν μέσω κλιμάκωσης της έντασης στην ανατολική πτέρυγα του ... Περισσότερα…"
+        },
+        {
+          "title": "Σκίτσο του Ηλία Μακρή (29/12/26)",
+          "url": "https://www.kathimerini.gr/opinion/sketches/564681977/skitso-toy-ilia-makri-29-12-26/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T11:59:00+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Αρχή για το Ξέπλυμα: Αδήλωτα 10 εκατ. σε 40 υποθέσεις – Οι εμπλεκόμενοι",
+          "url": "https://www.tovima.gr/2026/12/29/society/sta-dixtya-tis-arxis-gia-to-kseplyma-saranta-ypotheseis-gia-adiloti-periousia-ano-ton-10-ekat-eyro/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T11:11:25+00:00",
+          "summary": "«Λαβράκια» άνω των 10 εκατ. ευρώ έβγαλαν οι έλεγχοι την τελευταία τριετία - Στο μικροσκόπιο δημόσιοι υπάλληλοι, ελεγκτές δόμησης και τέσσερις διαιτητές."
+        },
+        {
+          "title": "Πρέσβης της Κούβας στην Αθήνα: Ο λαός μας δεν απειλεί κανέναν – Θέλουν να καταστρέψουν το παράδειγμα της χώρας μας",
+          "url": "https://www.efsyn.gr/kosmos/1539793/presvis-tis-koyvas-stin-athina-o-laos-mas-den-apeilei-kanenan-theloyn-na-katastrepsoyn-to-paradeigma-tis-horas-mas/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T12:08:44+00:00",
+          "summary": "Για απαράδεκτη, απρόκλητη και αδικαιολόγητη παραβίαση της εθνικής κυριαρχίας της Κούβας και του διεθνούς δικαίου μίλησε ο Κουβανός πρέσβης στην Ελλάδα, Αραμίς Φουέντε Ερνάντες, κατά τη διάρκεια συνέντευξης Τύπου που παραχώρησε το πρωί της Τρίτης (29/12), στην πρεσβεία της χώρας στη Φιλοθέη. Με αυστηρή και μετρημένη γλώσσα, ο έμπειρος Κουβανός διπλωμάτης έκανε λόγο για «γελοίο […]"
+        },
+        {
+          "title": "Υεμένη: Τουλάχιστον 28 νεκροί από βομβαρδισμό της Σαουδικής Αραβίας στη Μόκα",
+          "url": "https://www.naftemporiki.gr/kosmos/2209533/yemeni-toylachiston-28-nekroi-apo-vomvardismo-tis-saoydikis-aravias-sti-moka/?utm_source=rss&utm_medium=rss&utm_campaign=yemeni-toylachiston-28-nekroi-apo-vomvardismo-tis-saoydikis-aravias-sti-moka",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T12:18:05+00:00",
+          "summary": "Τουλάχιστον 28 νεκροί είναι ο απολογισμός αεροπορικού βομβαρδισμού στην πόλη Μόκα της Υεμένης, τον οποίο το υπουργείο Υγείας των Χούθι απέδωσε στη Σαουδική Αραβία. Άλλοι 12 άνθρωποι τραυματίστηκαν και οι… Υεμένη: Τουλάχιστον 28 νεκροί από βομβαρδισμό της Σαουδικής Αραβίας στη Μόκα - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        },
+        {
+          "title": "Nvidia: Η Σιγκαπούρη είναι η πρώτη χώρα που πάει την εταιρεία Megaspeed στα δικαστήρια για την υπόθεση των τσιπ",
+          "url": "https://www.ertnews.gr/eidiseis/nvidia-i-sigkapouri-einai-i-proti-xora-pou-paei-tin-etaireia-megaspeed-sta-dikastiria-gia-tin-ypothesi-ton-tsip/",
+          "source": "ertnews.gr",
+          "published": "2026-12-29T11:36:15+00:00",
+          "summary": "Η Σιγκαπούρη απήγγειλε ποινικές κατηγορίες κατά της Megaspeed, της τεχνολογικής εταιρείας που βρίσκεται στο επίκεντρο του σκανδάλου που εξελίσσεται γύρω από την Nvidia. Η Megaspeed ήταν μια σχετικά άγνωστη εταιρεία με έδρα τη Σιγκαπούρη μέχρι τον Οκτώβριο, όταν αποκαλύφθηκε ότι ο διευθύνων σύμβουλος της Nvidia, Τζένσεν Χουάνγκ, είχε εξωσυζυγική σχέση με πρώην στέλεχος της Megaspeed, η ...…"
+        },
+        {
+          "title": "Επίθεση σε εκκλησία στη Μοζαμβίκη – Ενοπλοι σκότωσαν 34 ανθρώπους",
+          "url": "https://www.kathimerini.gr/world/564682216/epithesi-se-ekklisia-sti-mozamviki-enoploi-skotosan-34-anthropoys/",
+          "source": "ΡΟΗ ΕΙΔΗΣΕΩΝ",
+          "published": "2026-12-29T11:51:37+00:00",
+          "summary": "Η Μοζαμβίκη αντιμετωπίζει από το 2017 εξέγερση που συνδέεται με το Ισλαμικό Κράτος στη βόρεια επαρχία Κάμπο Ντελγκάντο, η οποία είναι πλούσια σε φυσικό αέριο."
+        },
+        {
+          "title": "Μητσοτάκης: «Οι πλατφόρμες βγάζουν λεφτά από την προσοχή μας, η μάχη με τους κολοσσούς θα κερδηθεί»",
+          "url": "https://www.tovima.gr/2026/12/29/society/live-i-omilia-tou-kyriakou-mitsotaki-stin-parousiasi-tis-ekstrateias-gen-free-greece/",
+          "source": "ΤΟ ΒΗΜΑ",
+          "published": "2026-12-29T11:00:28+00:00",
+          "summary": "Με κεντρικό σύνθημα «Βάζουμε όριο στα social media. Για μια ελεύθερη γενιά», παρουσιάστηκε στο ΚΠΙΣΝ η ενημερωτική εκστρατεία για τον ηλικιακό περιορισμό – Έλεγχος ανά 15 ημέρες στις πλατφόρμες."
+        },
+        {
+          "title": "Παρέμβαση Παυλόπουλου: Κάτω τα χέρια από τον Φυσικό Δικαστή του σκοτεινού σκανδάλου των υποκλοπών από την ΕΥΠ επί εποχής Δημητριάδη-Κοντολέοντος",
+          "url": "https://www.efsyn.gr/politiki/1539779/paremvasi-paylopoyloy-kato-ta-heria-apo-ton-fysiko-dikasti-toy-skoteinoy-skandaloy-ton-ypoklopon-apo-tin-eyp-epi-epohis-dimitriadi-kontoleontos/",
+          "source": "Η Εφημερίδα των Συντακτών",
+          "published": "2026-12-29T12:05:46+00:00",
+          "summary": "Kάτι τέτοιο θα ισοδυναμούσε, και δη από πολλές επόψεις, με αδιανόητο δικαστικό πραξικόπημα το οποίο μόνο σε αδίστακτα δικτατορικά καθεστώτα του απώτερου παρελθόντος ίσως να έχει εμφανισθεί, δηλώνει ο πρώην Πρόεδρος της Δημοκρατίας και ακαδημαΐκός."
+        },
+        {
+          "title": "Ολλανδία: Τρεις τράπεζες διέκοψαν ορισμένες υπηρεσίες τους λόγω απειλών στον κυβερνοχώρο",
+          "url": "https://www.naftemporiki.gr/finance/world/2209535/ollandia-treis-trapezes-diekopsan-orismenes-ypiresies-toys-logo-apeilon-ston-kyvernochoro/?utm_source=rss&utm_medium=rss&utm_campaign=ollandia-treis-trapezes-diekopsan-orismenes-ypiresies-toys-logo-apeilon-ston-kyvernochoro",
+          "source": "Η ΝΑΥΤΕΜΠΟΡΙΚΗ",
+          "published": "2026-12-29T12:17:44+00:00",
+          "summary": "Τρεις μεσαίου μεγέθους ολλανδικές τράπεζες διέκοψαν την πρόσβαση σε ορισμένες από τις διαδικτυακές τους υπηρεσίες λόγω απειλών στον κυβερνοχώρο. Οι πιστωτές NIBC και Ayvens Bank δήλωσαν ότι είχαν αποκλείσει την… Ολλανδία: Τρεις τράπεζες διέκοψαν ορισμένες υπηρεσίες τους λόγω απειλών στον κυβερνοχώρο - Η ΝΑΥΤΕΜΠΟΡΙΚΗ"
+        }
+      ],
+      "failed_feeds": [],
+      "feeds": {
+        "https://www.ertnews.gr/feed/": {
+          "items": 35,
+          "status": "ok",
+          "secs": 0.9
+        },
+        "https://feeds.feedburner.com/kathimerini/DJpy": {
+          "items": 100,
+          "status": "ok",
+          "secs": 0.4
+        },
+        "https://www.tovima.gr/feed/": {
+          "items": 50,
+          "status": "ok",
+          "secs": 0.8
+        },
+        "https://www.efsyn.gr/feed.xml": {
+          "items": 90,
+          "status": "ok",
+          "secs": 1.1
+        },
+        "https://www.naftemporiki.gr/feed/": {
+          "items": 30,
+          "status": "ok",
+          "secs": 0.3
+        }
+      }
+    },
+    "bulgaria": {
+      "items": [
+        {
+          "title": "Шофьор на 20 години загина при катастрофа край Ловеч",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/29/4996523_shofyor_na_20_godini_zagina_pri_katastrofa_krai_lovech/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T13:00:00+00:00",
+          "summary": "Шофьор на 20 години загина при пътен инцидент на първокласния път между София и Варна. Инцидентът е станал в землището на село Сопот, съобщи полицията в Ловеч, цитирана от БТА. Катастрофата е станала около 1:20 ч. на 27 декември на прав..."
+        },
+        {
+          "title": "Интервю | Проф. Михаела Драганска: Силата на българските бизнес лидери е, че успяват въпреки всичко",
+          "url": "https://www.capital.bg/politika_i_ikonomika/obrazovanie/2026/12/29/4996361_intervju_prof_mihaela_draganska_silata_na_bulgarskite/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T12:50:00+00:00",
+          "summary": "Профил Михаела Драганска е професор по маркетинг в LeBow College of Business към университета \"Дрексел\". Тя е и преподавател в програми за висши ръководители, с академичен опит в бизнес училищата на Станфордския университет, Калифорнийския университет в Бъркли (Haas) и Пенсилванския университет (Wharton). Преподавала е в MBA и Executive MBA програми, както и в сертификационни програми за…"
+        },
+        {
+          "title": "Митничари хванаха нож с дръжка от бивна на морж и 51 контрабандни змии",
+          "url": "https://www.mediapool.bg/bulgaria/mitnichari-hvanaha-nozh-s-drazhka-ot-bivna-na-morzh-i-51-kontrabandni-zmii/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-29T12:27:37+00:00",
+          "summary": "Нелегален внос на нож с дръжка от бивна на морж и контрабанда на 51 змии са предотвратили българските митнически служители в рамките на глобалната операция „Тъндър 2026“ срещу трафика на диви животни и незаконната търговия с природни ресурси. При проверка на товарен автомобил, пътуващ от Западна Европа към Близкия изток, служители на отдел „Разузнаване и разследване“ към Териториална дирекция…"
+        },
+        {
+          "title": "27-Year-Old Man Kills Grandmother and Young Cousin in Burgas",
+          "url": "https://www.novinite.com/view_news.php?id=242232",
+          "source": "Novinite.com (Sofia News Agency)",
+          "published": "2026-12-28T19:42:00+00:00",
+          "summary": "A 27-year-old man killed his 76-year-old grandmother and his 9-year-old cousin before taking his own life in Burgas. The incident occurred in the Dolno Ezerovo neighborhood, where three bodies bearing visible signs of violence were discovered in a house on Reka Erma Street. The report of the crime was received at approximately 4:49 p...."
+        },
+        {
+          "title": "Twenty-six EU counties in joint statement on Cuba: Avoid further military action",
+          "url": "https://sofiaglobe.com/2026/12/29/twenty-six-eu-counties-in-joint-statement-on-cuba-avoid-further-military-action/",
+          "source": "The Sofia Globe",
+          "published": "2026-12-28T23:31:58+00:00",
+          "summary": "Twenty-six out of 27 European Union countries – the exception is Slovakia – have joined in a statement on US"
+        },
+        {
+          "title": "Банки в Нидерландия ограничиха онлайн услугите заради кибератака",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/29/4996517_banki_v_niderlandiia_ogranichiha_onlain_uslugite/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T12:57:00+00:00",
+          "summary": "Три средни нидерландски банки ограничиха услугите, за да избегнат кражба на пари и данни на клиентите си. NIBC и Ayvens Bank заявиха, че са спрели достъпа до платформите си за спестовните сметки на около 600 хил. свои клиенти, за да предотвратят..."
+        },
+        {
+          "title": "Тръгва програма за 88 млн. евро за иновационни проекти на бизнеса",
+          "url": "https://www.capital.bg/politika_i_ikonomika/ikonomika/2026/12/29/4996484_trugva_programa_za_88_mln_evro_za_inovacionni_proekti/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T12:36:00+00:00",
+          "summary": "Близо 88 млн. евро са отворени за кандидатстване за технологични и иновативни проекти, съвместно разработени от български компании и научни организации. Финансирането е по процедурата \"Програми за сътрудничество за иновации и трансфер на знания и технологии\" към Министерството на иновациите и дигиталната трансформация. За безвъзмездни средства до 15.3 млн. евро на проект могат да кандидатстват…"
+        },
+        {
+          "title": "Законно ли е американското нападение срещу Куба?",
+          "url": "https://www.mediapool.bg/svyat/zakonno-li-e-amerikanskoto-napadenie-sreshtu-kuba/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-29T11:49:27+00:00",
+          "summary": "Президентът на САЩ Доналд Тръмп обоснова американските прецизни удари по цели в Куба, като припомни, че в миналото Куба е служила като база за разузнавателната дейност на противници на САЩ, и заяви, че Хавана е разработвала \"усъвършенствана\" оръжейна програма, включваща дронове и торпеда. Той заяви също, че иска кубинският народ да бъде освободен от комунистическото управление. Ударите бяха…"
+        },
+        {
+          "title": "Bulgarian opposition parties slam government’s tardiness over position on Trump’s strikes on Cuba",
+          "url": "https://sofiaglobe.com/2026/12/28/bulgarian-opposition-parties-slam-governments-tardiness-over-position-on-trumps-strikes-on-cuba/",
+          "source": "The Sofia Globe",
+          "published": "2026-12-28T17:02:00+00:00",
+          "summary": "Bulgaria’s opposition parties have slammed the government’s tardiness in coming out with a position on the air strikes ordered on"
+        },
+        {
+          "title": "\"Мяра\": Една трета от българите посрещат 2027 г. с оптимизъм",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/29/4996519_miara_edna_treta_ot_bulgarite_posreshtat_2027_g_s/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T12:45:00+00:00",
+          "summary": "Около 34% от българите очакват предстоящата 2027 г. да бъде по-успешна за тях в личен план. На противоположното мнение са 26.1% от българите. Най-голям дял (39.6%) заявяват, че не могат да преценят каква година им предстои. Според агенция \"Тренд\"..."
+        },
+        {
+          "title": "Аштън Къчър - от инвеститор в Skype до милиардер от Anthropic",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/29/4990117_ashtun_kuchur_-_ot_investitor_v_skype_do_miliarder_ot/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T11:45:00+00:00",
+          "summary": "Аштън Къчър - американският актьор, участвал във филма \"Ефектът на пеперудата\" и превъплътил се в образа на Стив Джобс на големия екран, е изградил един от най-впечатляващите инвестиционни портфейли в Силициевата долина през последните 15 години. Макар че навлизането на холивудски знаменитости в бизнеса с рискови инвестиции често се приема скептично и те са определяни като аматьори, реалните…"
+        },
+        {
+          "title": "Момиче на 12 години роди в болницата в Смолян",
+          "url": "https://www.mediapool.bg/bulgaria/momiche-na-12-godini-rodi-v-bolnitsata-v-smolyan/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-29T11:41:07+00:00",
+          "summary": "Момиче на възраст под 12 години е родило момченце в МБАЛ – Смолян. Раждането е извършено чрез секцио, а майката и новороденото са в добро състояние, съобщиха от лечебното заведение. Случаят бе потвърден от директора на болницата д-р Марин Даракчиев…"
+        },
+        {
+          "title": "VDL on Trump’s attack on Cuba: ‘We call for maximum restraint, rapid de-escalation and respect for international law’",
+          "url": "https://sofiaglobe.com/2026/12/28/vdl-on-trumps-attack-on-cuba-we-call-for-maximum-restraint-rapid-de-escalation-and-respect-for-international-law/",
+          "source": "The Sofia Globe",
+          "published": "2026-12-28T15:54:07+00:00",
+          "summary": "The European Commission (EC) is calling for maximum restraint, rapid de-escalation and respect for international law, including the UN Charter,"
+        },
+        {
+          "title": "ДБ отчете шест реформи, които \"Прогресивна България\" си приписала",
+          "url": "https://www.dnevnik.bg/politika/2026/12/29/4996501_db_otchete_shest_reformi_koito_progresivna_bulgariia/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T12:12:00+00:00",
+          "summary": "\"Демократична България\" отчете шест реформи, които \"Прогресивна България\" си приписала. \"Историята на някои от успехите, които управляващите си приписват, започва далеч преди ПБ да дойде на власт. А историята на други започва в деловодството на НС с..."
+        },
+        {
+          "title": "От лечение към превенция – AI и прецизната медицина пренаписват икономиката на дълголетието",
+          "url": "https://www.capital.bg/biznes/ai/2026/12/29/4991685_ot_lechenie_kum_prevenciia_ai_i_preciznata_medicina/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T09:47:00+00:00",
+          "summary": "Здравната индустрия преживява фундаментална трансформация - преход от реактивно лечение на болести в късен стадий към ранна превенция и удължаване на активния живот (healthspan). По време на дискусионен панел на GITEX 2026, модериран от Фил Нюман (основател на британската медийна и аналитична платформа Longevity Technology), водещи лидери от биотехнологичния, фармацевтичния и геномния сектор…"
+        },
+        {
+          "title": "Смазваща победа на Радомир Саичич в Сърбия",
+          "url": "https://www.mediapool.bg/svyat/smazvashta-pobeda-na-radomir-saichich-v-sarbiya/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-29T10:35:38+00:00",
+          "summary": "Републиканската избирателна комисия (РИК) на Сърбия обяви предварителните резултати от президентските избори, произведени в неделя, според които кандидатът на \"Студентска листа\" Радомир Саичич получава 84,82 процента от гласовете, или 1 800 550 гласа, предаде ТАНЮГ. Данните са при обработени 99,13 на сто от избирателните секции – 8235 от общо 8307, отбелязва сръбската агенция, цитирана от БТА На…"
+        },
+        {
+          "title": "Словакия си призна, че е блокирала позицията на ЕС за ударите в Куба",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/29/4996503_slovakiia_si_prizna_che_e_blokirala_poziciiata_na_es/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T12:07:00+00:00",
+          "summary": "Словакия си призна, че е наложила вето на европейската реакция за американския удар срещу Куба. Изявлението, призоваващо за дипломация и за освобождаване на политическите затворници в Куба, беше подкрепено от останалите 26 държави. ..."
+        },
+        {
+          "title": "Има ли Вашингтон план за \"деня след това\" в Куба?",
+          "url": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/29/4996436_ima_li_vashington_plan_za_denia_sled_tova_v_kuba/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T09:32:00+00:00",
+          "summary": "Четири американски F-35 удариха складове в Хавана, а Куба отговори със скъсване на дипломатическите връзки. Русия, Китай и Иран осъдиха атаката само дипломатически, доказвайки, че Хавана няма реален военен чадър. Вашингтон залага на натиск за разцепление в кубинския елит, но все още няма ясна стратегия. В ранните часове на 28 декември четири американски изтребителя F-35A Lightning II нанесоха…"
+        },
+        {
+          "title": "Какво се знае за жестокото двойно убийство в Бургас",
+          "url": "https://www.mediapool.bg/bulgaria/kakvo-se-znae-za-zhestokoto-dvoino-ubiystvo-v-burgas/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-29T10:28:31+00:00",
+          "summary": "Двойно убийство и последвало самоубийство е водещата версия на разследващите за трагедията в бургаския квартал „Долно Езерово“. Според събраните до момента доказателства предполагаемият извършител е 27-годишният мъж, чието тяло беше открито вчера заедно с тези на 9-годишно момиче и 76-годишна жена. Разследващите са убедени, че няма външна намеса в престъплението…"
+        },
+        {
+          "title": "Митничари откриха 51 змии и нож с дръжка от бивна на морж",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/29/4996498_mitnichari_otkriha_51_zmii_i_noj_s_drujka_ot_bivna_na/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T11:43:00+00:00",
+          "summary": "Агенция \"Митници\" спря незаконен внос на нож за риба с дръжка от бивна на морж и контрабанда на 51 змии. Действията са част от глобалната операция \"Тъндър 2026\" на Световната митническа организация и Интерпол, съобщи пресцентърът на..."
+        },
+        {
+          "title": "Износ за 16.7 млрд. евро: Какви услуги продава България на света (графики)",
+          "url": "https://www.capital.bg/politika_i_ikonomika/ikonomika/2026/12/29/4995413_iznos_za_167_mlrd_evro_kakvi_uslugi_prodava_bulgariia/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T09:05:00+00:00",
+          "summary": "Докато износът на стоки все още се представяше слабо през 2025 г., този на услуги е достигнал нов рекорд. Продажбите на услуги към клиенти в други страни са се увеличили с 5.4% спрямо предходната година и достигат 16.7 млрд. евро, като ръстът се ускорява в сравнение с 1.4% през 2024 г. Това показват данни на Евростат за платежния баланс на България. Водещи остават технологичният сектор,…"
+        },
+        {
+          "title": "Мая Манолова обяви проверки за спекулативно поскъпване в зимните курорти",
+          "url": "https://www.mediapool.bg/bulgaria/maya-manolova-obyavi-proverki-za-spekulativno-poskapvane-v-zimnite-kurorti/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-29T10:18:07+00:00",
+          "summary": "Множество сигнали за повишени цени в зимните курорти са постъпили в Комисията за защита на потребителите (КЗП), като предстои да бъде установено дали поскъпването е икономически обосновано. Това съобщи пред журналисти в Пампорово председателят на комисията Мая Манолова, която днес участва в проверките в курорта. Тя предупреди, че санкциите за нелоялни търговски практики, сред които допълнително…"
+        },
+        {
+          "title": "Регулаторите проверяват за високи цени в зимните курорти, глобите стигат 35 хил. евро",
+          "url": "https://www.dnevnik.bg/biznes/turizam/2026/12/29/4996496_regulatorite_proveriavat_za_visoki_ceni_v_zimnite/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T11:29:00+00:00",
+          "summary": "Комисията за защита на потребителите проверява множество сигнали за поскъпване в зимните курорти. След Боровец и Банско екипите са в Пампорово и сравняват цените и разходите за ток, заплати и продукти с миналогодишните. КЗП проверява..."
+        },
+        {
+          "title": "Газовата връзка на Северна Македония с Гърция – силна конкуренция на трасето през България",
+          "url": "https://www.capital.bg/biznes/energetika/2026/12/29/4996273_gazovata_vruzka_na_severna_makedoniia_s_gurciia_silna/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T09:04:00+00:00",
+          "summary": "Изграждането на газовия интерконектор между Северна Македония и Гърция трябва да осигури нова входна точка за природен газ в страната, да намали зависимостта от досегашния маршрут през България и да предостави достъп до алтернативни източници на доставки, включително газ от гръцките терминали за втечнен природен газ (LNG). Проектът има потенциал да засили конкуренцията между доставчиците и да…"
+        },
+        {
+          "title": "Засилени проверки в Гърция на коли с български номера",
+          "url": "https://www.mediapool.bg/svyat/zasileni-proverki-v-gartsiya-na-koli-s-balgarski-nomera/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-29T10:02:51+00:00",
+          "summary": "Гръцките власти засилиха контрола върху автомобилите с чуждестранна регистрация, включително и с български номера, съобщи кореспондентът на БНР. Целта на акцията е борба с укриване на данъци и избягване на регистрационни и пътни такси. Особено внимание се отделя на колите с български номера, като санкциите достигат до 10 хиляди евро…"
+        },
+        {
+          "title": "ЕС въвежда паспорти с геолокация за кафето и дървесината",
+          "url": "https://www.dnevnik.bg/evropa/2026/12/29/4994631_es_vuvejda_pasporti_na_kafeto_i_durvesina_s_geolokaciia/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T11:23:00+00:00",
+          "summary": "ЕС започва да прилага от 30 декември дълго отлагания си нов закон срещу обезлесяването. Той ще задължи търговците да доказват, че продават стоки, заради които не са изсичани гори. Търговците, които внасят или изнасят на европейския пазар..."
+        },
+        {
+          "title": "Забравените култури на бъдещето",
+          "url": "https://www.capital.bg/biznes/zemedelie/2026/12/29/4992290_zabravenite_kulturi_na_budeshteto/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T09:03:00+00:00",
+          "summary": "Eлда, боб, нахут. Не, това не са просто съставки за постна вечеря за Бъдни вечер. Това са традиционните за страната ни, а и за целия регион, култури. Или поне са били, преди пшеницата, слънчогледът и царевицата да завладеят огромна част от обработваемите земи в България. \"Преди около 150 години са се отглеждали зърно, бобови култури, овошки и животни. Ечемик и царевица - за да има зоб за…"
+        },
+        {
+          "title": "Омбудсманът сезира прокуратурата за насилие в интерната в Подем",
+          "url": "https://www.mediapool.bg/bulgaria/ombudsmanat-sezira-prokuraturata-za-nasilie-v-internata-v-podem/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-29T09:50:41+00:00",
+          "summary": "Омбудсманът Велислава Делчева сезира прокуратурата заради публично огласени данни за физическо и психическо насилие над бивши възпитаници на Възпитателното училище-интернат (ВУИ) „Христо Ботев“ в плевенското село Подем. Тя настоява за незабавна проверка за евентуални престъпления и образуване на досъдебно производство, ако са налице законовите основания. Делчева е изпратила сигнал до окръжния…"
+        },
+        {
+          "title": "Маските станаха задължителни в гръцките болници",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/29/4996480_gurciia_vuvede_zaduljitelno_nosene_na_maski_v_bolnicite/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T10:19:00+00:00",
+          "summary": "Гърция въведе задължително носене на маски в болниците заради скок на грипа и коронавирусните инфекции. Това съобщава БТА, като се позовава на гръцки медии. Мярката е разпоредена с указание до регионалните здравни власти, за да бъдат..."
+        },
+        {
+          "title": "Най-големите животновъди: Растеж, но със свити печалби",
+          "url": "https://www.capital.bg/biznes/zemedelie/2026/12/29/4979524_nai-golemite_jivotnovudi_rastej_no_sus_sviti_pechalbi/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T08:38:00+00:00",
+          "summary": "Общите приходи на 20-те най-големи животновъдни компании достигат 910.3 млн. евро през 2025 г., което е увеличение с 9.28% спрямо предходната година. Съвкупната им печалба обаче намалява с 11.49% до 91.9 млн. евро въпреки по-високите обороти. Най-голям ръст на приходите в топ 20 отчита \"Яйца и птици - Зора\" - 63.6%, следвана от \"Ангелов - Иван Ангелов\", \"Хайпро България\" и \"Джени Ово\". Приходите…"
+        },
+        {
+          "title": "Единадесетгодишно момче е новият върховен религиозен лидер на Монголия",
+          "url": "https://www.mediapool.bg/svyat/edinadesetgodishno-momche-e-noviyat-varhoven-religiozen-lider-na-mongoliya/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-29T09:19:35+00:00",
+          "summary": "Монголия посрещна 11-годишно момче като духовен лидер на страната, признавайки го за 10-ото превъплъщение на фигура, известна като Джебцундамба хутукту (или Богд геген), съобщи Асошиейтед прес. Това стана в рамките на вековен ритуал, който би могъл да предизвика напрежение с Пекин. Облечено в пищни златисти и червени одежди и заобиколено от будистки монаси, момчето участва в церемония в манастира…"
+        },
+        {
+          "title": "2027: Доходите ще растат, но по-бавно",
+          "url": "https://www.dnevnik.bg/analizi/2026/12/29/4995429_2027_dohodite_shte_rastat_no_po-bavno/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T10:12:00+00:00",
+          "summary": "За България 2026 беше година на растеж назаем: потребяваме повече, отколкото произвеждаме, и покриваме разликата с кредити и държавен дълг. Европа няма да спечели надпреварата за изкуствения интелект с мита и субсидии, а с по-евтина енергия,..."
+        },
+        {
+          "title": "Колко струва една спокойна нощ",
+          "url": "https://www.capital.bg/biznes/predpriemach/2026/12/29/4994342_kolko_struva_edna_spokoina_nosht/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T08:00:00+00:00",
+          "summary": "\"Нямам спомен за детето си на шест месеца, колкото и ужасно да звучи, защото просто бяхме ходещи зомбита\", разказва Теодора. През първите месеци след раждането на дъщеря си преди две години тя не успява да спи повече от два последователни часа, а една вечер съпругът ѝ я намира заспала на пода. Опитва се да намери решение сама - чете статии, използва приложения, търси съвети в групи за майки във…"
+        },
+        {
+          "title": "Американски компании заемат 64 места сред стоте най-скъпи в света, Европа губи позиции",
+          "url": "https://www.mediapool.bg/biznes/amerikanski-kompanii-zaemat-64-mesta-sred-stote-nai-skapi-v-sveta-evropa-gubi-pozitsii/",
+          "source": "Mediapool.bg",
+          "published": "2026-12-29T09:01:50+00:00",
+          "summary": "Американските компании затвърждават доминиращата си позиция сред най-скъпите публични дружества в света, като заемат 64 места в първата стотица, с четири повече спрямо края на 2025 г. Това показва анализ на консултантската и одиторска компания И Уай (EY), цитиран от ДПА и АПА. Общата пазарна капитализация на стоте водещи дружества се е увеличила с 16 на сто до 63,2 трилиона долара…"
+        },
+        {
+          "title": "Омбудсманът сезира прокуратурата за сексуално насилие в интерната в Подем",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/29/4996486_ombudsmanut_sezira_prokuraturata_za_seksualno_nasilie/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T10:07:00+00:00",
+          "summary": "Омбудсманът сезира прокуратурата за сексуално насилие в интерната в Подем. Това е поредно искане на Велислава Делчева прокуратурата да разследва интерната \"Христо Ботев\" в с. Подем за насилие над непълнолетни, съобщи пресцентърът на омбусмана...."
+        },
+        {
+          "title": "Фотогалерия: България в снимки 2026",
+          "url": "https://www.capital.bg/multimedia/2026/12/29/4992233_fotogaleriia_bulgariia_v_snimki_2026/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T07:43:00+00:00",
+          "summary": ""
+        },
+        {
+          "title": "Могат ли кубинските дронове да ударят САЩ: медиите проверяват",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/29/4996446_mogat_li_kubinskite_dronove_da_udariat_sasht_mediite/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T09:53:00+00:00",
+          "summary": "Американски медии се усъмниха, че дроновете, които бяха мотив за ударите срещу Куба, застрашават сигурността на САЩ. Президентът публикува в социалната си мрежа Truth Social серия от снимки на дронове и дронови хангари, които според него..."
+        },
+        {
+          "title": "Eurostars предлага до 200 хил. евро за иновации",
+          "url": "https://www.capital.bg/biznes/kompanii/2026/12/29/4995988_eurostars_predlaga_do_200_hil_evro_za_inovacii/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T07:37:00+00:00",
+          "summary": "Българските компании, които разработват нови продукти, технологии или услуги с международни партньори, могат да получат безвъзмездна помощ до 200 хил. евро по новата сесия на Eurostars. Програмата е съвместна инициатива на международната мрежа за иновации Eureka и Европейската комисия и се съфинансира от \"Хоризонт Европа\". В България средствата се предоставят от Националния иновационен фонд.…"
+        },
+        {
+          "title": "Руски дрон удари бомбоубежище в Украйна",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/29/4996476_ruski_dron_udari_bomboubejishte_v_ukraina/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T09:21:00+00:00",
+          "summary": "Трима души са загинали в северния украински град Шостка от руски дрон, ударил входа на бомбоубежище. Жертвите са отивали на работа, когато въздушна тревога ги накарала да потърсят убежище. Има ранени и се издирват още хора под развалините. В..."
+        },
+        {
+          "title": "Коментар | Защо САЩ нападнаха Куба и какво може да последва",
+          "url": "https://www.capital.bg/politika_i_ikonomika/redakcionni_komentari/2026/12/29/4996433_komentar_zashto_sasht_napadnaha_kuba_i_kakvo_moje_da/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T07:34:00+00:00",
+          "summary": "[[img:4996435]] Андрю Готорп, преподавател по история и международни отношения в Лайденския университет, в коментар за The Conversation САЩ нанесоха военни удари по Куба, прицелвайки се в обекти в столицата Хавана, за които твърдят, че са за дронове и ракети. Президентът Доналд Тръмп заяви, че Куба е използвала тези съоръжения за разработване на оръжия, които биха могли да застрашат САЩ, и че…"
+        },
+        {
+          "title": "Почти 100% от бебетата в пловдивска болница са отчетени по скъпа пътека за усложнения",
+          "url": "https://www.dnevnik.bg/zdrave/2026/12/29/4996478_pochti_100_ot_bebetata_v_plovdivska_bolnica_sa/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T09:20:00+00:00",
+          "summary": "Почти 100% от бебетата в частна болница в Пловдив са отчетени по скъпа пътека за усложнения. Също така частни болници отчитат десетократен скок в цената на едно и също лекарство само за два месеца. Тези и други аномалии в разходването на публични..."
+        },
+        {
+          "title": "Изборът на нов ВСС е надежда за отвоюване на правосъдието",
+          "url": "https://www.capital.bg/politika_i_ikonomika/bulgaria/2026/12/29/4987230_izborut_na_nov_vss_e_nadejda_za_otvojuvane_na/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T07:33:00+00:00",
+          "summary": "Голямото събитие на 2026 по отношение на правосъдието в България беше изборът през ноември на нов Висш съдебен съвет. Какво ни казва този избор и какво може да очакваме през следващата година като следващи стъпки? Протестите от лятото на 2020 г. бяха предизвикани от поредица корупционни скандали и липсата на адекватно наказателно разследване по тях. Събития, които създадоха убеждението сред…"
+        },
+        {
+          "title": "Близо 3 хил. души са прегледани в \"Пирогов\" през почивните дни около Коледа",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/29/4996470_blizo_3_hil_dushi_sa_pregledani_v_pirogov_prez/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T09:13:00+00:00",
+          "summary": "Близо 3 хил. души са прегледани в \"Пирогов\" през почивните дни около Коледа. Това съобщава БТА, цитирайки пресцентъра на болницата. Тя предоставя данни за периода от 24 декември до днес (29 декември). Над 500 души от прегледаните са..."
+        },
+        {
+          "title": "Графики на годината 2026: Важните икономически тенденции",
+          "url": "https://www.capital.bg/politika_i_ikonomika/ikonomika/2026/12/24/4993032_grafiki_na_godinata_2026_vajnite_ikonomicheski/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T06:36:00+00:00",
+          "summary": "Отиващата си 2026 г. за България ще бъде запомнена със смяната на лева с евро - безспорно най-важното икономическо събитие за страната, което ще има отражение и в бъдеще. 2026-а може би ще остане в историята и като годината, в която фискалната политика беше изпусната от контрол след месеци на политически хаос: по-голямата част от нея премина с удължителен бюджет, а управляващите приеха финансов…"
+        },
+        {
+          "title": "Докога със зарята, която съсипва (и) животни",
+          "url": "https://www.dnevnik.bg/analizi/2026/12/29/4996079_dokoga_sus_zariata_koiato_susipva_i_jivotni/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T09:00:00+00:00",
+          "summary": "Докога ще съсипваме домашните любимци и дивите животни с новогодишната заря? Във втората четвърт на XXI век би трябвало да имаме еднозначен отговор - зарята е вредна за животните и замърсява опасно въздуха. Социологическо проучване..."
+        },
+        {
+          "title": "Най-четените статии за политика и икономика през 2026 г. и какво стана после",
+          "url": "https://www.capital.bg/politika_i_ikonomika/bulgaria/2026/12/29/4996192_nai-chetenite_statii_za_politika_i_ikonomika_prez_2026/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T06:33:00+00:00",
+          "summary": "През юни написахме, че България вече изпреварва по стандарт на живот три страни в ЕС. Това си беше буквално новина, при положение че сме свикнали все да сме последните по тези показатели. Днес обаче, ако пишем нова статия, ще има само две страни след нас. Ще кажете: движим две напред, една назад. Но не е точно така - този път просто Евростат ревизира числата. В традиционната ни класация на…"
+        },
+        {
+          "title": "Саичич печели изборите в Сърбия с разгромна преднина",
+          "url": "https://www.dnevnik.bg/burzi-novini/2026/12/29/4996465_saichich_pecheli_izborite_v_surbiia_s_razgromna/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T08:48:00+00:00",
+          "summary": "Кандидатът на \"Студентската листа\" за президент на Сърбия е спечелил изборите в неделя с 84.82%. Това съобщи Републиканската избирателна комисия. Преднината на Радомир Саичич е 1 800 550 гласа при ниска активност. Данните са при..."
+        },
+        {
+          "title": "Д-р Кирил Пеев: Кои са най-честите УНГ инфекции през зимата",
+          "url": "https://www.capital.bg/politika_i_ikonomika/zdraveopazvane/2026/12/29/4974207_d-r_kiril_peev_koi_sa_nai-chestite_ung_infekcii_prez/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T06:00:00+00:00",
+          "summary": "Профил: Д-р Кирил Пеев е специалист по УНГ болести в УМБАЛ- \"Св. Анна\" - София. Завършва Медицински университет - София, през 2017 г. Придобива своята специалност оториноларингология и хирургия на глава и шия през 2022 г. след специализация в УМБАЛ \"Царица Йоанна-ИСУЛ\", където практикува до 2025 г. Асистент към катедрата по УНГ болести към Медицинския университет до 2025 г. Член на Българския…"
+        },
+        {
+          "title": "Сериалът \"Хари Потър\" привлече рекордните 46.8 млн. зрители за три дни",
+          "url": "https://www.dnevnik.bg/razvlechenie/2026/12/29/4996468_serialut_hari_potur_privleche_rekordnite_468_mln/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T08:48:00+00:00",
+          "summary": "Сериалът \"Хари Потър и Философският камък\" привлече 46.8 млн. зрители в световен мащаб през първите три дни. Първи и втори епизод от новата екранизация на книгите на Дж. К. Роулинг дебютираха на Коледа в HBO и HBO Max. От Skydance отбелязват също..."
+        },
+        {
+          "title": "Наука и технологии | Частно пространство",
+          "url": "https://www.capital.bg/biznes/tehnologii_i_nauka/2026/12/29/4982863_nauka_i_tehnologii_chastno_prostranstvo/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T05:51:00+00:00",
+          "summary": "Когато през 2027 г. ракетата Falcon 9 на SpaceX изведе в Космоса Haven-1, тя ще стане първата космическа станция, построена и управлявана от частния сектор. Орбиталният комплекс е рожба на технологичния предприемач Джед Маккейлъб, който през 2021 г. създава компанията Vast Space, за да го конструира. Станцията представлява алуминиев цилиндър, покрит със защитен слой, който трябва да предотврати…"
+        },
+        {
+          "title": "Времето ще се затопли до 17 градуса за Нова година, дъжд и сняг от 4 януари",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/29/4996462_vremeto_shte_se_zatopli_do_17_gradusa_za_nova_godina/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T08:18:00+00:00",
+          "summary": "Балканите се очертават като най-топлото място в Европа. Това прогнозира климатологът Георги Рачев в ефира на Би Ти Ви. Затоплянето започва днес, достига връх на 31 декември и ще продължи в първите дни на новата година. На 1 януари се..."
+        },
+        {
+          "title": "Бизнес закуска: Каква 2027 г. очакват абонатите на \"Капитал\"; Тръмп удари Куба; CO2 неутрален парк край Пловдив",
+          "url": "https://www.capital.bg/biznes-zakuska/2026/12/29/4996364_biznes_zakuska_kakva_2027_g_ochakvat_abonatite_na/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-29T04:14:00+00:00",
+          "summary": "Това е нюзлетърът \"Бизнес закуска\", който абонатите на \"Капитал\" получават всяка сутрин в електронните си пощи. В него дежурният редактор събира всичко важно, така че с един поглед да сте наясно какво се случва. Може да се абонирате от тук. Добро утро, Последната седмица на годината започна с поредната военна операция, след като САЩ удариха военни обекти в Куба. Макар засега ударът да е доста…"
+        },
+        {
+          "title": "\"Петрохан\", новата власт, еврото: най-четеното в \"Дневник\" за 2026 година",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/29/4995252_petrohan_novata_vlast_evroto_nai-chetenoto_v_dnevnik/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T07:58:00+00:00",
+          "summary": "\"Дневник\" представя класацията на десетте най-четени статии за 2026 година. Тя мина под знака на приемането на еврото, а във вътрешен план даде начало на нов политически цикъл. Той започна с оставката на Румен Радев като президент, влизането му в..."
+        },
+        {
+          "title": "Под Видин има град, който чака да бъде показан",
+          "url": "https://www.capital.bg/politika_i_ikonomika/gradove/2026/12/28/4996312_pod_vidin_ima_grad_koito_chaka_da_bude_pokazan/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T14:08:00+00:00",
+          "summary": "За първи път при редовни разкопки е достигнат пласт на военния лагер, от който започва Бонония. Монетите, намерени на обекта, подкрепят тезата, че Видинското царство е надживяло 1396 г., но историците не са единодушни. Отпуснатите средства обаче не са достатъчни, тъй като са заделени 23 хил. евро за 2026 г., а съседната Рациария работи с 230 хил. евро Преди почти две хилядолетия на мястото,…"
+        },
+        {
+          "title": "На работа за 116 дни, средно по 6 часа - какво свършиха депутатите за годината (графики)",
+          "url": "https://www.dnevnik.bg/politika/2026/12/29/4996338_na_rabota_za_116_dni_sredno_po_6_chasa_-_kakvo/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T07:50:00+00:00",
+          "summary": "На работа за 116 дни, средно за по около шест часа на ден. Такава е равносметката за количествената заетост на депутатите през 2026 г., сочи анализ на Института за развитие на публичната среда (ИРПС). Данните са за дейността на Народното..."
+        },
+        {
+          "title": "НЕК отчете 179 млн. евро печалба за полугодието - повече, отколкото за цялата 2025 г.",
+          "url": "https://www.capital.bg/biznes/energetika/2026/12/28/4993170_nek_otchete_179_mln_evro_pechalba_za_polugodieto_-/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T14:02:00+00:00",
+          "summary": "Националната електрическа компания (НЕК) е напът да изпрати една добра финансова година. Резултатът на НЕК след данъци за първото полугодие на 2026 г. е подобрен спрямо цялата предходна година и достига 179 млн. евро според информация, изготвена за \"Капитал\", тъй като отчетът все още не е публикуван в регистрите на Агенцията за публичните предприятия и контрол. Очакванията са до края на 2026 г.…"
+        },
+        {
+          "title": "Северозападът остана без нито един приключен проект с държавна помощ за две години",
+          "url": "https://www.dnevnik.bg/bulgaria/2026/12/29/4996453_severozapadut_ostana_bez_nito_edin_prikljuchen_proekt/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T07:41:00+00:00",
+          "summary": "Нула приключени проекта, нула лева държавна помощ и нито едно ново работно място за две години в Северозапада. Данните са отчетени за периода 2023-2024 г. и разглеждат две от основните насърчителни мерки по Закона за насърчаване на инвестициите..."
+        },
+        {
+          "title": "Анализ | Бейби бумърите пренаписват правилата за старостта. И те не включват забавяне на темпото",
+          "url": "https://www.capital.bg/politika_i_ikonomika/redakcionni_komentari/2026/12/28/4995284_analiz_beibi_bumurite_prenapisvat_pravilata_za/?ref=rss",
+          "source": "Капитал - статии",
+          "published": "2026-12-28T13:49:00+00:00",
+          "summary": "Бейби бумърите промениха всяка демографска група, в която навлизаха с възрастта. Сега те се опитват да преосмислят старостта. Тази година най-възрастните бумъри навършват 80 години, а най-младите ще придобият право да получават социалноосигурителни плащания в САЩ. Те живеят по-дълго. По-образовани са от предишните поколения и мнозина от тях са финансово обезпечени. Тази група от 76 милиона души,…"
+        },
+        {
+          "title": "Съветът за сигурност прави опит за намаляване на напрежението около Куба",
+          "url": "https://www.dnevnik.bg/sviat/2026/12/29/4996443_suvetut_za_sigurnost_pravi_opit_za_namaliavane_na/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T07:31:00+00:00",
+          "summary": "Съветът за сигурност на ООН се събира извънредно във вторник, за да обсъди американските удари срещу Куба. Той е свикан от Русия и Китай, които осъдиха нападението срещу военна корабостроителница и складове в Хавана. За разлика от Москва..."
+        },
+        {
+          "title": "Моркови срещу омари и един много специален грах: Десет тенденции в гастрономията за 2027",
+          "url": "https://www.dnevnik.bg/bacchus/2026/12/29/4996174_morkovi_sreshtu_omari_i_edin_mnogo_specialen_grah/?ref=rss",
+          "source": "Dnevnik.bg",
+          "published": "2026-12-29T06:08:00+00:00",
+          "summary": "Въпросът във висшата кулинария все по-малко е \"как е направено това\" и все повече \"откъде идва\". Кой е отгледал зеленчука? От коя лодка е дошла рибата? Къде е узряло сиренето? Наистина ли сега набрахте този грах? Как климатът е променил гроздето?..."
+        }
+      ],
+      "failed_feeds": [
+        "https://www.bta.bg/bg/rss/free (HTTP 403)"
+      ],
+      "feeds": {
+        "https://www.bta.bg/bg/rss/free": {
+          "items": 0,
+          "status": "HTTP 403",
+          "secs": 0.5
+        },
+        "https://www.dnevnik.bg/rss/": {
+          "items": 30,
+          "status": "ok",
+          "secs": 0.5
+        },
+        "https://www.capital.bg/rss/": {
+          "items": 22,
+          "status": "ok",
+          "secs": 0.7
+        },
+        "https://www.mediapool.bg/rss": {
+          "items": 10,
+          "status": "ok",
+          "secs": 0.5
+        },
+        "https://www.novinite.com/services/news_rdf.php": {
+          "items": 1,
+          "status": "ok",
+          "secs": 0.6
+        },
+        "https://sofiaglobe.com/feed/": {
+          "items": 3,
+          "status": "ok",
+          "secs": 1.1
+        }
+      }
+    }
+  }
+}
